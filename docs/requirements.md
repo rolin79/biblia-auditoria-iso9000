@@ -107,5 +107,5 @@ Autenticación o registro, transacciones, simuladores, informes complejos, carga
 | D-13 | **Servidor de despliegue:** el VPS ya está aprovisionado. Sus datos operativos (dirección, acceso y claves) constan solo en documentación privada; en los documentos públicos el servidor se describe de forma genérica. Disponer del servidor **no autoriza** acceder a él, configurarlo ni desplegar. Será un servidor compartido por varios proyectos, así que antes de intervenirlo habrá que presentar un inventario y un plan de aislamiento |
 
 **Pendientes (no inventar):**
-- URL de despliegue: no aplica mientras no haya un despliegue verificado (la guía la pide solo «si aplica»).
+- URL de despliegue: https://iso.henryestradaadvisory.com.co (verificada el 2026-12-03).
 - Características de CPU, RAM, almacenamiento y plan contratado del servidor.

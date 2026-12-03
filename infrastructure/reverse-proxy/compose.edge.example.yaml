@@ -1,0 +1,42 @@
+# Proxy central (Caddy) del VPS: proyecto Compose propio "hea-edge" en /opt/edge.
+# Único contenedor con puertos publicados (80, 443 y 443/udp para HTTP/3).
+# Cada aplicación tiene su PROPIA red de enlace con Caddy (internal: true), creada aparte:
+#   docker network create --internal hea_iso_proxy
+# Caddy se une a todas; las aplicaciones no comparten ninguna red entre sí.
+name: hea-edge
+
+services:
+  caddy:
+    image: caddy:2.10-alpine
+    container_name: hea-edge-caddy
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    networks: [edge_public, hea_iso_proxy]
+    cap_drop: ["ALL"]
+    cap_add: ["NET_BIND_SERVICE"]
+    security_opt: ["no-new-privileges:true"]
+    deploy:
+      resources:
+        limits: { cpus: "0.50", memory: 256M }
+    logging:
+      driver: json-file
+      options: { max-size: "10m", max-file: "3" }
+
+volumes:
+  caddy_data: { name: hea_edge_caddy_data }     # certificados ACME: incluir en respaldos
+  caddy_config: { name: hea_edge_caddy_config }
+
+networks:
+  # Salida a Internet (ACME) y entrada publicada. Solo Caddy está en ella.
+  edge_public:
+    name: hea_edge_public
+  hea_iso_proxy:
+    external: true
+    name: hea_iso_proxy

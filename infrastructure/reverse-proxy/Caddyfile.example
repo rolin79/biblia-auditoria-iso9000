@@ -1,0 +1,30 @@
+# Bloque del aplicativo ISO para el proxy central (Caddy en contenedor; llega a iso-app por la
+# red exclusiva hea_iso_proxy, ver compose.edge.example.yaml).
+# Se AÑADE al Caddyfile central; no reemplaza los bloques de otros proyectos.
+# Caddy obtiene y renueva el certificado de Let's Encrypt (el dominio no tiene registros CAA).
+#
+# iso.example.com se sustituye por el subdominio real solo en el servidor.
+
+iso.example.com {
+	encode zstd gzip
+
+	# Caddy sustituye X-Forwarded-For con la IP real del cliente (no confía en cabeceras
+	# entrantes salvo trusted_proxies). La app toma la IP más a la derecha (TRUST_PROXY=true).
+	reverse_proxy hea-iso-app:3000 {
+		health_uri /api/v1/health
+		health_interval 30s
+		health_timeout 5s
+	}
+
+	# Solo lectura: el aplicativo no acepta escrituras.
+	@write not method GET HEAD OPTIONS
+	respond @write 405
+
+	log {
+		output file /data/logs/iso-access.log {
+			roll_size 10MiB
+			roll_keep 5
+		}
+		format json
+	}
+}

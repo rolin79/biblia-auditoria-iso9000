@@ -98,6 +98,14 @@ export default function AcercaDePage() {
             Los cinco integrantes participaron como Grupo 7 en el trabajo académico; la titularidad
             declarada del código no limita ni sustituye esa participación.
           </li>
+          <li>
+            El sitio incluye componentes de terceros (bibliotecas y tipografías) con sus propias
+            licencias. Consulta los{" "}
+            <a href="/THIRD_PARTY_NOTICES.txt" className="text-primary hover:underline">
+              avisos y licencias de terceros
+            </a>
+            .
+          </li>
         </ul>
       </section>
     </div>

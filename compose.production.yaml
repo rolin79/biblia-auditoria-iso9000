@@ -1,0 +1,106 @@
+# Entorno de PRODUCCIÓN del aplicativo ISO en el VPS (proyecto Compose aislado "hea-iso").
+#
+#   docker compose -p hea-iso -f compose.production.yaml --env-file /opt/hea-iso/.env.production up -d
+#   docker compose -p hea-iso -f compose.production.yaml --profile ops run --rm iso-migrate
+#
+# Aislamiento:
+#   - PostgreSQL exclusivo, SIN puertos publicados, solo en la red interna (internal: true).
+#   - La app tampoco publica puertos. El proxy central llega por hea_iso_proxy, una red EXCLUSIVA
+#     de este proyecto (internal: true) a la que solo se unen Caddy y iso-app. No hay red compartida
+#     entre aplicaciones: otra app no puede alcanzar iso-app ni falsificar X-Forwarded-For.
+#     La red se crea una sola vez fuera de Compose (`docker network create --internal hea_iso_proxy`)
+#     para que un `down` de cualquiera de los dos proyectos no la elimine con el otro conectado.
+#   - Volumen, red, credenciales y límites propios; nada compartido con otros proyectos.
+# Nunca ejecutar `down -v`: borra el volumen de datos.
+name: hea-iso
+
+x-logging: &logging
+  driver: json-file
+  options: { max-size: "10m", max-file: "3" }
+
+x-hardening: &hardening
+  security_opt: ["no-new-privileges:true"]
+  cap_drop: ["ALL"]
+
+services:
+  iso-db:
+    image: postgres:17.12-alpine
+    container_name: hea-iso-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:?}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?}
+      POSTGRES_DB: ${POSTGRES_DB:?}
+      POSTGRES_INITDB_ARGS: "--encoding=UTF8 --locale=C.UTF-8"
+      HEA_ISO_MIGRATOR_PASSWORD: ${HEA_ISO_MIGRATOR_PASSWORD:?}
+      HEA_ISO_APP_PASSWORD: ${HEA_ISO_APP_PASSWORD:?}
+      HEA_ISO_APP_STATEMENT_TIMEOUT: ${HEA_ISO_APP_STATEMENT_TIMEOUT:-5s}
+    volumes:
+      - hea_iso_pgdata:/var/lib/postgresql/data
+      - ./infrastructure/docker/db-init:/docker-entrypoint-initdb.d:ro
+    networks: [hea_iso_internal]
+    security_opt: ["no-new-privileges:true"]
+    shm_size: 128mb
+    deploy:
+      resources:
+        limits: { cpus: "0.75", memory: 768M }
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U \"$${POSTGRES_USER}\" -d \"$${POSTGRES_DB}\""]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 20s
+    logging: *logging
+
+  iso-migrate:
+    image: hea-iso-tools:${ISO_IMAGE_TAG:?}
+    profiles: ["ops"]
+    environment:
+      DIRECT_URL: ${DIRECT_URL:?}
+    depends_on:
+      iso-db: { condition: service_healthy }
+    networks: [hea_iso_internal]
+    <<: *hardening
+    deploy:
+      resources:
+        limits: { cpus: "0.50", memory: 512M }
+    logging: *logging
+
+  iso-app:
+    image: hea-iso-app:${ISO_IMAGE_TAG:?}
+    container_name: hea-iso-app
+    restart: unless-stopped
+    environment:
+      NODE_ENV: production
+      APP_URL: ${APP_URL:?}
+      LOG_LEVEL: ${LOG_LEVEL:-info}
+      # Solo "true": la app no publica puertos y el único cliente posible es el proxy central.
+      TRUST_PROXY: "true"
+      RATE_LIMIT_WINDOW_MS: ${RATE_LIMIT_WINDOW_MS:-60000}
+      RATE_LIMIT_MAX_REQUESTS: ${RATE_LIMIT_MAX_REQUESTS:-120}
+      DATABASE_URL: ${DATABASE_URL:?}
+      NEXT_PUBLIC_APP_URL: ${APP_URL:?}
+      NEXT_PUBLIC_CORPORATE_URL: ${CORPORATE_URL:?}
+    depends_on:
+      iso-db: { condition: service_healthy }
+    networks: [hea_iso_internal, hea_iso_proxy]
+    read_only: true
+    tmpfs: ["/tmp:size=64m", "/app/.next/cache:size=128m,uid=1000,gid=1000"]
+    <<: *hardening
+    deploy:
+      resources:
+        limits: { cpus: "1.00", memory: 768M }
+    logging: *logging
+
+volumes:
+  hea_iso_pgdata:
+    name: hea_iso_pgdata
+
+networks:
+  hea_iso_internal:
+    name: hea_iso_internal
+    internal: true
+  # Enlace exclusivo Caddy ↔ iso-app (interna, sin salida a Internet). Creada aparte (ver arriba).
+  hea_iso_proxy:
+    external: true
+    name: hea_iso_proxy

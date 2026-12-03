@@ -20,7 +20,8 @@ Un buscador dinámico y un índice de palabras clave llevan directamente a las f
 | Tema | Familia ISO 9000 |
 | Integrantes | Henry Alexander Estrada Velandia · Duván Aponte Ramirez · Javier Danilo Tovar Bernal · Jhon Alexis Ferla Perez · Rafael Ricardo Zuñiga Mora |
 | Examen y sustentación | 4 de diciembre de 2026 |
-| Aplicativo en línea | Pendiente de despliegue (subdominio previsto, aún no disponible) |
+| Aplicativo en línea | https://iso.henryestradaadvisory.com.co |
+| Repositorio público | https://github.com/rolin79/biblia-auditoria-iso9000 |
 
 ## Cobertura normativa
 
