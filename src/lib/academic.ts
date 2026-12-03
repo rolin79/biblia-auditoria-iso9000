@@ -43,5 +43,6 @@ export const ACADEMIC_INFO: AcademicInfo = {
   ],
   examDate: "4 de diciembre de 2026",
   codeHolder: "Henry Alexander Estrada Velandia",
-  repositoryUrl: null,
+  // Verificada el 2026-12-02: repositorio público, accesible sin autenticación.
+  repositoryUrl: "https://github.com/rolin79/biblia-auditoria-iso9000",
 };
