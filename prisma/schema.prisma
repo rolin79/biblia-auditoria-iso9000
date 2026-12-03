@@ -1,0 +1,276 @@
+// Esquema de la Biblia de Auditoría de Sistemas (modelo de datos; ver docs/architecture.md y ADR-0004/ADR-0005).
+// Las CHECK, el trigger, la vista materializada de búsqueda, la RLS y los GRANT están en
+// la migración SQL manual `*_search_security` (ADR-0004, ADR-0005).
+
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+enum NormativeType {
+  requirement // ISO 9001: requisitos certificables
+  guideline // ISO 19011: directrices
+  guidance // ISO/IEC/IEEE 90003: orientación
+
+  @@map("normative_type")
+}
+
+enum EditionStatus {
+  current
+  superseded
+  withdrawn
+
+  @@map("edition_status")
+}
+
+enum ValidationStatus {
+  draft
+  source_checked
+  verified
+  rejected
+
+  @@map("validation_status")
+}
+
+enum SourceType {
+  official_catalog // página de catálogo en iso.org / ieee.org
+  official_obp_toc // índice público en la ISO Online Browsing Platform
+  official_news // noticia o comunicado oficial de ISO/IAF
+  official_guidance // guía oficial publicada (p. ej. ISO/TC 176)
+  official_national_standard // adopción nacional idéntica (IDT), p. ej. NTC-ISO de ICONTEC
+  official_publisher_preview // vista previa oficial de un coeditor (p. ej. índice publicado por IEC)
+  other
+
+  @@map("source_type")
+}
+
+enum RelationshipType {
+  related
+  complements
+  prerequisite
+  audited_with
+
+  @@map("relationship_type")
+}
+
+model Standard {
+  id            String            @id @default(uuid(7)) @db.Uuid
+  code          String            @unique @db.VarChar(40) // iso-9001, iso-19011, iso-iec-ieee-90003
+  name          String            @db.VarChar(160)
+  shortName     String            @map("short_name") @db.VarChar(40)
+  description   String            @db.VarChar(600)
+  normativeType NormativeType     @map("normative_type")
+  sortOrder     Int               @default(0) @map("sort_order") @db.SmallInt
+  createdAt     DateTime          @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt     DateTime          @updatedAt @map("updated_at") @db.Timestamptz(3)
+  editions      StandardEdition[]
+
+  @@map("standards")
+}
+
+model StandardEdition {
+  id              String            @id @default(uuid(7)) @db.Uuid
+  standardId      String            @map("standard_id") @db.Uuid
+  editionYear     Int               @map("edition_year") @db.SmallInt
+  editionNumber   Int               @map("edition_number") @db.SmallInt
+  versionLabel    String            @map("version_label") @db.VarChar(60) // "ISO 9001:2015"
+  publicationDate DateTime?         @map("publication_date") @db.Date
+  status          EditionStatus
+  isAcademicBase  Boolean           @default(false) @map("is_academic_base")
+  officialUrl     String            @map("official_url") @db.VarChar(500)
+  createdAt       DateTime          @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt       DateTime          @updatedAt @map("updated_at") @db.Timestamptz(3)
+  standard        Standard          @relation(fields: [standardId], references: [id], onDelete: Restrict)
+  clauses         Clause[]
+  updates         NormativeUpdate[]
+
+  @@unique([standardId, editionYear])
+  @@map("standard_editions")
+}
+
+model Clause {
+  id                String          @id @default(uuid(7)) @db.Uuid
+  standardEditionId String          @map("standard_edition_id") @db.Uuid
+  parentClauseId    String?         @map("parent_clause_id") @db.Uuid
+  clauseNumber      String          @map("clause_number") @db.VarChar(20) // 8.5.6, A.6
+  title             String          @db.VarChar(200)
+  description       String?         @db.VarChar(600)
+  normativeType     NormativeType   @map("normative_type")
+  sortKey           String          @map("sort_key") @db.VarChar(60) // ordena 8.10 después de 8.9
+  chapter           Int?            @db.SmallInt
+  createdAt         DateTime        @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt         DateTime        @updatedAt @map("updated_at") @db.Timestamptz(3)
+  edition           StandardEdition @relation(fields: [standardEditionId], references: [id], onDelete: Restrict)
+  parent            Clause?         @relation("ClauseHierarchy", fields: [parentClauseId], references: [id], onDelete: Restrict)
+  children          Clause[]        @relation("ClauseHierarchy")
+  cards             AuditCard[]
+
+  @@unique([standardEditionId, clauseNumber])
+  @@index([parentClauseId])
+  @@index([standardEditionId, chapter])
+  @@map("clauses")
+}
+
+model AuditCard {
+  id                String             @id @default(uuid(7)) @db.Uuid
+  clauseId          String             @map("clause_id") @db.Uuid
+  slug              String             @unique @db.VarChar(120)
+  title             String             @db.VarChar(160)
+  controlObjective  String             @map("control_objective") @db.VarChar(220)
+  auditProcedure    String             @map("audit_procedure") @db.VarChar(600)
+  associatedRisk    String             @map("associated_risk") @db.VarChar(220)
+  validationStatus  ValidationStatus   @default(draft) @map("validation_status")
+  reviewedBy        String?            @map("reviewed_by") @db.VarChar(120)
+  reviewedAt        DateTime?          @map("reviewed_at") @db.Timestamptz(3)
+  publishedAt       DateTime?          @map("published_at") @db.Timestamptz(3)
+  createdAt         DateTime           @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt         DateTime           @updatedAt @map("updated_at") @db.Timestamptz(3)
+  clause            Clause             @relation(fields: [clauseId], references: [id], onDelete: Restrict)
+  evidence          EvidenceItem[]
+  techniques        CardTechnique[]
+  keywords          CardKeyword[]
+  sources           CardSource[]
+  outgoingRelations CardRelationship[] @relation("RelationSource")
+  incomingRelations CardRelationship[] @relation("RelationTarget")
+
+  @@index([clauseId])
+  @@index([validationStatus, publishedAt])
+  @@map("audit_cards")
+}
+
+model EvidenceItem {
+  id          String    @id @default(uuid(7)) @db.Uuid
+  auditCardId String    @map("audit_card_id") @db.Uuid
+  description String    @db.VarChar(300)
+  sortOrder   Int       @map("sort_order") @db.SmallInt
+  card        AuditCard @relation(fields: [auditCardId], references: [id], onDelete: Cascade)
+
+  @@unique([auditCardId, sortOrder])
+  @@map("evidence_items")
+}
+
+model AuditTechnique {
+  id          String          @id @default(uuid(7)) @db.Uuid
+  slug        String          @unique @db.VarChar(80)
+  name        String          @unique @db.VarChar(120)
+  description String          @db.VarChar(400)
+  cards       CardTechnique[]
+
+  @@map("audit_techniques")
+}
+
+model CardTechnique {
+  auditCardId String         @map("audit_card_id") @db.Uuid
+  techniqueId String         @map("technique_id") @db.Uuid
+  card        AuditCard      @relation(fields: [auditCardId], references: [id], onDelete: Cascade)
+  technique   AuditTechnique @relation(fields: [techniqueId], references: [id], onDelete: Restrict)
+
+  @@id([auditCardId, techniqueId])
+  @@index([techniqueId])
+  @@map("card_techniques")
+}
+
+model Keyword {
+  id             String         @id @default(uuid(7)) @db.Uuid
+  name           String         @db.VarChar(80)
+  normalizedName String         @unique @map("normalized_name") @db.VarChar(80)
+  slug           String         @unique @db.VarChar(80)
+  isIndexed      Boolean        @default(false) @map("is_indexed")
+  domain         String         @db.VarChar(20) // 9001 | 19011 | 90003 | transversal (CHECK)
+  aliases        KeywordAlias[]
+  cards          CardKeyword[]
+
+  @@index([isIndexed, domain])
+  // Creado en la migración search_security (requiere pg_trgm).
+  @@index([normalizedName(ops: raw("gin_trgm_ops"))], type: Gin, map: "keywords_normalized_trgm_idx")
+  @@map("keywords")
+}
+
+model KeywordAlias {
+  id              String  @id @default(uuid(7)) @db.Uuid
+  keywordId       String  @map("keyword_id") @db.Uuid
+  alias           String  @db.VarChar(80)
+  normalizedAlias String  @unique @map("normalized_alias") @db.VarChar(80)
+  keyword         Keyword @relation(fields: [keywordId], references: [id], onDelete: Cascade)
+
+  @@index([keywordId])
+  // Creado en la migración search_security (requiere pg_trgm).
+  @@index([normalizedAlias(ops: raw("gin_trgm_ops"))], type: Gin, map: "keyword_aliases_normalized_trgm_idx")
+  @@map("keyword_aliases")
+}
+
+model CardKeyword {
+  auditCardId String    @map("audit_card_id") @db.Uuid
+  keywordId   String    @map("keyword_id") @db.Uuid
+  card        AuditCard @relation(fields: [auditCardId], references: [id], onDelete: Cascade)
+  keyword     Keyword   @relation(fields: [keywordId], references: [id], onDelete: Restrict)
+
+  @@id([auditCardId, keywordId])
+  @@index([keywordId])
+  @@map("card_keywords")
+}
+
+model Source {
+  id           String            @id @default(uuid(7)) @db.Uuid
+  title        String            @db.VarChar(200)
+  organization String            @db.VarChar(120)
+  url          String            @unique @db.VarChar(500)
+  sourceType   SourceType        @map("source_type")
+  usageBasis   String            @map("usage_basis") @db.VarChar(300)
+  accessedAt   DateTime          @map("accessed_at") @db.Date
+  cards        CardSource[]
+  updates      NormativeUpdate[]
+
+  @@map("sources")
+}
+
+model CardSource {
+  auditCardId String    @map("audit_card_id") @db.Uuid
+  sourceId    String    @map("source_id") @db.Uuid
+  locator     String?   @db.VarChar(160) // p. ej. "Índice, numeral 8.5.6"
+  card        AuditCard @relation(fields: [auditCardId], references: [id], onDelete: Cascade)
+  source      Source    @relation(fields: [sourceId], references: [id], onDelete: Restrict)
+
+  @@id([auditCardId, sourceId])
+  @@index([sourceId])
+  @@map("card_sources")
+}
+
+model CardRelationship {
+  id               String           @id @default(uuid(7)) @db.Uuid
+  sourceCardId     String           @map("source_card_id") @db.Uuid
+  targetCardId     String           @map("target_card_id") @db.Uuid
+  relationshipType RelationshipType @map("relationship_type")
+  justification    String           @db.VarChar(300)
+  validationStatus ValidationStatus @default(draft) @map("validation_status")
+  sourceCard       AuditCard        @relation("RelationSource", fields: [sourceCardId], references: [id], onDelete: Cascade)
+  targetCard       AuditCard        @relation("RelationTarget", fields: [targetCardId], references: [id], onDelete: Cascade)
+
+  @@unique([sourceCardId, targetCardId, relationshipType])
+  @@index([targetCardId])
+  @@map("card_relationships")
+}
+
+model NormativeUpdate {
+  id                String           @id @default(uuid(7)) @db.Uuid
+  standardEditionId String           @map("standard_edition_id") @db.Uuid
+  title             String           @db.VarChar(200)
+  summary           String           @db.VarChar(400)
+  publishedOn       DateTime?        @map("published_on") @db.Date
+  transitionNote    String?          @map("transition_note") @db.VarChar(400)
+  sourceId          String           @map("source_id") @db.Uuid
+  accessedAt        DateTime         @map("accessed_at") @db.Date
+  validationStatus  ValidationStatus @default(draft) @map("validation_status")
+  sortOrder         Int              @default(0) @map("sort_order") @db.SmallInt
+  createdAt         DateTime         @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt         DateTime         @updatedAt @map("updated_at") @db.Timestamptz(3)
+  edition           StandardEdition  @relation(fields: [standardEditionId], references: [id], onDelete: Restrict)
+  source            Source           @relation(fields: [sourceId], references: [id], onDelete: Restrict)
+
+  @@unique([standardEditionId, title])
+  @@map("normative_updates")
+}

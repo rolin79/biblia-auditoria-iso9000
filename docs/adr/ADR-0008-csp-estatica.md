@@ -1,0 +1,28 @@
+# ADR-0008 — CSP estática sin nonce y rate limit en memoria
+
+- **Estado:** Aceptada (2026-12-02)
+- **Contexto:** La guía de Next.js 16.4 (`02-guides/content-security-policy.md`) recomienda un nonce por petición generado en `proxy.ts`. Pero un nonce obliga a renderizar **todas** las páginas de forma dinámica, lo que anula `cacheComponents` y el prerender del catálogo.
+- **Decisión:**
+  - **CSP estática** en `next.config.ts`:
+    - `script-src 'self' 'unsafe-inline'`. En desarrollo se suma `'unsafe-eval'`, que necesitan las herramientas de React.
+    - `style-src 'self' 'unsafe-inline'`.
+    - Restrictivas: `default-src 'self'`, `object-src 'none'`, `frame-ancestors 'none'`, `base-uri 'self'` y `form-action 'self'`.
+    - `upgrade-insecure-requests` solo en producción.
+  - Cabeceras de seguridad:
+    - `X-Frame-Options: DENY`, `X-Content-Type-Options: nosniff` y `Referrer-Policy: strict-origin-when-cross-origin`.
+    - `Permissions-Policy` restrictiva, COOP y CORP `same-origin`.
+    - HSTS solo en producción. `poweredByHeader: false`.
+  - **Rate limit:** token bucket en memoria en `proxy.ts`, por IP. Solo se confía en `X-Forwarded-For` si `TRUST_PROXY=true`, y se toma la IP más a la derecha, la que agrega Caddy. Sin proxy de confianza, todas las peticiones comparten una sola cubeta (`direct`), así que el cliente no puede evadir el límite falsificando la cabecera.
+- **Riesgo aceptado:** `'unsafe-inline'` en scripts debilita la defensa contra XSS. Se acota porque:
+  - la app es de solo lectura, sin cuentas, sin cookies de sesión y sin formularios que guarden datos;
+  - el contenido viene del seed revisado, no de usuarios;
+  - React escapa todo el texto;
+  - `dangerouslySetInnerHTML` se usa una sola vez, para el script de tema (`THEME_INIT_SCRIPT` en `src/components/layout/theme.ts`). Es una constante escrita en el código, sin datos del usuario ni de la BD, que evita el parpadeo al cargar (actualizado en la Fase 5).
+- **Limitación:** el rate limit vive en el proceso. Basta con una instancia (el servidor previsto); con varias instancias habría que llevarlo a un almacén compartido.
+- **Revisión:** si se agrega contenido de terceros o interacción con estado, se migra a CSP con nonce o con hashes.
+- **Verificación (2026-12-02):** prueba HTTP contra `pnpm start` con la BD de pruebas. Se comprobó:
+  - las cabeceras están presentes y `x-powered-by` no aparece;
+  - POST y DELETE responden 405 con `Allow`;
+  - un parámetro desconocido responde 400;
+  - una ficha en borrador responde 404;
+  - con un límite de 8 peticiones, la siguiente responde 429 con `Retry-After`.

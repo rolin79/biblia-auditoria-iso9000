@@ -1,0 +1,45 @@
+# Dependencias
+/node_modules
+.pnpm-store/
+
+# Pruebas
+/coverage
+/playwright-report/
+/test-results/
+/blob-report/
+/playwright/.cache/
+
+# Next.js
+/.next/
+/out/
+/build
+
+# Prisma (cliente generado)
+/src/generated/
+
+# Varios
+.DS_Store
+Thumbs.db
+*.pem
+*.key
+*.crt
+*.p12
+*.log
+
+# Entorno: nunca se versionan secretos. Solo se versiona la plantilla.
+.env*
+!.env.example
+
+# Respaldos locales de la BD
+/backups/
+*.dump
+*.sql.gz
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# Editores
+.vscode/*
+!.vscode/extensions.json
+.idea/

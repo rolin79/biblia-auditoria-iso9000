@@ -1,0 +1,12 @@
+[
+  { "slug": "inspeccion-documental", "name": "Inspección documental", "description": "Examinar documentos y registros para comprobar que existen, están aprobados y vigentes, y que su contenido cumple el criterio de auditoría." },
+  { "slug": "indagacion-entrevista", "name": "Indagación o entrevista", "description": "Obtener información de personas con conocimiento del proceso mediante preguntas abiertas, y contrastarla después con evidencia objetiva." },
+  { "slug": "observacion", "name": "Observación", "description": "Presenciar la ejecución de una actividad en su lugar de trabajo para comprobar que se realiza como está definida." },
+  { "slug": "re-ejecucion", "name": "Re-ejecución", "description": "Repetir de forma independiente un control o un procedimiento de la organización para comprobar que produce el resultado esperado." },
+  { "slug": "recalculo", "name": "Recálculo", "description": "Volver a calcular un indicador, un total o una medición a partir de los datos fuente para comprobar su exactitud." },
+  { "slug": "confirmacion-externa", "name": "Confirmación externa", "description": "Obtener una respuesta directa de un tercero (cliente, proveedor o ente externo) que confirme un dato o una condición." },
+  { "slug": "muestreo", "name": "Muestreo", "description": "Seleccionar un subconjunto representativo de registros o casos con un criterio definido para formar una conclusión sobre el conjunto." },
+  { "slug": "recorrido", "name": "Recorrido (walkthrough)", "description": "Seguir una transacción o un caso de principio a fin a través del proceso, comprobando cada entrada, salida, control y responsable." },
+  { "slug": "revision-analitica", "name": "Revisión analítica", "description": "Analizar tendencias, variaciones y relaciones entre datos para detectar desviaciones que requieran pruebas adicionales." },
+  { "slug": "caat", "name": "Técnicas de auditoría asistidas por computador (CAAT)", "description": "Usar herramientas informáticas para extraer, filtrar y analizar grandes volúmenes de datos o registros de sistemas." }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "standard": "iso-9001",
+    "edition": 2026,
+    "title": "Publicación de ISO 9001:2026 (6.ª edición)",
+    "summary": "ISO publicó la sexta edición de ISO 9001, que sustituye a ISO 9001:2015. Según ISO, conserva la Estructura Armonizada de las normas de sistemas de gestión. Las fichas de esta biblioteca usan la edición 2015 y no asumen que los numerales de 2026 sean idénticos.",
+    "publishedOn": "2026-09-16",
+    "transitionNote": "Desde el 2028-03-31 las certificaciones acreditadas nuevas e iniciales solo se emiten con ISO 9001:2026. Los certificados ISO 9001:2015 vigentes tienen plazo hasta el 2029-09-30 para migrar.",
+    "sourceUrl": "https://committee.iso.org/sites/tc176/home/news/content-left-area/news-and-updates/news.html",
+    "accessedAt": "2026-12-02",
+    "validationStatus": "source_checked",
+    "sortOrder": 1
+  },
+  {
+    "standard": "iso-19011",
+    "edition": 2026,
+    "title": "Publicación de ISO 19011:2026 (4.ª edición)",
+    "summary": "ISO publicó en mayo de 2026 la cuarta edición de ISO 19011, que reemplaza a la edición 2018. Las fichas de esta biblioteca usan la edición 2018, vista en clase. Los cambios de contenido se documentarán cuando se confirmen en el prólogo oficial.",
+    "publishedOn": null,
+    "transitionNote": "ISO 19011 es una guía y no se certifica, por lo que no tiene periodo de transición.",
+    "sourceUrl": "https://committee.iso.org/sites/tc176/home/news/content-left-area/news-and-updates/iso-19011-2026-released.html",
+    "accessedAt": "2026-12-02",
+    "validationStatus": "source_checked",
+    "sortOrder": 2
+  }
+]

@@ -1,0 +1,485 @@
+openapi: 3.1.0
+info:
+  title: Biblia de Auditoría ISO 9000 — API de consulta
+  version: 0.1.0
+  description: |
+    API REST de solo lectura (GET) del aplicativo académico de consulta de la familia ISO 9000
+    (Grupo 7, UniSalamanca). Solo devuelve fichas verificadas y publicadas.
+    Sin `edition`, los listados y la búsqueda usan las ediciones base académica
+    (ISO 9001:2015, ISO 19011:2018 e ISO/IEC/IEEE 90003:2018).
+    Los métodos distintos de GET, HEAD y OPTIONS responden 405. El exceso de peticiones responde 429.
+    Todo parámetro de consulta no listado responde 400 (lista blanca).
+  license:
+    name: MIT (solo el código; ver NOTICE.md)
+servers:
+  - url: /api/v1
+paths:
+  /standards:
+    get:
+      summary: Lista las normas con sus ediciones y el número de fichas publicadas
+      responses:
+        "200":
+          description: Normas
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: "#/components/schemas/Success"
+                  - properties:
+                      data: { type: array, items: { $ref: "#/components/schemas/Standard" } }
+        "400": { $ref: "#/components/responses/ValidationError" }
+        "429": { $ref: "#/components/responses/RateLimited" }
+  /standards/{id}:
+    get:
+      summary: Obtiene una norma por código o UUID
+      parameters: [{ $ref: "#/components/parameters/StandardId" }]
+      responses:
+        "200":
+          description: Norma
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: "#/components/schemas/Success"
+                  - properties: { data: { $ref: "#/components/schemas/Standard" } }
+        "400": { $ref: "#/components/responses/ValidationError" }
+        "404": { $ref: "#/components/responses/NotFound" }
+  /standards/{id}/editions:
+    get:
+      summary: Lista las ediciones de una norma con su estado (vigente, sustituida o retirada)
+      parameters: [{ $ref: "#/components/parameters/StandardId" }]
+      responses:
+        "200":
+          description: Ediciones
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: "#/components/schemas/Success"
+                  - properties:
+                      data: { type: array, items: { $ref: "#/components/schemas/Edition" } }
+        "404": { $ref: "#/components/responses/NotFound" }
+  /clauses:
+    get:
+      summary: Lista los numerales (paginado)
+      parameters:
+        - $ref: "#/components/parameters/Standard"
+        - $ref: "#/components/parameters/Edition"
+        - $ref: "#/components/parameters/Chapter"
+        - $ref: "#/components/parameters/Page"
+        - $ref: "#/components/parameters/Limit"
+      responses:
+        "200":
+          description: Numerales
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: "#/components/schemas/Success"
+                  - properties:
+                      data: { type: array, items: { $ref: "#/components/schemas/Clause" } }
+                      meta: { $ref: "#/components/schemas/PageMeta" }
+        "400": { $ref: "#/components/responses/ValidationError" }
+  /cards:
+    get:
+      summary: Lista las fichas publicadas (paginado y filtrable)
+      parameters:
+        - $ref: "#/components/parameters/Standard"
+        - $ref: "#/components/parameters/Edition"
+        - $ref: "#/components/parameters/Chapter"
+        - $ref: "#/components/parameters/Keyword"
+        - $ref: "#/components/parameters/Type"
+        - $ref: "#/components/parameters/Page"
+        - $ref: "#/components/parameters/Limit"
+      responses:
+        "200":
+          description: Fichas
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: "#/components/schemas/Success"
+                  - properties:
+                      data: { type: array, items: { $ref: "#/components/schemas/CardSummary" } }
+                      meta: { $ref: "#/components/schemas/PageMeta" }
+        "400": { $ref: "#/components/responses/ValidationError" }
+  /cards/{slug}:
+    get:
+      summary: Obtiene la ficha completa (los 5 campos, fuentes y relaciones)
+      parameters: [{ $ref: "#/components/parameters/Slug" }]
+      responses:
+        "200":
+          description: Ficha
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: "#/components/schemas/Success"
+                  - properties: { data: { $ref: "#/components/schemas/CardDetail" } }
+        "400": { $ref: "#/components/responses/ValidationError" }
+        "404": { $ref: "#/components/responses/NotFound" }
+  /keywords:
+    get:
+      summary: Índice de palabras clave visibles con su número de fichas publicadas
+      responses:
+        "200":
+          description: Palabras clave
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: "#/components/schemas/Success"
+                  - properties:
+                      data: { type: array, items: { $ref: "#/components/schemas/Keyword" } }
+                      meta: { type: object, properties: { total: { type: integer } } }
+  /keywords/{slug}/cards:
+    get:
+      summary: Fichas vinculadas a una palabra clave
+      parameters:
+        - $ref: "#/components/parameters/Slug"
+        - $ref: "#/components/parameters/Page"
+        - $ref: "#/components/parameters/Limit"
+      responses:
+        "200":
+          description: Fichas de la palabra clave
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: "#/components/schemas/Success"
+                  - properties:
+                      data: { type: array, items: { $ref: "#/components/schemas/CardSummary" } }
+                      meta:
+                        allOf:
+                          - $ref: "#/components/schemas/PageMeta"
+                          - properties:
+                              keyword:
+                                type: object
+                                properties: { slug: { type: string }, name: { type: string }, domain: { type: string } }
+        "404": { $ref: "#/components/responses/NotFound" }
+  /search:
+    get:
+      summary: Búsqueda por palabra clave, numeral, control o concepto
+      description: |
+        Ranking (ADR-0004; ver docs/buscador-nota-tecnica.md): la puntuación es una suma ponderada de
+        señales, no un orden estricto. Suman su peso el numeral exacto (1000), el título exacto (800), la
+        palabra clave exacta (700), todas las palabras en el título (500), el sinónimo (350), el prefijo
+        de numeral (300) y la coincidencia parcial con el índice (200). A eso se añaden la relevancia en
+        el contenido (100 × ts_rank_cd, sin normalizar y no acotado a 1), la cercanía del título
+        (60 × similitud) y la similitud por trigramas (50 × word_similarity). Como las señales se
+        acumulan, una ficha con varias señales de menor peso puede superar a otra con una sola de
+        mayor peso. Regla de especificidad: una ficha de numeral general con la misma palabra clave
+        exacta que la de un subnumeral suyo recibe la puntuación de este menos 0,01 (salvo título
+        exacto); esto puede reducir su puntuación y dejarla por debajo de otras fichas.
+        Ignora tildes, mayúsculas y espacios extra; reconoce singular y plural, alias y siglas.
+        «ISO 90003 8.6» o «ISO 9001:2015 8.5.2» se interpretan como norma (y edición) + numeral.
+        Las palabras desconocidas se corrigen con el vocabulario de las fichas publicadas y la
+        consulta usada se indica en `meta.correctedQuery`. Si aun así no hay coincidencias, intenta
+        por trigramas e indica `meta.fuzzy = true`.
+      parameters:
+        - name: q
+          in: query
+          required: true
+          schema: { type: string, minLength: 1, maxLength: 100 }
+          examples:
+            numeral: { value: "8.5.6" }
+            palabra: { value: "no conformidades" }
+        - $ref: "#/components/parameters/Standard"
+        - $ref: "#/components/parameters/Edition"
+        - $ref: "#/components/parameters/Chapter"
+        - $ref: "#/components/parameters/Keyword"
+        - $ref: "#/components/parameters/Type"
+        - $ref: "#/components/parameters/Page"
+        - $ref: "#/components/parameters/Limit"
+      responses:
+        "200":
+          description: Resultados ordenados por relevancia
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: "#/components/schemas/Success"
+                  - properties:
+                      data: { type: array, items: { $ref: "#/components/schemas/SearchResult" } }
+                      meta:
+                        allOf:
+                          - $ref: "#/components/schemas/PageMeta"
+                          - properties:
+                              fuzzy: { type: boolean }
+                              correctedQuery:
+                                type: [string, "null"]
+                                description: Consulta corregida que se usó, o null si no hubo corrección.
+        "400": { $ref: "#/components/responses/ValidationError" }
+        "429": { $ref: "#/components/responses/RateLimited" }
+  /stats:
+    get:
+      summary: Conteos reales (normas, ediciones, fichas publicadas y palabras indexadas)
+      responses:
+        "200":
+          description: Estadísticas
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: "#/components/schemas/Success"
+                  - properties: { data: { $ref: "#/components/schemas/Stats" } }
+  /updates:
+    get:
+      summary: Actualizaciones normativas 2026 verificadas con fuente oficial
+      responses:
+        "200":
+          description: Actualizaciones
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: "#/components/schemas/Success"
+                  - properties:
+                      data: { type: array, items: { $ref: "#/components/schemas/NormativeUpdate" } }
+  /health:
+    get:
+      summary: Liveness (no consulta la BD)
+      responses:
+        "200":
+          description: El proceso responde
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: "#/components/schemas/Success"
+                  - properties: { data: { type: object, properties: { status: { const: ok } } } }
+  /ready:
+    get:
+      summary: Readiness (SELECT 1 contra la BD)
+      responses:
+        "200": { description: Listo }
+        "503":
+          description: La BD no responde
+          content: { application/json: { schema: { $ref: "#/components/schemas/Error" } } }
+components:
+  parameters:
+    StandardId:
+      name: id
+      in: path
+      required: true
+      description: Código de la norma o UUID
+      schema:
+        oneOf:
+          - { type: string, enum: [iso-9001, iso-19011, iso-iec-ieee-90003] }
+          - { type: string, format: uuid }
+    Slug:
+      name: slug
+      in: path
+      required: true
+      schema: { type: string, pattern: "^[a-z0-9]+(-[a-z0-9]+)*$", maxLength: 120 }
+    Standard:
+      name: standard
+      in: query
+      schema: { type: string, enum: [iso-9001, iso-19011, iso-iec-ieee-90003] }
+    Edition:
+      name: edition
+      in: query
+      description: Año de la edición. Si se omite, se usan las ediciones base académica.
+      schema: { type: integer, minimum: 1987, maximum: 2100 }
+    Chapter:
+      name: chapter
+      in: query
+      schema: { type: integer, minimum: 1, maximum: 10 }
+    Keyword:
+      name: keyword
+      in: query
+      description: Slug de la palabra clave
+      schema: { type: string, pattern: "^[a-z0-9]+(-[a-z0-9]+)*$" }
+    Type:
+      name: type
+      in: query
+      schema: { type: string, enum: [requirement, guideline, guidance] }
+    Page:
+      name: page
+      in: query
+      schema: { type: integer, minimum: 1, maximum: 1000, default: 1 }
+    Limit:
+      name: limit
+      in: query
+      schema: { type: integer, minimum: 1, maximum: 50, default: 20 }
+  responses:
+    ValidationError:
+      description: Parámetros inválidos o desconocidos
+      content: { application/json: { schema: { $ref: "#/components/schemas/Error" } } }
+    NotFound:
+      description: Recurso no encontrado
+      content: { application/json: { schema: { $ref: "#/components/schemas/Error" } } }
+    RateLimited:
+      description: Demasiadas solicitudes (incluye la cabecera Retry-After)
+      headers:
+        Retry-After: { schema: { type: integer } }
+      content: { application/json: { schema: { $ref: "#/components/schemas/Error" } } }
+  schemas:
+    Success:
+      type: object
+      required: [success, data]
+      properties:
+        success: { const: true }
+        data: {}
+        meta: { type: object }
+    Error:
+      type: object
+      required: [success, error]
+      properties:
+        success: { const: false }
+        error:
+          type: object
+          required: [code, message, requestId]
+          properties:
+            code:
+              type: string
+              enum: [VALIDATION_ERROR, NOT_FOUND, METHOD_NOT_ALLOWED, RATE_LIMITED, SERVICE_UNAVAILABLE, INTERNAL_ERROR]
+            message: { type: string }
+            requestId: { type: string }
+            details:
+              type: array
+              items:
+                type: object
+                properties: { field: { type: string }, message: { type: string } }
+    PageMeta:
+      type: object
+      required: [page, limit, total, totalPages]
+      properties:
+        page: { type: integer }
+        limit: { type: integer }
+        total: { type: integer }
+        totalPages: { type: integer }
+    NormativeType:
+      type: string
+      enum: [requirement, guideline, guidance]
+    EditionStatus:
+      type: string
+      enum: [current, superseded, withdrawn]
+    Edition:
+      type: object
+      properties:
+        year: { type: integer }
+        editionNumber: { type: integer }
+        label: { type: string, examples: ["ISO 9001:2015"] }
+        publicationDate: { type: [string, "null"], format: date }
+        status: { $ref: "#/components/schemas/EditionStatus" }
+        isAcademicBase: { type: boolean }
+        officialUrl: { type: string, format: uri }
+    Standard:
+      type: object
+      properties:
+        code: { type: string }
+        name: { type: string }
+        shortName: { type: string }
+        description: { type: string }
+        normativeType: { $ref: "#/components/schemas/NormativeType" }
+        editions: { type: array, items: { $ref: "#/components/schemas/Edition" } }
+        publishedCardCount: { type: integer }
+    Clause:
+      type: object
+      properties:
+        standardCode: { type: string }
+        editionYear: { type: integer }
+        clauseNumber: { type: string }
+        title: { type: string }
+        chapter: { type: [integer, "null"] }
+        normativeType: { $ref: "#/components/schemas/NormativeType" }
+        parentClauseNumber: { type: [string, "null"] }
+    KeywordRef:
+      type: object
+      properties: { slug: { type: string }, name: { type: string } }
+    Keyword:
+      type: object
+      properties:
+        slug: { type: string }
+        name: { type: string }
+        domain: { type: string, enum: ["9001", "19011", "90003", transversal] }
+        cardCount: { type: integer }
+    CardSummary:
+      type: object
+      properties:
+        slug: { type: string }
+        title: { type: string }
+        standard: { type: object, properties: { code: { type: string }, shortName: { type: string } } }
+        edition:
+          type: object
+          properties:
+            year: { type: integer }
+            label: { type: string }
+            status: { $ref: "#/components/schemas/EditionStatus" }
+        clause: { type: object, properties: { number: { type: string }, title: { type: string } } }
+        normativeType: { $ref: "#/components/schemas/NormativeType" }
+        controlObjective: { type: string, maxLength: 220 }
+        associatedRisk: { type: string, maxLength: 220 }
+        keywords: { type: array, items: { $ref: "#/components/schemas/KeywordRef" } }
+    CardDetail:
+      allOf:
+        - $ref: "#/components/schemas/CardSummary"
+        - type: object
+          properties:
+            evidence: { type: array, minItems: 2, maxItems: 4, items: { type: string } }
+            auditProcedure: { type: string }
+            techniques:
+              type: array
+              items:
+                type: object
+                properties: { slug: { type: string }, name: { type: string }, description: { type: string } }
+            sources:
+              type: array
+              items:
+                type: object
+                properties:
+                  title: { type: string }
+                  organization: { type: string }
+                  url: { type: string, format: uri }
+                  accessedAt: { type: string, format: date }
+                  locator: { type: [string, "null"] }
+            related:
+              type: array
+              items:
+                type: object
+                properties:
+                  slug: { type: string }
+                  title: { type: string }
+                  clauseNumber: { type: string }
+                  relationshipType: { type: string, enum: [related, complements, prerequisite, audited_with] }
+    SearchResult:
+      allOf:
+        - $ref: "#/components/schemas/CardSummary"
+        - type: object
+          properties:
+            score: { type: number }
+            matchedBy:
+              type: array
+              items:
+                type: string
+                enum: [exact_clause, clause_prefix, exact_keyword, title, synonym, full_text, fuzzy]
+    Stats:
+      type: object
+      properties:
+        standards: { type: integer }
+        editions: { type: integer }
+        publishedCards: { type: integer }
+        indexedKeywords: { type: integer }
+        cardsByStandard:
+          type: array
+          items:
+            type: object
+            properties: { code: { type: string }, shortName: { type: string }, count: { type: integer } }
+    NormativeUpdate:
+      type: object
+      properties:
+        standardCode: { type: string }
+        editionLabel: { type: string }
+        editionStatus: { $ref: "#/components/schemas/EditionStatus" }
+        title: { type: string }
+        summary: { type: string, maxLength: 400 }
+        publishedOn: { type: [string, "null"], format: date }
+        transitionNote: { type: [string, "null"] }
+        source:
+          type: object
+          properties:
+            title: { type: string }
+            organization: { type: string }
+            url: { type: string, format: uri }
+            accessedAt: { type: string, format: date }

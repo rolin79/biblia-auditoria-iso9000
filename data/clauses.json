@@ -1,0 +1,961 @@
+[
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "4",
+    "title": "Contexto de la organización",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso:9001:ed-5:v1:es"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "4.1",
+    "title": "Comprensión de la organización y de su contexto",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso:9001:ed-5:v1:es"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "4.2",
+    "title": "Comprensión de las necesidades y expectativas de las partes interesadas",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso:9001:ed-5:v1:es"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "4.3",
+    "title": "Determinación del alcance del sistema de gestión de la calidad",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso:9001:ed-5:v1:es"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "4.4",
+    "title": "Sistema de gestión de la calidad y sus procesos",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso:9001:ed-5:v1:es"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "5",
+    "title": "Liderazgo",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso:9001:ed-5:v1:es"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "5.1",
+    "title": "Liderazgo y compromiso",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso:9001:ed-5:v1:es"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "5.2",
+    "title": "Política",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso:9001:ed-5:v1:es"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "5.3",
+    "title": "Roles, responsabilidades y autoridades en la organización",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso:9001:ed-5:v1:es"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "6",
+    "title": "Planificación",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso:9001:ed-5:v1:es"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "6.1",
+    "title": "Acciones para abordar riesgos y oportunidades",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso:9001:ed-5:v1:es"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "6.2",
+    "title": "Objetivos de la calidad y planificación para lograrlos",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso:9001:ed-5:v1:es"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "6.3",
+    "title": "Planificación de los cambios",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso:9001:ed-5:v1:es"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "7",
+    "title": "Apoyo",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso:9001:ed-5:v1:es"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "7.1",
+    "title": "Recursos",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso:9001:ed-5:v1:es"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "7.1.1",
+    "title": "Generalidades",
+    "sourceUrl": "https://icontec.isolutions.iso.org"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "7.1.2",
+    "title": "Personas",
+    "sourceUrl": "https://icontec.isolutions.iso.org"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "7.1.3",
+    "title": "Infraestructura",
+    "sourceUrl": "https://icontec.isolutions.iso.org"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "7.1.4",
+    "title": "Ambiente para la operación de los procesos",
+    "sourceUrl": "https://icontec.isolutions.iso.org"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "7.1.5",
+    "title": "Recursos de seguimiento y medición",
+    "sourceUrl": "https://icontec.isolutions.iso.org"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "7.1.5.1",
+    "title": "Generalidades",
+    "sourceUrl": "https://icontec.isolutions.iso.org"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "7.1.5.2",
+    "title": "Trazabilidad de las mediciones",
+    "sourceUrl": "https://icontec.isolutions.iso.org"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "7.1.6",
+    "title": "Conocimientos de la organización",
+    "sourceUrl": "https://icontec.isolutions.iso.org"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "7.2",
+    "title": "Competencia",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso:9001:ed-5:v1:es"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "7.3",
+    "title": "Toma de conciencia",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso:9001:ed-5:v1:es"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "7.4",
+    "title": "Comunicación",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso:9001:ed-5:v1:es"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "7.5",
+    "title": "Información documentada",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso:9001:ed-5:v1:es"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "7.5.1",
+    "title": "Generalidades",
+    "sourceUrl": "https://icontec.isolutions.iso.org"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "7.5.2",
+    "title": "Creación y actualización",
+    "sourceUrl": "https://icontec.isolutions.iso.org"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "7.5.3",
+    "title": "Control de la información documentada",
+    "sourceUrl": "https://icontec.isolutions.iso.org"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "8",
+    "title": "Operación",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso:9001:ed-5:v1:es"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "8.1",
+    "title": "Planificación y control operacional",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso:9001:ed-5:v1:es"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "8.2",
+    "title": "Requisitos para los productos y servicios",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso:9001:ed-5:v1:es"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "8.2.1",
+    "title": "Comunicación con el cliente",
+    "sourceUrl": "https://icontec.isolutions.iso.org"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "8.2.2",
+    "title": "Determinación de los requisitos para los productos y servicios",
+    "sourceUrl": "https://icontec.isolutions.iso.org"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "8.2.3",
+    "title": "Revisión de los requisitos para los productos y servicios",
+    "sourceUrl": "https://icontec.isolutions.iso.org"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "8.2.4",
+    "title": "Cambios en los requisitos para los productos y servicios",
+    "sourceUrl": "https://icontec.isolutions.iso.org"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "8.3",
+    "title": "Diseño y desarrollo de los productos y servicios",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso:9001:ed-5:v1:es"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "8.3.1",
+    "title": "Generalidades",
+    "sourceUrl": "https://icontec.isolutions.iso.org"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "8.3.2",
+    "title": "Planificación del diseño y desarrollo",
+    "sourceUrl": "https://icontec.isolutions.iso.org"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "8.3.3",
+    "title": "Entradas para el diseño y desarrollo",
+    "sourceUrl": "https://icontec.isolutions.iso.org"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "8.3.4",
+    "title": "Controles del diseño y desarrollo",
+    "sourceUrl": "https://icontec.isolutions.iso.org"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "8.3.5",
+    "title": "Salidas del diseño y desarrollo",
+    "sourceUrl": "https://icontec.isolutions.iso.org"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "8.3.6",
+    "title": "Cambios del diseño y desarrollo",
+    "sourceUrl": "https://icontec.isolutions.iso.org"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "8.4",
+    "title": "Control de los procesos, productos y servicios suministrados externamente",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso:9001:ed-5:v1:es"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "8.4.1",
+    "title": "Generalidades",
+    "sourceUrl": "https://icontec.isolutions.iso.org"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "8.4.2",
+    "title": "Tipo y alcance del control",
+    "sourceUrl": "https://icontec.isolutions.iso.org"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "8.4.3",
+    "title": "Información para los proveedores externos",
+    "sourceUrl": "https://icontec.isolutions.iso.org"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "8.5",
+    "title": "Producción y provisión del servicio",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso:9001:ed-5:v1:es"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "8.5.1",
+    "title": "Control de la producción y de la provisión del servicio",
+    "sourceUrl": "https://icontec.isolutions.iso.org"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "8.5.2",
+    "title": "Identificación y trazabilidad",
+    "sourceUrl": "https://icontec.isolutions.iso.org"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "8.5.3",
+    "title": "Propiedad perteneciente a los clientes o proveedores externos",
+    "sourceUrl": "https://icontec.isolutions.iso.org"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "8.5.4",
+    "title": "Preservación",
+    "sourceUrl": "https://icontec.isolutions.iso.org"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "8.5.5",
+    "title": "Actividades posteriores a la entrega",
+    "sourceUrl": "https://icontec.isolutions.iso.org"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "8.5.6",
+    "title": "Control de los cambios",
+    "sourceUrl": "https://icontec.isolutions.iso.org"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "8.6",
+    "title": "Liberación de los productos y servicios",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso:9001:ed-5:v1:es"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "8.7",
+    "title": "Control de las salidas no conformes",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso:ts:9002:ed-1:v1:es"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "9",
+    "title": "Evaluación del desempeño",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso:ts:9002:ed-1:v1:es"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "9.1",
+    "title": "Seguimiento, medición, análisis y evaluación",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso:ts:9002:ed-1:v1:es"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "9.1.1",
+    "title": "Generalidades",
+    "sourceUrl": "https://icontec.isolutions.iso.org"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "9.1.2",
+    "title": "Satisfacción del cliente",
+    "sourceUrl": "https://icontec.isolutions.iso.org"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "9.1.3",
+    "title": "Análisis y evaluación",
+    "sourceUrl": "https://icontec.isolutions.iso.org"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "9.2",
+    "title": "Auditoría interna",
+    "sourceUrl": "https://icontec.isolutions.iso.org"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "9.3",
+    "title": "Revisión por la dirección",
+    "sourceUrl": "https://icontec.isolutions.iso.org"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "9.3.1",
+    "title": "Generalidades",
+    "sourceUrl": "https://icontec.isolutions.iso.org"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "9.3.2",
+    "title": "Entradas de la revisión por la dirección",
+    "sourceUrl": "https://icontec.isolutions.iso.org"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "9.3.3",
+    "title": "Salidas de la revisión por la dirección",
+    "sourceUrl": "https://icontec.isolutions.iso.org"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "10",
+    "title": "Mejora",
+    "sourceUrl": "https://icontec.isolutions.iso.org"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "10.1",
+    "title": "Generalidades",
+    "sourceUrl": "https://icontec.isolutions.iso.org"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "10.2",
+    "title": "No conformidad y acción correctiva",
+    "sourceUrl": "https://icontec.isolutions.iso.org"
+  },
+  {
+    "standard": "iso-9001",
+    "edition": 2015,
+    "number": "10.3",
+    "title": "Mejora continua",
+    "sourceUrl": "https://icontec.isolutions.iso.org"
+  },
+  {
+    "standard": "iso-19011",
+    "edition": 2018,
+    "number": "4",
+    "title": "Principios de auditoría",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso:19011:ed-3:v1:es"
+  },
+  {
+    "standard": "iso-19011",
+    "edition": 2018,
+    "number": "5",
+    "title": "Gestión de un programa de auditoría",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso:19011:ed-3:v1:es"
+  },
+  {
+    "standard": "iso-19011",
+    "edition": 2018,
+    "number": "5.1",
+    "title": "Generalidades",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso:19011:ed-3:v1:es"
+  },
+  {
+    "standard": "iso-19011",
+    "edition": 2018,
+    "number": "5.2",
+    "title": "Establecimiento de los objetivos del programa de auditoría",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso:19011:ed-3:v1:es"
+  },
+  {
+    "standard": "iso-19011",
+    "edition": 2018,
+    "number": "5.3",
+    "title": "Determinación y evaluación de los riesgos y oportunidades del programa de auditoría",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso:19011:ed-3:v1:es"
+  },
+  {
+    "standard": "iso-19011",
+    "edition": 2018,
+    "number": "5.4",
+    "title": "Establecimiento del programa de auditoría",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso:19011:ed-3:v1:es"
+  },
+  {
+    "standard": "iso-19011",
+    "edition": 2018,
+    "number": "5.5",
+    "title": "Implementación del programa de auditoría",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso:19011:ed-3:v1:es"
+  },
+  {
+    "standard": "iso-19011",
+    "edition": 2018,
+    "number": "5.6",
+    "title": "Seguimiento del programa de auditoría",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso:19011:ed-3:v1:es"
+  },
+  {
+    "standard": "iso-19011",
+    "edition": 2018,
+    "number": "5.7",
+    "title": "Revisión y mejora del programa de auditoría",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso:19011:ed-3:v1:es"
+  },
+  {
+    "standard": "iso-19011",
+    "edition": 2018,
+    "number": "6",
+    "title": "Realización de una auditoría",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso:19011:ed-3:v1:es"
+  },
+  {
+    "standard": "iso-19011",
+    "edition": 2018,
+    "number": "6.1",
+    "title": "Generalidades",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso:19011:ed-3:v1:es"
+  },
+  {
+    "standard": "iso-19011",
+    "edition": 2018,
+    "number": "6.2",
+    "title": "Inicio de la auditoría",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso:19011:ed-3:v1:es"
+  },
+  {
+    "standard": "iso-19011",
+    "edition": 2018,
+    "number": "6.3",
+    "title": "Preparación de las actividades de auditoría",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso:19011:ed-3:v1:es"
+  },
+  {
+    "standard": "iso-19011",
+    "edition": 2018,
+    "number": "6.4",
+    "title": "Realización de las actividades de auditoría",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso:19011:ed-3:v1:es"
+  },
+  {
+    "standard": "iso-19011",
+    "edition": 2018,
+    "number": "6.5",
+    "title": "Preparación y distribución del informe de la auditoría",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso:19011:ed-3:v1:es"
+  },
+  {
+    "standard": "iso-19011",
+    "edition": 2018,
+    "number": "6.6",
+    "title": "Finalización de la auditoría",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso:19011:ed-3:v1:es"
+  },
+  {
+    "standard": "iso-19011",
+    "edition": 2018,
+    "number": "6.7",
+    "title": "Realización de las actividades de seguimiento de una auditoría",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso:19011:ed-3:v1:es"
+  },
+  {
+    "standard": "iso-19011",
+    "edition": 2018,
+    "number": "7",
+    "title": "Competencia y evaluación de los auditores",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso:19011:ed-3:v1:es"
+  },
+  {
+    "standard": "iso-19011",
+    "edition": 2018,
+    "number": "7.1",
+    "title": "Generalidades",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso:19011:ed-3:v1:es"
+  },
+  {
+    "standard": "iso-19011",
+    "edition": 2018,
+    "number": "7.2",
+    "title": "Determinación de la competencia del auditor",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso:19011:ed-3:v1:es"
+  },
+  {
+    "standard": "iso-19011",
+    "edition": 2018,
+    "number": "7.3",
+    "title": "Establecimiento de los criterios de evaluación del auditor",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso:19011:ed-3:v1:es"
+  },
+  {
+    "standard": "iso-19011",
+    "edition": 2018,
+    "number": "7.4",
+    "title": "Selección del método apropiado de evaluación del auditor",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso:19011:ed-3:v1:es"
+  },
+  {
+    "standard": "iso-19011",
+    "edition": 2018,
+    "number": "7.5",
+    "title": "Realización de la evaluación del auditor",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso:19011:ed-3:v1:es"
+  },
+  {
+    "standard": "iso-19011",
+    "edition": 2018,
+    "number": "7.6",
+    "title": "Mantenimiento y mejora de la competencia del auditor",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso:19011:ed-3:v1:es"
+  },
+  {
+    "standard": "iso-iec-ieee-90003",
+    "edition": 2018,
+    "number": "4",
+    "title": "Context of the organization",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso-iec-ieee:90003:ed-1:v1:en"
+  },
+  {
+    "standard": "iso-iec-ieee-90003",
+    "edition": 2018,
+    "number": "4.1",
+    "title": "Understanding the organization and its context",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso-iec-ieee:90003:ed-1:v1:en"
+  },
+  {
+    "standard": "iso-iec-ieee-90003",
+    "edition": 2018,
+    "number": "4.2",
+    "title": "Understanding the needs and expectations of interested parties",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso-iec-ieee:90003:ed-1:v1:en"
+  },
+  {
+    "standard": "iso-iec-ieee-90003",
+    "edition": 2018,
+    "number": "4.3",
+    "title": "Determining the scope of the quality management system",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso-iec-ieee:90003:ed-1:v1:en"
+  },
+  {
+    "standard": "iso-iec-ieee-90003",
+    "edition": 2018,
+    "number": "4.4",
+    "title": "Quality management system and its processes",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso-iec-ieee:90003:ed-1:v1:en"
+  },
+  {
+    "standard": "iso-iec-ieee-90003",
+    "edition": 2018,
+    "number": "5",
+    "title": "Leadership",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso-iec-ieee:90003:ed-1:v1:en"
+  },
+  {
+    "standard": "iso-iec-ieee-90003",
+    "edition": 2018,
+    "number": "5.1",
+    "title": "Leadership and commitment",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso-iec-ieee:90003:ed-1:v1:en"
+  },
+  {
+    "standard": "iso-iec-ieee-90003",
+    "edition": 2018,
+    "number": "5.2",
+    "title": "Policy",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso-iec-ieee:90003:ed-1:v1:en"
+  },
+  {
+    "standard": "iso-iec-ieee-90003",
+    "edition": 2018,
+    "number": "5.3",
+    "title": "Organizational roles, responsibilities and authorities",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso-iec-ieee:90003:ed-1:v1:en"
+  },
+  {
+    "standard": "iso-iec-ieee-90003",
+    "edition": 2018,
+    "number": "6",
+    "title": "Planning",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso-iec-ieee:90003:ed-1:v1:en"
+  },
+  {
+    "standard": "iso-iec-ieee-90003",
+    "edition": 2018,
+    "number": "6.1",
+    "title": "Actions to address risks and opportunities",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso-iec-ieee:90003:ed-1:v1:en"
+  },
+  {
+    "standard": "iso-iec-ieee-90003",
+    "edition": 2018,
+    "number": "6.2",
+    "title": "Quality objectives and planning to achieve them",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso-iec-ieee:90003:ed-1:v1:en"
+  },
+  {
+    "standard": "iso-iec-ieee-90003",
+    "edition": 2018,
+    "number": "6.3",
+    "title": "Planning of changes",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso-iec-ieee:90003:ed-1:v1:en"
+  },
+  {
+    "standard": "iso-iec-ieee-90003",
+    "edition": 2018,
+    "number": "7",
+    "title": "Support",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso-iec-ieee:90003:ed-1:v1:en"
+  },
+  {
+    "standard": "iso-iec-ieee-90003",
+    "edition": 2018,
+    "number": "7.1",
+    "title": "Resources",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso-iec-ieee:90003:ed-1:v1:en"
+  },
+  {
+    "standard": "iso-iec-ieee-90003",
+    "edition": 2018,
+    "number": "7.2",
+    "title": "Competence",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso-iec-ieee:90003:ed-1:v1:en"
+  },
+  {
+    "standard": "iso-iec-ieee-90003",
+    "edition": 2018,
+    "number": "7.3",
+    "title": "Awareness",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso-iec-ieee:90003:ed-1:v1:en"
+  },
+  {
+    "standard": "iso-iec-ieee-90003",
+    "edition": 2018,
+    "number": "7.4",
+    "title": "Communication",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso-iec-ieee:90003:ed-1:v1:en"
+  },
+  {
+    "standard": "iso-iec-ieee-90003",
+    "edition": 2018,
+    "number": "7.5",
+    "title": "Documented information",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso-iec-ieee:90003:ed-1:v1:en"
+  },
+  {
+    "standard": "iso-iec-ieee-90003",
+    "edition": 2018,
+    "number": "8",
+    "title": "Operation",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso-iec-ieee:90003:ed-1:v1:en"
+  },
+  {
+    "standard": "iso-iec-ieee-90003",
+    "edition": 2018,
+    "number": "8.1",
+    "title": "Operational planning and control",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso-iec-ieee:90003:ed-1:v1:en"
+  },
+  {
+    "standard": "iso-iec-ieee-90003",
+    "edition": 2018,
+    "number": "8.2",
+    "title": "Requirements for products and services",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso-iec-ieee:90003:ed-1:v1:en"
+  },
+  {
+    "standard": "iso-iec-ieee-90003",
+    "edition": 2018,
+    "number": "8.3",
+    "title": "Design and development of products and services",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso-iec-ieee:90003:ed-1:v1:en"
+  },
+  {
+    "standard": "iso-iec-ieee-90003",
+    "edition": 2018,
+    "number": "8.4",
+    "title": "Control of externally provided processes, products and services",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso-iec-ieee:90003:ed-1:v1:en"
+  },
+  {
+    "standard": "iso-iec-ieee-90003",
+    "edition": 2018,
+    "number": "8.5",
+    "title": "Production and service provision",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso-iec-ieee:90003:ed-1:v1:en"
+  },
+  {
+    "standard": "iso-iec-ieee-90003",
+    "edition": 2018,
+    "number": "8.6",
+    "title": "Release of products and services",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso-iec-ieee:90003:ed-1:v1:en"
+  },
+  {
+    "standard": "iso-iec-ieee-90003",
+    "edition": 2018,
+    "number": "8.7",
+    "title": "Control of nonconforming outputs",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso-iec-ieee:90003:ed-1:v1:en"
+  },
+  {
+    "standard": "iso-iec-ieee-90003",
+    "edition": 2018,
+    "number": "9",
+    "title": "Performance evaluation",
+    "sourceUrl": "https://www.iso.org/obp/ui/#iso:std:iso-iec-ieee:90003:ed-1:v1:en"
+  },
+  {
+    "standard": "iso-iec-ieee-90003",
+    "edition": 2018,
+    "number": "7.1.3",
+    "title": "Infrastructure",
+    "sourceUrl": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiecieee90003%7Bed1.0%7Den.pdf"
+  },
+  {
+    "standard": "iso-iec-ieee-90003",
+    "edition": 2018,
+    "number": "7.5.3",
+    "title": "Control of documented information",
+    "sourceUrl": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiecieee90003%7Bed1.0%7Den.pdf"
+  },
+  {
+    "standard": "iso-iec-ieee-90003",
+    "edition": 2018,
+    "number": "8.3.4",
+    "title": "Design and development controls",
+    "sourceUrl": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiecieee90003%7Bed1.0%7Den.pdf"
+  },
+  {
+    "standard": "iso-iec-ieee-90003",
+    "edition": 2018,
+    "number": "8.3.6",
+    "title": "Design and development changes",
+    "sourceUrl": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiecieee90003%7Bed1.0%7Den.pdf"
+  },
+  {
+    "standard": "iso-iec-ieee-90003",
+    "edition": 2018,
+    "number": "8.5.5",
+    "title": "Post-delivery activities",
+    "sourceUrl": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiecieee90003%7Bed1.0%7Den.pdf"
+  },
+  {
+    "standard": "iso-iec-ieee-90003",
+    "edition": 2018,
+    "number": "8.5.6",
+    "title": "Control of changes",
+    "sourceUrl": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiecieee90003%7Bed1.0%7Den.pdf"
+  },
+  {
+    "standard": "iso-iec-ieee-90003",
+    "edition": 2018,
+    "number": "9.1",
+    "title": "Monitoring, measurement, analysis and evaluation",
+    "sourceUrl": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiecieee90003%7Bed1.0%7Den.pdf"
+  },
+  {
+    "standard": "iso-iec-ieee-90003",
+    "edition": 2018,
+    "number": "9.2",
+    "title": "Internal audit",
+    "sourceUrl": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiecieee90003%7Bed1.0%7Den.pdf"
+  },
+  {
+    "standard": "iso-iec-ieee-90003",
+    "edition": 2018,
+    "number": "10",
+    "title": "Improvement",
+    "sourceUrl": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiecieee90003%7Bed1.0%7Den.pdf"
+  },
+  {
+    "standard": "iso-iec-ieee-90003",
+    "edition": 2018,
+    "number": "10.2",
+    "title": "Nonconformity and corrective action",
+    "sourceUrl": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiecieee90003%7Bed1.0%7Den.pdf"
+  },
+  {
+    "standard": "iso-19011",
+    "edition": 2018,
+    "number": "6.4.7",
+    "title": "Recopilación y verificación de la información",
+    "sourceUrl": "https://tienda.aenor.com/p/norma-une-en-iso-19011-2018-n0060855"
+  },
+  {
+    "standard": "iso-19011",
+    "edition": 2018,
+    "number": "6.4.8",
+    "title": "Generación de hallazgos de la auditoría",
+    "sourceUrl": "https://tienda.aenor.com/p/norma-une-en-iso-19011-2018-n0060855"
+  },
+  {
+    "standard": "iso-19011",
+    "edition": 2018,
+    "number": "6.4.9",
+    "title": "Determinación de las conclusiones de la auditoría",
+    "sourceUrl": "https://tienda.aenor.com/p/norma-une-en-iso-19011-2018-n0060855"
+  },
+  {
+    "standard": "iso-iec-ieee-90003",
+    "edition": 2018,
+    "number": "10.3",
+    "title": "Continual improvement",
+    "sourceUrl": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiecieee90003%7Bed1.0%7Den.pdf"
+  }
+]

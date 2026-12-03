@@ -1,0 +1,9 @@
+# Proyecto único (no monorepo). Este archivo solo define qué dependencias
+# pueden ejecutar scripts de instalación (pnpm 10 los bloquea por defecto).
+onlyBuiltDependencies:
+  - "@prisma/engines"
+  - "@tailwindcss/oxide"
+  - esbuild
+  - prisma
+  - sharp
+  - unrs-resolver

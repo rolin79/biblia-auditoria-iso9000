@@ -1,0 +1,77 @@
+[
+  {
+    "code": "iso-9001",
+    "name": "Sistemas de gestión de la calidad — Requisitos",
+    "shortName": "ISO 9001",
+    "description": "Requisitos de un sistema de gestión de la calidad. Es la norma certificable de la familia ISO 9000: sus numerales son requisitos que una organización debe cumplir y que un auditor verifica con evidencia.",
+    "normativeType": "requirement",
+    "sortOrder": 1,
+    "editions": [
+      {
+        "year": 2015,
+        "editionNumber": 5,
+        "versionLabel": "ISO 9001:2015",
+        "publicationDate": null,
+        "status": "superseded",
+        "isAcademicBase": true,
+        "officialUrl": "https://www.iso.org/standard/62085.html"
+      },
+      {
+        "year": 2026,
+        "editionNumber": 6,
+        "versionLabel": "ISO 9001:2026",
+        "publicationDate": "2026-09-16",
+        "status": "current",
+        "isAcademicBase": false,
+        "officialUrl": "https://www.iso.org/standard/9001"
+      }
+    ]
+  },
+  {
+    "code": "iso-19011",
+    "name": "Directrices para la auditoría de los sistemas de gestión",
+    "shortName": "ISO 19011",
+    "description": "Directrices para auditar sistemas de gestión: principios de auditoría, gestión del programa, realización de auditorías y competencia de los auditores. No es certificable; orienta cómo auditar.",
+    "normativeType": "guideline",
+    "sortOrder": 2,
+    "editions": [
+      {
+        "year": 2018,
+        "editionNumber": 3,
+        "versionLabel": "ISO 19011:2018",
+        "publicationDate": null,
+        "status": "withdrawn",
+        "isAcademicBase": true,
+        "officialUrl": "https://www.iso.org/standard/70017.html"
+      },
+      {
+        "year": 2026,
+        "editionNumber": 4,
+        "versionLabel": "ISO 19011:2026",
+        "publicationDate": null,
+        "status": "current",
+        "isAcademicBase": false,
+        "officialUrl": "https://committee.iso.org/standard/19011"
+      }
+    ]
+  },
+  {
+    "code": "iso-iec-ieee-90003",
+    "name": "Ingeniería de software — Directrices para la aplicación de ISO 9001:2015 al software",
+    "shortName": "ISO/IEC/IEEE 90003",
+    "description": "Orientación para aplicar ISO 9001:2015 a la adquisición, el suministro, el desarrollo, la operación y el mantenimiento de software. No es certificable. El título oficial solo existe en inglés; el nombre en español es una traducción del equipo.",
+    "normativeType": "guidance",
+    "sortOrder": 3,
+    "editions": [
+      {
+        "year": 2018,
+        "editionNumber": 1,
+        "versionLabel": "ISO/IEC/IEEE 90003:2018",
+        "publicationDate": null,
+        "status": "current",
+        "isAcademicBase": true,
+        "officialUrl": "https://www.iso.org/standard/74348.html"
+      }
+    ]
+  }
+]

@@ -1,0 +1,4637 @@
+{
+  "summary": {
+    "generatedAt": "2026-12-03T02:31:45.251Z",
+    "weights": {
+      "exactClause": 1000,
+      "exactTitle": 800,
+      "exactKeyword": 700,
+      "title": 500,
+      "synonym": 350,
+      "clausePrefix": 300,
+      "keywordPartial": 200,
+      "ftsRank": 100,
+      "titleSimilarity": 60,
+      "trigram": 50,
+      "parentWithSpecificChild": 1
+    },
+    "environment": {
+      "os": "Windows_NT 10.0.26300",
+      "cpu": "Intel(R) Core(TM) i5-10300H CPU @ 2.50GHz",
+      "cores": 8,
+      "ramGb": 16,
+      "node": "v24.14.0",
+      "runsPerQuery": 7
+    },
+    "calibracion": {
+      "consultas": 116,
+      "top1Estricto": {
+        "n": 50,
+        "d": 51,
+        "pct": 98
+      },
+      "top1ConRespuesta": {
+        "n": 112,
+        "d": 113,
+        "pct": 99.1
+      },
+      "top3ConRespuesta": {
+        "n": 113,
+        "d": 113,
+        "pct": 100
+      },
+      "mrrEstricto": {
+        "valor": 0.996,
+        "d": 113
+      },
+      "mrrAmplio": {
+        "valor": 1,
+        "d": 113
+      },
+      "palabrasClaveTop1": {
+        "n": 45,
+        "d": 45,
+        "pct": 100
+      },
+      "palabrasClaveTop3": {
+        "n": 45,
+        "d": 45,
+        "pct": 100
+      },
+      "estadoVacio": {
+        "n": 3,
+        "d": 3,
+        "pct": 100
+      },
+      "sinResultados": [],
+      "duplicados": 0,
+      "correcciones": 19,
+      "aproximados": 0
+    },
+    "independiente": {
+      "consultas": 46,
+      "top1Estricto": {
+        "n": 37,
+        "d": 38,
+        "pct": 97.4
+      },
+      "top1ConRespuesta": {
+        "n": 40,
+        "d": 41,
+        "pct": 97.6
+      },
+      "top3ConRespuesta": {
+        "n": 41,
+        "d": 41,
+        "pct": 100
+      },
+      "mrrEstricto": {
+        "valor": 0.988,
+        "d": 41
+      },
+      "mrrAmplio": {
+        "valor": 0.988,
+        "d": 41
+      },
+      "palabrasClaveTop1": {
+        "n": 0,
+        "d": 0,
+        "pct": null
+      },
+      "palabrasClaveTop3": {
+        "n": 0,
+        "d": 0,
+        "pct": null
+      },
+      "estadoVacio": {
+        "n": 5,
+        "d": 5,
+        "pct": 100
+      },
+      "sinResultados": [],
+      "duplicados": 0,
+      "correcciones": 6,
+      "aproximados": 0
+    },
+    "negativos": {
+      "consultas": 12,
+      "top1Estricto": {
+        "n": 0,
+        "d": 0,
+        "pct": null
+      },
+      "top1ConRespuesta": {
+        "n": 0,
+        "d": 0,
+        "pct": null
+      },
+      "top3ConRespuesta": {
+        "n": 0,
+        "d": 0,
+        "pct": null
+      },
+      "mrrEstricto": {
+        "valor": null,
+        "d": 0
+      },
+      "mrrAmplio": {
+        "valor": null,
+        "d": 0
+      },
+      "palabrasClaveTop1": {
+        "n": 0,
+        "d": 0,
+        "pct": null
+      },
+      "palabrasClaveTop3": {
+        "n": 0,
+        "d": 0,
+        "pct": null
+      },
+      "estadoVacio": {
+        "n": 12,
+        "d": 12,
+        "pct": 100
+      },
+      "sinResultados": [],
+      "duplicados": 0,
+      "correcciones": 0,
+      "aproximados": 0
+    },
+    "latencyMs": {
+      "samples": 1218,
+      "median": 15.6,
+      "p95": 26.6,
+      "max": 134.3
+    }
+  },
+  "results": {
+    "calibracion": [
+      {
+        "q": "Trazabilidad",
+        "category": "obligatoria",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "9001:8.5.2"
+        ],
+        "got": [
+          "9001:8.5.2",
+          "90003:8.2",
+          "9001:7.1.5",
+          "9001:8.5",
+          "9001:8.5.4"
+        ],
+        "total": 7,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 18.750499999999988
+      },
+      {
+        "q": "Trasabilidad",
+        "category": "obligatoria",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "9001:8.5.2"
+        ],
+        "got": [
+          "9001:8.5.2",
+          "90003:8.2",
+          "9001:7.1.5",
+          "9001:8.5",
+          "9001:8.5.4"
+        ],
+        "total": 7,
+        "fuzzy": false,
+        "correctedQuery": "trazabilidad",
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 18.90370000000007
+      },
+      {
+        "q": "No conformidades",
+        "category": "obligatoria",
+        "filters": null,
+        "ambiguous": true,
+        "empty": false,
+        "expectedTop1": [
+          "9001:8.7",
+          "9001:10.2"
+        ],
+        "got": [
+          "9001:8.7",
+          "9001:10.2",
+          "90003:10.2",
+          "90003:8.7",
+          "19011:6.4.8"
+        ],
+        "total": 29,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 29.998099999999795
+      },
+      {
+        "q": "Acción correctiva",
+        "category": "obligatoria",
+        "filters": null,
+        "ambiguous": true,
+        "empty": false,
+        "expectedTop1": [
+          "9001:10.2",
+          "90003:10.2"
+        ],
+        "got": [
+          "9001:10.2",
+          "90003:10.2",
+          "9001:8.7",
+          "90003:8.7",
+          "9001:9.2"
+        ],
+        "total": 6,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 17.6563000000001
+      },
+      {
+        "q": "Evidencia de auditoría",
+        "category": "obligatoria",
+        "filters": null,
+        "ambiguous": true,
+        "empty": false,
+        "expectedTop1": [
+          "19011:6.4.7"
+        ],
+        "got": [
+          "19011:6.4.7",
+          "19011:6.4",
+          "19011:5.2",
+          "19011:4",
+          "9001:9.2"
+        ],
+        "total": 17,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 27.539400000000114
+      },
+      {
+        "q": "Hallazgos",
+        "category": "obligatoria",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "19011:6.4.8"
+        ],
+        "got": [
+          "19011:6.4.8",
+          "19011:6.7",
+          "19011:6.4",
+          "19011:6.5",
+          "9001:9.2"
+        ],
+        "total": 12,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 23.08739999999989
+      },
+      {
+        "q": "Conclusiones de auditoría",
+        "category": "obligatoria",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "19011:6.4.9"
+        ],
+        "got": [
+          "19011:6.4.9",
+          "19011:6.4",
+          "19011:6.5",
+          "19011:5.7",
+          "19011:6.2"
+        ],
+        "total": 7,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 20.861599999999726
+      },
+      {
+        "q": "Principios de auditoría",
+        "category": "obligatoria",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "19011:4"
+        ],
+        "got": [
+          "19011:4"
+        ],
+        "total": 1,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 16.115699999999833
+      },
+      {
+        "q": "Control de versiones",
+        "category": "obligatoria",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "90003:7.5.3"
+        ],
+        "got": [
+          "90003:7.5.3",
+          "9001:7.5.3",
+          "9001:7.5",
+          "90003:8.5",
+          "90003:8.5.6"
+        ],
+        "total": 10,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 20.584299999999985
+      },
+      {
+        "q": "Liberación de software",
+        "category": "obligatoria",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "90003:8.6"
+        ],
+        "got": [
+          "90003:8.6",
+          "9001:8.6",
+          "90003:9.2"
+        ],
+        "total": 3,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 14.028200000000197
+      },
+      {
+        "q": "Pruebas de software",
+        "category": "obligatoria",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "90003:8.3.4"
+        ],
+        "got": [
+          "90003:8.3.4",
+          "90003:8.6",
+          "90003:7.2",
+          "90003:9.2",
+          "90003:4.4"
+        ],
+        "total": 12,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 18.866100000000188
+      },
+      {
+        "q": "Satisfaccion del cliente",
+        "category": "obligatoria",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "9001:9.1.2"
+        ],
+        "got": [
+          "9001:9.1.2",
+          "9001:8.2.1",
+          "9001:8.2",
+          "9001:8.5.5",
+          "9001:4.3"
+        ],
+        "total": 7,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 14.94210000000021
+      },
+      {
+        "q": "8.5.6",
+        "category": "obligatoria",
+        "filters": null,
+        "ambiguous": true,
+        "empty": false,
+        "expectedTop1": [
+          "9001:8.5.6",
+          "90003:8.5.6"
+        ],
+        "got": [
+          "9001:8.5.6",
+          "90003:8.5.6",
+          "9001:8.5",
+          "90003:8.5"
+        ],
+        "total": 4,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 11.246399999999994
+      },
+      {
+        "q": "ISO 90003 8.6",
+        "category": "obligatoria",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "90003:8.6"
+        ],
+        "got": [
+          "90003:8.6"
+        ],
+        "total": 1,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 8.825000000000273
+      },
+      {
+        "q": "ISO 19011 7.4",
+        "category": "obligatoria",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "19011:7.4"
+        ],
+        "got": [
+          "19011:7.4"
+        ],
+        "total": 1,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 8.423999999999978
+      },
+      {
+        "q": "zxqv plmokn",
+        "category": "obligatoria",
+        "filters": null,
+        "ambiguous": false,
+        "empty": true,
+        "expectedTop1": [],
+        "got": [],
+        "total": 0,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": null,
+        "rrBroad": null,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 24.876800000000003
+      },
+      {
+        "q": "satisfacion del cliente",
+        "category": "ortografia",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "9001:9.1.2"
+        ],
+        "got": [
+          "9001:9.1.2",
+          "9001:8.2.1",
+          "9001:8.2",
+          "9001:8.5.5",
+          "9001:4.3"
+        ],
+        "total": 7,
+        "fuzzy": false,
+        "correctedQuery": "satisfaccion del cliente",
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 14.688000000000102
+      },
+      {
+        "q": "hallasgos",
+        "category": "ortografia",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "19011:6.4.8"
+        ],
+        "got": [
+          "19011:6.4.8",
+          "19011:6.7",
+          "19011:6.4",
+          "19011:6.5",
+          "9001:9.2"
+        ],
+        "total": 12,
+        "fuzzy": false,
+        "correctedQuery": "hallazgos",
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 16.426899999999932
+      },
+      {
+        "q": "evidensia de auditoria",
+        "category": "ortografia",
+        "filters": null,
+        "ambiguous": true,
+        "empty": false,
+        "expectedTop1": [
+          "19011:6.4.7"
+        ],
+        "got": [
+          "19011:6.4.7",
+          "19011:6.4",
+          "19011:5.2",
+          "19011:4",
+          "9001:9.2"
+        ],
+        "total": 17,
+        "fuzzy": false,
+        "correctedQuery": "evidencia de auditoria",
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 22.253400000000056
+      },
+      {
+        "q": "liberacion de sofware",
+        "category": "ortografia",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "90003:8.6"
+        ],
+        "got": [
+          "90003:8.6",
+          "9001:8.6",
+          "90003:9.2"
+        ],
+        "total": 3,
+        "fuzzy": false,
+        "correctedQuery": "liberacion de software",
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 13.785800000000108
+      },
+      {
+        "q": "pruebas de sofware",
+        "category": "ortografia",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "90003:8.3.4"
+        ],
+        "got": [
+          "90003:8.3.4",
+          "90003:8.6",
+          "90003:7.2",
+          "90003:9.2",
+          "90003:4.4"
+        ],
+        "total": 12,
+        "fuzzy": false,
+        "correctedQuery": "pruebas de software",
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 18.452899999999772
+      },
+      {
+        "q": "control de vesiones",
+        "category": "ortografia",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "90003:7.5.3"
+        ],
+        "got": [
+          "90003:7.5.3",
+          "9001:7.5.3",
+          "9001:7.5",
+          "90003:8.5",
+          "90003:8.5.6"
+        ],
+        "total": 10,
+        "fuzzy": false,
+        "correctedQuery": "control de versiones",
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 20.102200000000266
+      },
+      {
+        "q": "liderasgo",
+        "category": "ortografia",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "9001:5.1"
+        ],
+        "got": [
+          "9001:5.1",
+          "9001:9.3"
+        ],
+        "total": 2,
+        "fuzzy": false,
+        "correctedQuery": "liderazgo",
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 13.682200000000194
+      },
+      {
+        "q": "provedores externos",
+        "category": "ortografia",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "9001:8.4"
+        ],
+        "got": [
+          "9001:8.4.2",
+          "9001:8.4",
+          "90003:8.4",
+          "9001:8.5.3",
+          "9001:7.1"
+        ],
+        "total": 6,
+        "fuzzy": false,
+        "correctedQuery": "proveedores externos",
+        "top1Ok": false,
+        "top3Ok": true,
+        "rrStrict": 0.5,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 15.836999999999534
+      },
+      {
+        "q": "confidencialiad",
+        "category": "ortografia",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "19011:4",
+          "19011:6.6"
+        ],
+        "got": [
+          "19011:4",
+          "19011:6.6",
+          "19011:6.2",
+          "19011:6.5"
+        ],
+        "total": 4,
+        "fuzzy": false,
+        "correctedQuery": "confidencialidad",
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 13.808099999999286
+      },
+      {
+        "q": "indepedencia",
+        "category": "ortografia",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "19011:4"
+        ],
+        "got": [
+          "19011:4",
+          "9001:9.2"
+        ],
+        "total": 2,
+        "fuzzy": false,
+        "correctedQuery": "independencia",
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 12.948899999999412
+      },
+      {
+        "q": "politica de calida",
+        "category": "ortografia",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "9001:5.2"
+        ],
+        "got": [
+          "9001:5.2",
+          "9001:6.2",
+          "9001:7.3"
+        ],
+        "total": 3,
+        "fuzzy": false,
+        "correctedQuery": "politica de calidad",
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 12.971400000000358
+      },
+      {
+        "q": "requisitos de sotfware",
+        "category": "ortografia",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "90003:8.2"
+        ],
+        "got": [
+          "90003:8.2",
+          "90003:9.2",
+          "90003:8.4",
+          "90003:7.2",
+          "90003:8.3.6"
+        ],
+        "total": 7,
+        "fuzzy": false,
+        "correctedQuery": "requisitos de software",
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 16.52139999999963
+      },
+      {
+        "q": "mantenimiento de sofware",
+        "category": "ortografia",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "90003:8.5.5"
+        ],
+        "got": [
+          "90003:8.5.5",
+          "9001:8.5.5",
+          "90003:7.1.3",
+          "90003:7.2",
+          "90003:8.3"
+        ],
+        "total": 6,
+        "fuzzy": false,
+        "correctedQuery": "mantenimiento de software",
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 15.628000000000611
+      },
+      {
+        "q": "gestion de defetos",
+        "category": "ortografia",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "90003:8.7"
+        ],
+        "got": [
+          "90003:8.7",
+          "90003:10.2",
+          "90003:8.5"
+        ],
+        "total": 3,
+        "fuzzy": false,
+        "correctedQuery": "gestion de defectos",
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 15.54780000000028
+      },
+      {
+        "q": "competensia del auditor",
+        "category": "ortografia",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "19011:7.2"
+        ],
+        "got": [
+          "19011:7.2",
+          "19011:7.6",
+          "19011:7.5",
+          "19011:7.3",
+          "19011:7.4"
+        ],
+        "total": 8,
+        "fuzzy": false,
+        "correctedQuery": "competencia del auditor",
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 17.16660000000047
+      },
+      {
+        "q": "mejora continüa",
+        "category": "ortografia",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "9001:10.3"
+        ],
+        "got": [
+          "9001:10.3",
+          "90003:10.3",
+          "9001:10.1",
+          "19011:5.7",
+          "9001:9.1.3"
+        ],
+        "total": 8,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 17.189100000000508
+      },
+      {
+        "q": "muestro",
+        "category": "ortografia",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "19011:6.4",
+          "19011:6.4.7"
+        ],
+        "got": [
+          "19011:6.4.7",
+          "19011:6.4",
+          "9001:6.3",
+          "9001:7.4",
+          "9001:9.1.2"
+        ],
+        "total": 12,
+        "fuzzy": false,
+        "correctedQuery": "muestra",
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 17.428899999999885
+      },
+      {
+        "q": "no conformidad",
+        "category": "plural-singular",
+        "filters": null,
+        "ambiguous": true,
+        "empty": false,
+        "expectedTop1": [
+          "9001:8.7",
+          "9001:10.2"
+        ],
+        "got": [
+          "9001:8.7",
+          "9001:10.2",
+          "90003:10.2",
+          "19011:6.4.8",
+          "90003:8.7"
+        ],
+        "total": 29,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 26.38510000000042
+      },
+      {
+        "q": "acciones correctivas",
+        "category": "plural-singular",
+        "filters": null,
+        "ambiguous": true,
+        "empty": false,
+        "expectedTop1": [
+          "9001:10.2",
+          "90003:10.2"
+        ],
+        "got": [
+          "9001:10.2",
+          "90003:10.2",
+          "9001:8.7",
+          "90003:8.7",
+          "9001:9.2"
+        ],
+        "total": 6,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 16.479699999999866
+      },
+      {
+        "q": "principio de auditoria",
+        "category": "plural-singular",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "19011:4"
+        ],
+        "got": [
+          "19011:4"
+        ],
+        "total": 1,
+        "fuzzy": false,
+        "correctedQuery": "principios de auditoria",
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 12.519500000000335
+      },
+      {
+        "q": "hallazgo",
+        "category": "plural-singular",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "19011:6.4.8"
+        ],
+        "got": [
+          "19011:6.4.8",
+          "19011:6.7",
+          "19011:6.4",
+          "19011:6.5",
+          "9001:9.2"
+        ],
+        "total": 12,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 20.685199999999895
+      },
+      {
+        "q": "requisito de software",
+        "category": "plural-singular",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "90003:8.2"
+        ],
+        "got": [
+          "90003:8.2",
+          "90003:9.2",
+          "90003:7.2",
+          "90003:8.4",
+          "90003:8.3.6"
+        ],
+        "total": 7,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 18.284200000000055
+      },
+      {
+        "q": "riesgo y oportunidad",
+        "category": "plural-singular",
+        "filters": null,
+        "ambiguous": true,
+        "empty": false,
+        "expectedTop1": [
+          "9001:6.1",
+          "19011:5.3",
+          "90003:6.1"
+        ],
+        "got": [
+          "9001:6.1",
+          "19011:5.3",
+          "90003:6.1",
+          "9001:8.3.3",
+          "19011:4"
+        ],
+        "total": 9,
+        "fuzzy": false,
+        "correctedQuery": "riesgo y oportunidades",
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 17.393800000000738
+      },
+      {
+        "q": "NC",
+        "category": "sigla-sinonimo",
+        "filters": null,
+        "ambiguous": true,
+        "empty": false,
+        "expectedTop1": [
+          "9001:8.7",
+          "9001:10.2",
+          "90003:10.2",
+          "90003:8.7"
+        ],
+        "got": [
+          "9001:8.7",
+          "9001:10.2",
+          "90003:10.2",
+          "90003:8.7"
+        ],
+        "total": 4,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 12.078499999999622
+      },
+      {
+        "q": "DOFA",
+        "category": "sigla-sinonimo",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "9001:4.1"
+        ],
+        "got": [
+          "9001:4.1"
+        ],
+        "total": 1,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 11.914899999999761
+      },
+      {
+        "q": "PHVA",
+        "category": "sigla-sinonimo",
+        "filters": null,
+        "ambiguous": true,
+        "empty": false,
+        "expectedTop1": [
+          "9001:10.3",
+          "9001:10.1",
+          "9001:9.3",
+          "9001:9.1.3",
+          "19011:5.7",
+          "90003:10.3"
+        ],
+        "got": [
+          "9001:10.3",
+          "9001:9.3",
+          "90003:10.3",
+          "19011:5.7",
+          "9001:9.1.3"
+        ],
+        "total": 6,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 16.520399999999427
+      },
+      {
+        "q": "SRS",
+        "category": "sigla-sinonimo",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "90003:8.2"
+        ],
+        "got": [
+          "90003:8.2"
+        ],
+        "total": 1,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 10.853700000000572
+      },
+      {
+        "q": "UAT",
+        "category": "sigla-sinonimo",
+        "filters": null,
+        "ambiguous": true,
+        "empty": false,
+        "expectedTop1": [
+          "90003:8.3.4",
+          "9001:8.3",
+          "9001:8.3.4",
+          "9001:8.3.2"
+        ],
+        "got": [
+          "9001:8.3",
+          "9001:8.3.2",
+          "9001:8.3.4",
+          "90003:8.3.4",
+          "90003:9.1"
+        ],
+        "total": 5,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 12.533900000000358
+      },
+      {
+        "q": "SCM",
+        "category": "sigla-sinonimo",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "90003:8.5",
+          "90003:8.5.6"
+        ],
+        "got": [
+          "90003:8.5.6",
+          "90003:8.5"
+        ],
+        "total": 2,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 11.862500000000182
+      },
+      {
+        "q": "git",
+        "category": "sigla-sinonimo",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "90003:7.5.3",
+          "9001:7.5",
+          "9001:7.5.3"
+        ],
+        "got": [
+          "90003:7.5.3",
+          "9001:7.5",
+          "9001:7.5.3"
+        ],
+        "total": 3,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 12.1229000000003
+      },
+      {
+        "q": "PQRS",
+        "category": "sigla-sinonimo",
+        "filters": null,
+        "ambiguous": true,
+        "empty": false,
+        "expectedTop1": [
+          "9001:9.1.2",
+          "9001:8.2",
+          "9001:8.2.1",
+          "9001:8.5.5"
+        ],
+        "got": [
+          "9001:9.1.2",
+          "9001:8.2.1",
+          "9001:8.5.5",
+          "9001:8.2"
+        ],
+        "total": 4,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 13.377199999999903
+      },
+      {
+        "q": "bugs",
+        "category": "sigla-sinonimo",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "90003:8.7",
+          "90003:10.2"
+        ],
+        "got": [
+          "90003:8.7",
+          "90003:10.2"
+        ],
+        "total": 2,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 12.951399999999921
+      },
+      {
+        "q": "release",
+        "category": "sigla-sinonimo",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "90003:8.6",
+          "9001:8.6"
+        ],
+        "got": [
+          "90003:8.6",
+          "9001:8.6"
+        ],
+        "total": 2,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 12.51890000000003
+      },
+      {
+        "q": "testing",
+        "category": "sigla-sinonimo",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "90003:8.3.4",
+          "90003:8.6"
+        ],
+        "got": [
+          "90003:8.3.4",
+          "90003:8.6"
+        ],
+        "total": 2,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 12.078499999999622
+      },
+      {
+        "q": "dictamen",
+        "category": "sigla-sinonimo",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "19011:6.4.9",
+          "19011:6.4",
+          "19011:6.5"
+        ],
+        "got": [
+          "19011:6.5",
+          "19011:6.4.9",
+          "19011:6.4"
+        ],
+        "total": 3,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 13.102200000000266
+      },
+      {
+        "q": "8.6",
+        "category": "numeral",
+        "filters": null,
+        "ambiguous": true,
+        "empty": false,
+        "expectedTop1": [
+          "9001:8.6",
+          "90003:8.6"
+        ],
+        "got": [
+          "9001:8.6",
+          "90003:8.6"
+        ],
+        "total": 2,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 12.184199999999691
+      },
+      {
+        "q": "6.4.8",
+        "category": "numeral",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "19011:6.4.8"
+        ],
+        "got": [
+          "19011:6.4.8",
+          "19011:6.4"
+        ],
+        "total": 2,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 12.265699999999924
+      },
+      {
+        "q": "10.2",
+        "category": "numeral",
+        "filters": null,
+        "ambiguous": true,
+        "empty": false,
+        "expectedTop1": [
+          "9001:10.2",
+          "90003:10.2"
+        ],
+        "got": [
+          "9001:10.2",
+          "90003:10.2"
+        ],
+        "total": 2,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 12.007700000000114
+      },
+      {
+        "q": "iso 9001 10.2",
+        "category": "numeral",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "9001:10.2"
+        ],
+        "got": [
+          "9001:10.2"
+        ],
+        "total": 1,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 9.454999999999927
+      },
+      {
+        "q": "ISO/IEC/IEEE 90003 7.5.3",
+        "category": "numeral",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "90003:7.5.3"
+        ],
+        "got": [
+          "90003:7.5.3"
+        ],
+        "total": 1,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 8.666999999999462
+      },
+      {
+        "q": "ISO 9001:2015 8.5.2",
+        "category": "numeral",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "9001:8.5.2"
+        ],
+        "got": [
+          "9001:8.5.2",
+          "9001:8.5"
+        ],
+        "total": 2,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 9.784599999999955
+      },
+      {
+        "q": "19011 6.4.9",
+        "category": "numeral",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "19011:6.4.9"
+        ],
+        "got": [
+          "19011:6.4.9",
+          "19011:6.4"
+        ],
+        "total": 2,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 8.933799999998882
+      },
+      {
+        "q": "  TRAZABILIDAD  ",
+        "category": "normalizacion",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "9001:8.5.2"
+        ],
+        "got": [
+          "9001:8.5.2",
+          "90003:8.2",
+          "9001:7.1.5",
+          "9001:8.5",
+          "9001:8.5.4"
+        ],
+        "total": 7,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 14.52559999999903
+      },
+      {
+        "q": "control   de   cambios",
+        "category": "normalizacion",
+        "filters": null,
+        "ambiguous": true,
+        "empty": false,
+        "expectedTop1": [
+          "9001:6.3",
+          "9001:8.5.6",
+          "90003:8.5.6",
+          "9001:8.3.6",
+          "90003:8.3.6"
+        ],
+        "got": [
+          "9001:8.5.6",
+          "90003:8.5.6",
+          "90003:8.3.6",
+          "9001:8.3.6",
+          "9001:8.3"
+        ],
+        "total": 16,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 21.09019999999873
+      },
+      {
+        "q": "INFORMACIÓN DOCUMENTADA",
+        "category": "normalizacion",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "9001:7.5"
+        ],
+        "got": [
+          "9001:7.5",
+          "9001:7.5.3",
+          "90003:7.5.3",
+          "9001:8.3.3",
+          "9001:8.3.5"
+        ],
+        "total": 16,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 21.601699999999255
+      },
+      {
+        "q": "auditoria interna",
+        "category": "normalizacion",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "9001:9.2"
+        ],
+        "got": [
+          "9001:9.2",
+          "90003:9.2"
+        ],
+        "total": 2,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 12.050200000001496
+      },
+      {
+        "q": "revisión por la dirección",
+        "category": "varias-palabras",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "9001:9.3"
+        ],
+        "got": [
+          "9001:9.3",
+          "9001:10.3",
+          "9001:9.1.3",
+          "9001:4.1",
+          "9001:5.1"
+        ],
+        "total": 10,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 16.586600000000544
+      },
+      {
+        "q": "propiedad del cliente",
+        "category": "varias-palabras",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "9001:8.5.3"
+        ],
+        "got": [
+          "9001:8.5.3",
+          "9001:8.2.1"
+        ],
+        "total": 2,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 12.83600000000115
+      },
+      {
+        "q": "infraestructura",
+        "category": "varias-palabras",
+        "filters": null,
+        "ambiguous": true,
+        "empty": false,
+        "expectedTop1": [
+          "9001:7.1.3",
+          "90003:7.1.3"
+        ],
+        "got": [
+          "9001:7.1.3",
+          "90003:7.1.3",
+          "9001:8.5.1"
+        ],
+        "total": 3,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 13.03650000000016
+      },
+      {
+        "q": "calibración",
+        "category": "varias-palabras",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "9001:7.1.5"
+        ],
+        "got": [
+          "9001:7.1.5"
+        ],
+        "total": 1,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 11.429799999999886
+      },
+      {
+        "q": "evaluación del auditor",
+        "category": "varias-palabras",
+        "filters": null,
+        "ambiguous": true,
+        "empty": false,
+        "expectedTop1": [
+          "19011:7.3",
+          "19011:7.4",
+          "19011:7.5"
+        ],
+        "got": [
+          "19011:7.3",
+          "19011:7.5",
+          "19011:7.4",
+          "19011:7.2",
+          "19011:7.6"
+        ],
+        "total": 6,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 14.053900000000795
+      },
+      {
+        "q": "plan de auditoria",
+        "category": "varias-palabras",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "19011:6.3"
+        ],
+        "got": [
+          "19011:6.3",
+          "19011:5.5",
+          "19011:6.4.9",
+          "90003:8.6"
+        ],
+        "total": 4,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 11.674199999999473
+      },
+      {
+        "q": "preservación",
+        "category": "varias-palabras",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "9001:8.5.4"
+        ],
+        "got": [
+          "9001:8.5.4",
+          "9001:8.5"
+        ],
+        "total": 2,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 10.389000000001033
+      },
+      {
+        "q": "fotosintesis",
+        "category": "vacia",
+        "filters": null,
+        "ambiguous": false,
+        "empty": true,
+        "expectedTop1": [],
+        "got": [],
+        "total": 0,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": null,
+        "rrBroad": null,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 22.8091000000004
+      },
+      {
+        "q": "qwertyuiop",
+        "category": "vacia",
+        "filters": null,
+        "ambiguous": false,
+        "empty": true,
+        "expectedTop1": [],
+        "got": [],
+        "total": 0,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": null,
+        "rrBroad": null,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 22.073599999999715
+      },
+      {
+        "q": "Contexto organizacional",
+        "category": "palabra-clave",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "9001:4.1"
+        ],
+        "got": [
+          "9001:4.1"
+        ],
+        "total": 1,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 13.18199999999888
+      },
+      {
+        "q": "Partes interesadas",
+        "category": "palabra-clave",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "9001:4.2",
+          "9001:7.4",
+          "9001:8.5.3"
+        ],
+        "got": [
+          "9001:4.2",
+          "9001:7.4",
+          "9001:8.5.3",
+          "9001:6.1",
+          "19011:5.6"
+        ],
+        "total": 7,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 17.558199999999488
+      },
+      {
+        "q": "Alcance del SGC",
+        "category": "palabra-clave",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "9001:4.3"
+        ],
+        "got": [
+          "9001:4.3",
+          "9001:9.2",
+          "9001:4.2"
+        ],
+        "total": 3,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 13.3799999999992
+      },
+      {
+        "q": "Enfoque por procesos",
+        "category": "palabra-clave",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "9001:4.4",
+          "9001:7.1",
+          "9001:8.1",
+          "9001:7.1.3",
+          "90003:4.4",
+          "9001:8.5.1"
+        ],
+        "got": [
+          "90003:4.4",
+          "9001:4.4",
+          "9001:8.5.1",
+          "9001:8.1",
+          "9001:7.1.3"
+        ],
+        "total": 6,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 14.0575000000008
+      },
+      {
+        "q": "Liderazgo",
+        "category": "palabra-clave",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "9001:5.1",
+          "9001:9.3"
+        ],
+        "got": [
+          "9001:5.1",
+          "9001:9.3"
+        ],
+        "total": 2,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 10.65150000000176
+      },
+      {
+        "q": "Política de calidad",
+        "category": "palabra-clave",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "9001:5.2"
+        ],
+        "got": [
+          "9001:5.2",
+          "9001:6.2",
+          "9001:7.3"
+        ],
+        "total": 3,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 12.246299999998882
+      },
+      {
+        "q": "Roles y responsabilidades",
+        "category": "palabra-clave",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "9001:5.3"
+        ],
+        "got": [
+          "9001:5.3",
+          "90003:4.4"
+        ],
+        "total": 2,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 14.994500000000698
+      },
+      {
+        "q": "Riesgos y oportunidades",
+        "category": "palabra-clave",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "9001:6.1",
+          "19011:5.3",
+          "90003:6.1",
+          "9001:8.3.3"
+        ],
+        "got": [
+          "9001:6.1",
+          "19011:5.3",
+          "90003:6.1",
+          "9001:8.3.3",
+          "19011:4"
+        ],
+        "total": 9,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 17.852600000000166
+      },
+      {
+        "q": "Objetivos de calidad",
+        "category": "palabra-clave",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "9001:6.2",
+          "9001:9.1",
+          "9001:9.1.3"
+        ],
+        "got": [
+          "9001:6.2",
+          "9001:9.1.3",
+          "9001:9.1",
+          "9001:7.3",
+          "9001:5.2"
+        ],
+        "total": 7,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 15.27599999999984
+      },
+      {
+        "q": "Competencia",
+        "category": "palabra-clave",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "9001:7.2",
+          "9001:7.3",
+          "9001:7.1.6",
+          "90003:7.2"
+        ],
+        "got": [
+          "9001:7.2",
+          "90003:7.2",
+          "19011:7.2",
+          "19011:7.6",
+          "9001:7.3"
+        ],
+        "total": 15,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 20.813199999998687
+      },
+      {
+        "q": "Información documentada",
+        "category": "palabra-clave",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "9001:7.5",
+          "9001:7.5.3",
+          "90003:7.5.3",
+          "9001:8.3.3",
+          "9001:8.3.5"
+        ],
+        "got": [
+          "9001:7.5",
+          "9001:7.5.3",
+          "90003:7.5.3",
+          "9001:8.3.3",
+          "9001:8.3.5"
+        ],
+        "total": 16,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 23.53189999999995
+      },
+      {
+        "q": "Proveedores externos",
+        "category": "palabra-clave",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "9001:8.4",
+          "90003:8.4",
+          "9001:8.4.2"
+        ],
+        "got": [
+          "9001:8.4.2",
+          "9001:8.4",
+          "90003:8.4",
+          "9001:8.5.3",
+          "9001:7.1"
+        ],
+        "total": 6,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 15.434699999999793
+      },
+      {
+        "q": "Satisfacción del cliente",
+        "category": "palabra-clave",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "9001:8.2",
+          "9001:9.1.2",
+          "9001:8.2.1",
+          "9001:8.5.5"
+        ],
+        "got": [
+          "9001:9.1.2",
+          "9001:8.2.1",
+          "9001:8.2",
+          "9001:8.5.5",
+          "9001:4.3"
+        ],
+        "total": 7,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 15.982500000000073
+      },
+      {
+        "q": "No conformidades",
+        "category": "palabra-clave",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "9001:8.7",
+          "9001:10.2",
+          "90003:8.7",
+          "90003:10.2"
+        ],
+        "got": [
+          "9001:8.7",
+          "9001:10.2",
+          "90003:10.2",
+          "90003:8.7",
+          "19011:6.4.8"
+        ],
+        "total": 29,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 27.894000000000233
+      },
+      {
+        "q": "Mejora continua",
+        "category": "palabra-clave",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "9001:9.3",
+          "9001:10.1",
+          "9001:10.3",
+          "19011:5.7",
+          "9001:9.1.3",
+          "90003:10.3"
+        ],
+        "got": [
+          "9001:10.3",
+          "90003:10.3",
+          "9001:10.1",
+          "19011:5.7",
+          "9001:9.1.3"
+        ],
+        "total": 8,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 16.702100000000428
+      },
+      {
+        "q": "Principios de auditoría",
+        "category": "palabra-clave",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "19011:4"
+        ],
+        "got": [
+          "19011:4"
+        ],
+        "total": 1,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 13.32049999999981
+      },
+      {
+        "q": "Integridad",
+        "category": "palabra-clave",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "19011:4"
+        ],
+        "got": [
+          "19011:4",
+          "9001:6.3",
+          "9001:8.5.4",
+          "9001:8.5",
+          "9001:6.1"
+        ],
+        "total": 7,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 17.354699999999866
+      },
+      {
+        "q": "Independencia",
+        "category": "palabra-clave",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "19011:4"
+        ],
+        "got": [
+          "19011:4",
+          "9001:9.2"
+        ],
+        "total": 2,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 13.032600000000457
+      },
+      {
+        "q": "Confidencialidad",
+        "category": "palabra-clave",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "19011:4",
+          "19011:6.6"
+        ],
+        "got": [
+          "19011:4",
+          "19011:6.6",
+          "19011:6.2",
+          "19011:6.5"
+        ],
+        "total": 4,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 14.293700000000172
+      },
+      {
+        "q": "Programa de auditoría",
+        "category": "palabra-clave",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "9001:9.2",
+          "19011:5.2",
+          "19011:5.3",
+          "19011:5.4",
+          "19011:5.6",
+          "19011:5.7",
+          "90003:9.2"
+        ],
+        "got": [
+          "19011:5.4",
+          "19011:5.6",
+          "19011:5.2",
+          "19011:5.7",
+          "19011:5.3"
+        ],
+        "total": 15,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 20.893099999999322
+      },
+      {
+        "q": "Plan de auditoría",
+        "category": "palabra-clave",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "19011:6.3"
+        ],
+        "got": [
+          "19011:6.3",
+          "19011:5.5",
+          "19011:6.4.9",
+          "90003:8.6"
+        ],
+        "total": 4,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 13.506400000000212
+      },
+      {
+        "q": "Criterios de auditoría",
+        "category": "palabra-clave",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "19011:5.5",
+          "19011:6.4.8"
+        ],
+        "got": [
+          "19011:5.5",
+          "19011:6.4.8",
+          "9001:9.2",
+          "19011:7.3",
+          "19011:6.3"
+        ],
+        "total": 14,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 22.09569999999985
+      },
+      {
+        "q": "Alcance de auditoría",
+        "category": "palabra-clave",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "19011:5.5",
+          "19011:6.2"
+        ],
+        "got": [
+          "19011:5.5",
+          "19011:6.2",
+          "9001:9.2",
+          "19011:6.3",
+          "19011:6.5"
+        ],
+        "total": 10,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 18.735999999998967
+      },
+      {
+        "q": "Evidencia de auditoría",
+        "category": "palabra-clave",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "19011:6.4",
+          "19011:6.4.7"
+        ],
+        "got": [
+          "19011:6.4.7",
+          "19011:6.4",
+          "19011:5.2",
+          "19011:4",
+          "9001:9.2"
+        ],
+        "total": 17,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 23.474899999999252
+      },
+      {
+        "q": "Muestreo",
+        "category": "palabra-clave",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "19011:6.4",
+          "19011:6.4.7"
+        ],
+        "got": [
+          "19011:6.4.7",
+          "19011:6.4",
+          "90003:8.7",
+          "19011:7.4",
+          "9001:8.5.5"
+        ],
+        "total": 54,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 38.04289999999855
+      },
+      {
+        "q": "Entrevistas",
+        "category": "palabra-clave",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "19011:6.4",
+          "19011:6.4.7"
+        ],
+        "got": [
+          "19011:6.4.7",
+          "19011:6.4",
+          "9001:5.2",
+          "9001:4.2",
+          "9001:7.3"
+        ],
+        "total": 27,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 26.072900000001027
+      },
+      {
+        "q": "Hallazgos",
+        "category": "palabra-clave",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "9001:9.2",
+          "19011:6.4",
+          "19011:6.5",
+          "19011:6.7",
+          "19011:6.4.8"
+        ],
+        "got": [
+          "19011:6.4.8",
+          "19011:6.7",
+          "19011:6.4",
+          "19011:6.5",
+          "9001:9.2"
+        ],
+        "total": 12,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 18.339700000000448
+      },
+      {
+        "q": "Conclusiones de auditoría",
+        "category": "palabra-clave",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "19011:6.4",
+          "19011:6.5",
+          "19011:6.4.9"
+        ],
+        "got": [
+          "19011:6.4.9",
+          "19011:6.4",
+          "19011:6.5",
+          "19011:5.7",
+          "19011:6.2"
+        ],
+        "total": 7,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 19.144500000000335
+      },
+      {
+        "q": "Competencia del auditor",
+        "category": "palabra-clave",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "19011:7.2",
+          "19011:7.3",
+          "19011:7.4",
+          "19011:7.5",
+          "19011:7.6"
+        ],
+        "got": [
+          "19011:7.2",
+          "19011:7.6",
+          "19011:7.5",
+          "19011:7.3",
+          "19011:7.4"
+        ],
+        "total": 8,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 21.87970000000132
+      },
+      {
+        "q": "Seguimiento de auditoría",
+        "category": "palabra-clave",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "19011:6.7"
+        ],
+        "got": [
+          "19011:6.7",
+          "19011:5.6",
+          "19011:5.5",
+          "19011:5.2",
+          "19011:6.4.9"
+        ],
+        "total": 9,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 18.458200000000943
+      },
+      {
+        "q": "Requisitos de software",
+        "category": "palabra-clave",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "90003:8.2"
+        ],
+        "got": [
+          "90003:8.2",
+          "90003:9.2",
+          "90003:8.4",
+          "90003:7.2",
+          "90003:8.3.6"
+        ],
+        "total": 7,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 17.501500000000306
+      },
+      {
+        "q": "Ciclo de vida del software",
+        "category": "palabra-clave",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "90003:8.1",
+          "90003:4.4",
+          "90003:9.2",
+          "90003:10.3"
+        ],
+        "got": [
+          "90003:8.1",
+          "90003:9.2",
+          "90003:10.3",
+          "90003:4.4",
+          "90003:6.1"
+        ],
+        "total": 6,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 17.55919999999969
+      },
+      {
+        "q": "Diseño de software",
+        "category": "palabra-clave",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "90003:8.3",
+          "90003:8.3.6"
+        ],
+        "got": [
+          "90003:8.3.6",
+          "90003:8.3",
+          "90003:8.3.4",
+          "90003:8.2"
+        ],
+        "total": 4,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 14.83089999999902
+      },
+      {
+        "q": "Desarrollo de software",
+        "category": "palabra-clave",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "90003:8.3",
+          "90003:8.5",
+          "90003:7.1.3"
+        ],
+        "got": [
+          "90003:8.3",
+          "90003:7.1.3",
+          "90003:8.5",
+          "90003:9.2",
+          "90003:4.4"
+        ],
+        "total": 9,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 19.896699999999328
+      },
+      {
+        "q": "Trazabilidad",
+        "category": "palabra-clave",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "9001:8.5",
+          "9001:7.1.5",
+          "9001:8.5.2",
+          "90003:8.2",
+          "9001:8.5.4"
+        ],
+        "got": [
+          "9001:8.5.2",
+          "90003:8.2",
+          "9001:7.1.5",
+          "9001:8.5",
+          "9001:8.5.4"
+        ],
+        "total": 7,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 18.573700000000827
+      },
+      {
+        "q": "Verificación",
+        "category": "palabra-clave",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "9001:8.3",
+          "90003:8.3.4",
+          "9001:8.3.4",
+          "9001:8.3.2",
+          "9001:8.3.5"
+        ],
+        "got": [
+          "9001:8.3.4",
+          "90003:8.3.4",
+          "9001:8.3",
+          "9001:8.3.2",
+          "9001:8.3.5"
+        ],
+        "total": 15,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 21.657899999998335
+      },
+      {
+        "q": "Validación",
+        "category": "palabra-clave",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "9001:8.3",
+          "90003:8.3.4",
+          "9001:8.3.4",
+          "9001:8.3.2"
+        ],
+        "got": [
+          "90003:8.3.4",
+          "9001:8.3.4",
+          "9001:8.3",
+          "9001:8.3.2",
+          "9001:8.5.1"
+        ],
+        "total": 5,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 15.23910000000069
+      },
+      {
+        "q": "Pruebas de software",
+        "category": "palabra-clave",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "90003:8.3.4",
+          "90003:8.6"
+        ],
+        "got": [
+          "90003:8.3.4",
+          "90003:8.6",
+          "90003:7.2",
+          "90003:9.2",
+          "90003:4.4"
+        ],
+        "total": 12,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 19.91820000000007
+      },
+      {
+        "q": "Gestión de configuración",
+        "category": "palabra-clave",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "90003:8.5",
+          "90003:8.5.6"
+        ],
+        "got": [
+          "90003:8.5.6",
+          "90003:8.5"
+        ],
+        "total": 2,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 13.869599999999991
+      },
+      {
+        "q": "Control de versiones",
+        "category": "palabra-clave",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "9001:7.5",
+          "9001:7.5.3",
+          "90003:7.5.3"
+        ],
+        "got": [
+          "90003:7.5.3",
+          "9001:7.5.3",
+          "9001:7.5",
+          "90003:8.5",
+          "90003:8.5.6"
+        ],
+        "total": 10,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 19.100099999999657
+      },
+      {
+        "q": "Control de cambios",
+        "category": "palabra-clave",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "9001:6.3",
+          "9001:8.3",
+          "9001:8.5",
+          "9001:8.5.6",
+          "9001:8.3.6",
+          "90003:8.3.6",
+          "90003:8.5.6"
+        ],
+        "got": [
+          "9001:8.5.6",
+          "90003:8.5.6",
+          "90003:8.3.6",
+          "9001:8.3.6",
+          "9001:8.3"
+        ],
+        "total": 16,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 26.8757999999998
+      },
+      {
+        "q": "Liberación de software",
+        "category": "palabra-clave",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "9001:8.6",
+          "90003:8.6"
+        ],
+        "got": [
+          "90003:8.6",
+          "9001:8.6",
+          "90003:9.2"
+        ],
+        "total": 3,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 14.063000000000102
+      },
+      {
+        "q": "Mantenimiento de software",
+        "category": "palabra-clave",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "90003:8.5.5",
+          "9001:8.5.5"
+        ],
+        "got": [
+          "90003:8.5.5",
+          "9001:8.5.5",
+          "90003:7.1.3",
+          "90003:7.2",
+          "90003:8.3"
+        ],
+        "total": 6,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 18.345299999999042
+      },
+      {
+        "q": "Gestión de defectos",
+        "category": "palabra-clave",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "90003:8.7",
+          "90003:10.2"
+        ],
+        "got": [
+          "90003:8.7",
+          "90003:10.2",
+          "90003:8.5"
+        ],
+        "total": 3,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 12.973900000000867
+      },
+      {
+        "q": "Medición del software",
+        "category": "palabra-clave",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "90003:9.1"
+        ],
+        "got": [
+          "90003:9.1"
+        ],
+        "total": 1,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 12.09059999999954
+      }
+    ],
+    "independiente": [
+      {
+        "q": "calibracion de equipos",
+        "category": "tema",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "9001:7.1.5"
+        ],
+        "got": [
+          "9001:7.1.5"
+        ],
+        "total": 1,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 13.15729999999894
+      },
+      {
+        "q": "identificacion del producto",
+        "category": "tema",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "9001:8.5.2"
+        ],
+        "got": [
+          "9001:8.7",
+          "9001:8.5.2",
+          "9001:7.1.5"
+        ],
+        "total": 3,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": false,
+        "top3Ok": true,
+        "rrStrict": 0.5,
+        "rrBroad": 0.5,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 15.154500000000553
+      },
+      {
+        "q": "politica de la calidad",
+        "category": "tema",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "9001:5.2"
+        ],
+        "got": [
+          "9001:5.2",
+          "9001:6.2",
+          "9001:7.3"
+        ],
+        "total": 3,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 15.26339999999982
+      },
+      {
+        "q": "objetivos de la calidad",
+        "category": "tema",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "9001:6.2"
+        ],
+        "got": [
+          "9001:6.2",
+          "9001:9.1.3",
+          "9001:9.1",
+          "9001:7.3",
+          "9001:5.2"
+        ],
+        "total": 7,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 17.331199999996898
+      },
+      {
+        "q": "alcance del sistema de gestion",
+        "category": "tema",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "9001:4.3"
+        ],
+        "got": [
+          "9001:4.3",
+          "19011:7.2"
+        ],
+        "total": 2,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 13.950000000000728
+      },
+      {
+        "q": "comunicacion con el cliente",
+        "category": "tema",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "9001:8.2.1"
+        ],
+        "got": [
+          "9001:8.2.1",
+          "9001:7.4",
+          "9001:8.2",
+          "19011:5.7",
+          "9001:8.5.3"
+        ],
+        "total": 5,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 16.874299999999494
+      },
+      {
+        "q": "toma de conciencia",
+        "category": "tema",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "9001:7.3"
+        ],
+        "got": [
+          "9001:7.3",
+          "9001:7.2",
+          "90003:7.2",
+          "9001:7.1.6"
+        ],
+        "total": 4,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 14.696899999999005
+      },
+      {
+        "q": "conocimientos de la organizacion",
+        "category": "tema",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "9001:7.1.6"
+        ],
+        "got": [
+          "9001:7.1.6",
+          "9001:7.3",
+          "19011:7.2",
+          "9001:9.1.2",
+          "19011:7.3"
+        ],
+        "total": 6,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 16.54790000000139
+      },
+      {
+        "q": "actividades posteriores a la entrega",
+        "category": "tema",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "9001:8.5.5"
+        ],
+        "got": [
+          "9001:8.5.5"
+        ],
+        "total": 1,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 13.241900000000896
+      },
+      {
+        "q": "control de la produccion",
+        "category": "tema",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "9001:8.5.1"
+        ],
+        "got": [
+          "9001:8.5.1",
+          "9001:8.5.6",
+          "9001:7.5.3",
+          "9001:8.5",
+          "9001:8.5.4"
+        ],
+        "total": 10,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 17.837099999997008
+      },
+      {
+        "q": "salidas del diseño",
+        "category": "tema",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "9001:8.3.5"
+        ],
+        "got": [
+          "9001:8.3.5",
+          "9001:8.3.6",
+          "9001:8.3.4",
+          "9001:8.3",
+          "9001:8.3.3"
+        ],
+        "total": 6,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 13.316399999999703
+      },
+      {
+        "q": "entradas del diseño",
+        "category": "tema",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "9001:8.3.3"
+        ],
+        "got": [
+          "9001:8.3.3",
+          "9001:8.3",
+          "9001:8.3.4",
+          "9001:8.3.5",
+          "90003:8.3.4"
+        ],
+        "total": 5,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 13.347499999999854
+      },
+      {
+        "q": "planificacion del diseño",
+        "category": "tema",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "9001:8.3.2"
+        ],
+        "got": [
+          "9001:8.3.2",
+          "90003:8.3.6"
+        ],
+        "total": 2,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 12.415400000001682
+      },
+      {
+        "q": "cambios del diseño",
+        "category": "tema",
+        "filters": null,
+        "ambiguous": true,
+        "empty": false,
+        "expectedTop1": [
+          "9001:8.3.6",
+          "90003:8.3.6"
+        ],
+        "got": [
+          "90003:8.3.6",
+          "9001:8.3.6",
+          "9001:8.3",
+          "90003:8.3",
+          "90003:8.2"
+        ],
+        "total": 5,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 13.337500000001455
+      },
+      {
+        "q": "objetivos del programa de auditoria",
+        "category": "tema",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "19011:5.2"
+        ],
+        "got": [
+          "19011:5.2",
+          "19011:5.5",
+          "19011:5.7",
+          "19011:5.6",
+          "19011:5.3"
+        ],
+        "total": 11,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 19.00409999999829
+      },
+      {
+        "q": "informe de auditoria",
+        "category": "tema",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "19011:6.5"
+        ],
+        "got": [
+          "19011:6.5",
+          "9001:9.2",
+          "19011:6.2",
+          "19011:5.5",
+          "19011:4"
+        ],
+        "total": 8,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 14.685199999999895
+      },
+      {
+        "q": "finalizacion de la auditoria",
+        "category": "tema",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "19011:6.6"
+        ],
+        "got": [
+          "19011:6.6"
+        ],
+        "total": 1,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 10.287100000001374
+      },
+      {
+        "q": "inicio de la auditoria",
+        "category": "tema",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "19011:6.2"
+        ],
+        "got": [
+          "19011:6.2",
+          "19011:5.5"
+        ],
+        "total": 2,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 11.054000000000087
+      },
+      {
+        "q": "preparacion de actividades de auditoria",
+        "category": "tema",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "19011:6.3"
+        ],
+        "got": [
+          "19011:6.3"
+        ],
+        "total": 1,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 11.435700000001816
+      },
+      {
+        "q": "mantenimiento de la competencia del auditor",
+        "category": "tema",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "19011:7.6"
+        ],
+        "got": [
+          "19011:7.6"
+        ],
+        "total": 1,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 10.745899999998073
+      },
+      {
+        "q": "criterios de evaluacion del auditor",
+        "category": "tema",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "19011:7.3"
+        ],
+        "got": [
+          "19011:7.3",
+          "19011:7.5",
+          "19011:7.4",
+          "19011:7.6"
+        ],
+        "total": 4,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 13.197900000002846
+      },
+      {
+        "q": "construccion controlada",
+        "category": "tema",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "90003:8.5"
+        ],
+        "got": [
+          "90003:8.5"
+        ],
+        "total": 1,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 11.333999999998923
+      },
+      {
+        "q": "entornos y herramientas de desarrollo",
+        "category": "tema",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "90003:7.1.3"
+        ],
+        "got": [
+          "90003:7.1.3"
+        ],
+        "total": 1,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 10.797300000001997
+      },
+      {
+        "q": "competencia del equipo de software",
+        "category": "tema",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "90003:7.2"
+        ],
+        "got": [
+          "90003:7.2",
+          "90003:9.2"
+        ],
+        "total": 2,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 12.86569999999847
+      },
+      {
+        "q": "riesgos en proyectos de software",
+        "category": "tema",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "90003:6.1"
+        ],
+        "got": [
+          "90003:6.1",
+          "90003:8.1"
+        ],
+        "total": 2,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 13.665899999999965
+      },
+      {
+        "q": "software de terceros",
+        "category": "tema",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "90003:8.4"
+        ],
+        "got": [
+          "90003:8.4"
+        ],
+        "total": 1,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 10.006599999996979
+      },
+      {
+        "q": "auditoria interna de software",
+        "category": "tema",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "90003:9.2"
+        ],
+        "got": [
+          "90003:9.2"
+        ],
+        "total": 1,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 10.235100000001694
+      },
+      {
+        "q": "mejora continua del software",
+        "category": "tema",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "90003:10.3"
+        ],
+        "got": [
+          "90003:10.3"
+        ],
+        "total": 1,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 10.657800000000861
+      },
+      {
+        "q": "satisfacsion del clinte",
+        "category": "varios-errores",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "9001:9.1.2"
+        ],
+        "got": [
+          "9001:9.1.2",
+          "9001:8.2.1",
+          "9001:8.2",
+          "9001:8.5.5",
+          "9001:4.3"
+        ],
+        "total": 7,
+        "fuzzy": false,
+        "correctedQuery": "satisfaccion del cliente",
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 13.864700000001903
+      },
+      {
+        "q": "trasabilidad de requisitos de sofware",
+        "category": "varios-errores",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "90003:8.2"
+        ],
+        "got": [
+          "90003:8.2"
+        ],
+        "total": 1,
+        "fuzzy": false,
+        "correctedQuery": "trazabilidad de requisitos de software",
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 10.867899999997462
+      },
+      {
+        "q": "gestion de defetos del sofware",
+        "category": "varios-errores",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "90003:8.7"
+        ],
+        "got": [
+          "90003:8.7",
+          "90003:10.2",
+          "90003:8.5"
+        ],
+        "total": 3,
+        "fuzzy": false,
+        "correctedQuery": "gestion de defectos del software",
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 11.974199999996927
+      },
+      {
+        "q": "auditoria internna",
+        "category": "varios-errores",
+        "filters": null,
+        "ambiguous": true,
+        "empty": false,
+        "expectedTop1": [
+          "9001:9.2",
+          "90003:9.2"
+        ],
+        "got": [
+          "9001:9.2",
+          "90003:9.2"
+        ],
+        "total": 2,
+        "fuzzy": false,
+        "correctedQuery": "auditoria interna",
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 12.331300000001647
+      },
+      {
+        "q": "revicion por la direcion",
+        "category": "varios-errores",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "9001:9.3"
+        ],
+        "got": [
+          "9001:9.3",
+          "9001:10.3",
+          "9001:9.1.3",
+          "9001:4.1",
+          "9001:5.1"
+        ],
+        "total": 10,
+        "fuzzy": false,
+        "correctedQuery": "revision por la direccion",
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 21.586200000001554
+      },
+      {
+        "q": "control de cambio del sofware",
+        "category": "varios-errores",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "90003:8.5.6"
+        ],
+        "got": [
+          "90003:8.5.6",
+          "90003:8.3.6",
+          "90003:7.5.3",
+          "90003:8.5.5",
+          "90003:8.3"
+        ],
+        "total": 8,
+        "fuzzy": false,
+        "correctedQuery": "control de cambio del software",
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 18.842400000001362
+      },
+      {
+        "q": "8.3.4",
+        "category": "numeral-filtro",
+        "filters": {
+          "standard": "iso-iec-ieee-90003"
+        },
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "90003:8.3.4"
+        ],
+        "got": [
+          "90003:8.3.4",
+          "90003:8.3"
+        ],
+        "total": 2,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 8.443199999997887
+      },
+      {
+        "q": "7.5.3",
+        "category": "numeral-filtro",
+        "filters": {
+          "standard": "iso-9001"
+        },
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "9001:7.5.3"
+        ],
+        "got": [
+          "9001:7.5.3"
+        ],
+        "total": 1,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 8.379499999999098
+      },
+      {
+        "q": "liberacion",
+        "category": "numeral-filtro",
+        "filters": {
+          "standard": "iso-9001"
+        },
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "9001:8.6"
+        ],
+        "got": [
+          "9001:8.6",
+          "9001:8.5.1"
+        ],
+        "total": 2,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 11.94210000000021
+      },
+      {
+        "q": "ISO 9001 8.5",
+        "category": "numeral-filtro",
+        "filters": null,
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "9001:8.5"
+        ],
+        "got": [
+          "9001:8.5",
+          "9001:8.5.1",
+          "9001:8.5.2",
+          "9001:8.5.3",
+          "9001:8.5.4"
+        ],
+        "total": 7,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 12.111700000001292
+      },
+      {
+        "q": "6.4",
+        "category": "numeral-filtro",
+        "filters": {
+          "standard": "iso-19011"
+        },
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "19011:6.4"
+        ],
+        "got": [
+          "19011:6.4",
+          "19011:6.4.7",
+          "19011:6.4.8",
+          "19011:6.4.9"
+        ],
+        "total": 4,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 10.766499999997905
+      },
+      {
+        "q": "trazabilidad",
+        "category": "numeral-filtro",
+        "filters": {
+          "standard": "iso-iec-ieee-90003"
+        },
+        "ambiguous": false,
+        "empty": false,
+        "expectedTop1": [
+          "90003:8.2"
+        ],
+        "got": [
+          "90003:8.2"
+        ],
+        "total": 1,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 9.272400000001653
+      },
+      {
+        "q": "competencia",
+        "category": "numeral-filtro",
+        "filters": {
+          "standard": "iso-19011",
+          "chapter": 7
+        },
+        "ambiguous": true,
+        "empty": false,
+        "expectedTop1": [
+          "19011:7.2",
+          "19011:7.6"
+        ],
+        "got": [
+          "19011:7.2",
+          "19011:7.6",
+          "19011:7.5",
+          "19011:7.3",
+          "19011:7.4"
+        ],
+        "total": 5,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": 1,
+        "rrBroad": 1,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 11.790199999999459
+      },
+      {
+        "q": "blockchain",
+        "category": "desconocida",
+        "filters": null,
+        "ambiguous": false,
+        "empty": true,
+        "expectedTop1": [],
+        "got": [],
+        "total": 0,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": null,
+        "rrBroad": null,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 24.642500000001746
+      },
+      {
+        "q": "nomina de empleados",
+        "category": "desconocida",
+        "filters": null,
+        "ambiguous": false,
+        "empty": true,
+        "expectedTop1": [],
+        "got": [],
+        "total": 0,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": null,
+        "rrBroad": null,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 24.172899999997753
+      },
+      {
+        "q": "receta de cocina",
+        "category": "desconocida",
+        "filters": null,
+        "ambiguous": false,
+        "empty": true,
+        "expectedTop1": [],
+        "got": [],
+        "total": 0,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": null,
+        "rrBroad": null,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 23.690599999998085
+      },
+      {
+        "q": "xyz123",
+        "category": "desconocida",
+        "filters": null,
+        "ambiguous": false,
+        "empty": true,
+        "expectedTop1": [],
+        "got": [],
+        "total": 0,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": null,
+        "rrBroad": null,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 22.74279999999999
+      },
+      {
+        "q": "fotografia satelital",
+        "category": "desconocida",
+        "filters": null,
+        "ambiguous": false,
+        "empty": true,
+        "expectedTop1": [],
+        "got": [],
+        "total": 0,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": null,
+        "rrBroad": null,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 25.195800000001327
+      }
+    ],
+    "negativos": [
+      {
+        "q": "acreditacion",
+        "category": "negativo",
+        "filters": null,
+        "ambiguous": false,
+        "empty": true,
+        "expectedTop1": [],
+        "got": [],
+        "total": 0,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": null,
+        "rrBroad": null,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 26.263899999998102
+      },
+      {
+        "q": "microservicios",
+        "category": "negativo",
+        "filters": null,
+        "ambiguous": false,
+        "empty": true,
+        "expectedTop1": [],
+        "got": [],
+        "total": 0,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": null,
+        "rrBroad": null,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 24.521199999999226
+      },
+      {
+        "q": "encriptacion de datos",
+        "category": "negativo",
+        "filters": null,
+        "ambiguous": false,
+        "empty": true,
+        "expectedTop1": [],
+        "got": [],
+        "total": 0,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": null,
+        "rrBroad": null,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 24.73199999999997
+      },
+      {
+        "q": "acreditacion de laboratorios",
+        "category": "negativo",
+        "filters": null,
+        "ambiguous": false,
+        "empty": true,
+        "expectedTop1": [],
+        "got": [],
+        "total": 0,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": null,
+        "rrBroad": null,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 24.402200000000448
+      },
+      {
+        "q": "kubernetes",
+        "category": "negativo",
+        "filters": null,
+        "ambiguous": false,
+        "empty": true,
+        "expectedTop1": [],
+        "got": [],
+        "total": 0,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": null,
+        "rrBroad": null,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 24.570300000003044
+      },
+      {
+        "q": "scrum",
+        "category": "negativo",
+        "filters": null,
+        "ambiguous": false,
+        "empty": true,
+        "expectedTop1": [],
+        "got": [],
+        "total": 0,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": null,
+        "rrBroad": null,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 25.578099999998813
+      },
+      {
+        "q": "phishing",
+        "category": "negativo",
+        "filters": null,
+        "ambiguous": false,
+        "empty": true,
+        "expectedTop1": [],
+        "got": [],
+        "total": 0,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": null,
+        "rrBroad": null,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 25.28110000000015
+      },
+      {
+        "q": "firewall",
+        "category": "negativo",
+        "filters": null,
+        "ambiguous": false,
+        "empty": true,
+        "expectedTop1": [],
+        "got": [],
+        "total": 0,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": null,
+        "rrBroad": null,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 24.013899999998102
+      },
+      {
+        "q": "receta de cocina",
+        "category": "negativo",
+        "filters": null,
+        "ambiguous": false,
+        "empty": true,
+        "expectedTop1": [],
+        "got": [],
+        "total": 0,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": null,
+        "rrBroad": null,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 24.335699999999633
+      },
+      {
+        "q": "nomina de empleados",
+        "category": "negativo",
+        "filters": null,
+        "ambiguous": false,
+        "empty": true,
+        "expectedTop1": [],
+        "got": [],
+        "total": 0,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": null,
+        "rrBroad": null,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 23.970499999999447
+      },
+      {
+        "q": "blockchain",
+        "category": "negativo",
+        "filters": null,
+        "ambiguous": false,
+        "empty": true,
+        "expectedTop1": [],
+        "got": [],
+        "total": 0,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": null,
+        "rrBroad": null,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 25.684900000000198
+      },
+      {
+        "q": "fotografia satelital",
+        "category": "negativo",
+        "filters": null,
+        "ambiguous": false,
+        "empty": true,
+        "expectedTop1": [],
+        "got": [],
+        "total": 0,
+        "fuzzy": false,
+        "correctedQuery": null,
+        "top1Ok": true,
+        "top3Ok": true,
+        "rrStrict": null,
+        "rrBroad": null,
+        "noResults": false,
+        "duplicates": 0,
+        "medianMs": 26.712400000000343
+      }
+    ]
+  }
+}

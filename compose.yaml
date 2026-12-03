@@ -1,0 +1,37 @@
+# Entorno de DESARROLLO local (ADR-0003). Uso:
+#   docker compose -p hea-iso -f compose.yaml up -d iso-db
+# Producción usa compose.production.yaml (Fase 8). Nunca ejecutar `down -v` sin revisar:
+# borra el volumen con los datos.
+name: hea-iso
+
+services:
+  iso-db:
+    image: postgres:17.12-alpine
+    container_name: hea-iso-db
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      POSTGRES_INITDB_ARGS: "--encoding=UTF8 --locale=C.UTF-8"
+      HEA_ISO_MIGRATOR_CREATEDB: "true"
+    ports:
+      # Solo localhost: nunca expuesto a la red (5433 para no chocar con otra instancia).
+      - "127.0.0.1:5433:5432"
+    volumes:
+      - hea_iso_pgdata:/var/lib/postgresql/data
+      - ./infrastructure/docker/db-init:/docker-entrypoint-initdb.d:ro
+    networks:
+      - hea_iso_internal
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U \"$${POSTGRES_USER}\" -d \"$${POSTGRES_DB}\""]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+      start_period: 10s
+
+volumes:
+  hea_iso_pgdata:
+    name: hea_iso_pgdata
+
+networks:
+  hea_iso_internal:
+    name: hea_iso_internal

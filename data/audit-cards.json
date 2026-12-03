@@ -1,0 +1,4164 @@
+[
+  {
+    "slug": "iso-9001-2015-4-1-contexto-de-la-organizacion",
+    "standard": "iso-9001",
+    "edition": 2015,
+    "clause": "4.1",
+    "title": "Comprensión de la organización y de su contexto",
+    "controlObjective": "Comprobar que la organización determina las cuestiones internas y externas pertinentes para su propósito y su dirección estratégica que afectan los resultados del SGC, y que las sigue y revisa.",
+    "evidence": [
+      "Información sobre las cuestiones internas y externas determinadas, por cualquier método o formato (DOFA o PESTEL son ejemplos opcionales).",
+      "Evidencia de seguimiento y revisión de esas cuestiones (p. ej., actas de revisión por la dirección o de comités).",
+      "Con la Amd 1:2024 (no en la publicación original de 2015): decisión demostrable sobre si el cambio climático es una cuestión pertinente."
+    ],
+    "techniques": [
+      "inspeccion-documental",
+      "indagacion-entrevista"
+    ],
+    "auditProcedure": "Entrevistar a la alta dirección sobre las cuestiones que afectan su dirección estratégica y los resultados del SGC, y contrastarlas con la información disponible sin exigir un formato. Verificar su seguimiento en las revisiones por la dirección. Con la Amd 1:2024, comprobar si se determinó la pertinencia del cambio climático.",
+    "associatedRisk": "Planificar el SGC sobre un contexto incompleto o desactualizado lleva a omitir riesgos pertinentes, incluidos los climáticos cuando apliquen, y a fijar objetivos desconectados de la realidad.",
+    "keywords": [
+      "contexto-organizacional"
+    ],
+    "sources": [
+      {
+        "url": "https://www.iso.org/obp/ui/#iso:std:iso:9001:ed-5:v1:es",
+        "locator": "Índice, numeral 4.1"
+      },
+      {
+        "url": "https://www.iso.org/standard/88431.html",
+        "locator": "ISO 9001:2015/Amd 1:2024, adición en 4.1"
+      },
+      {
+        "url": "https://iaf.nu/en/news/iaf-and-iso-publish-joint-communique/",
+        "locator": "Comunicado IAF-ISO: alcance de la adición en 4.1 y 4.2"
+      }
+    ],
+    "relations": [
+      {
+        "target": "iso-9001-2015-4-2-partes-interesadas",
+        "type": "complements",
+        "justification": "Las cuestiones del contexto y los requisitos de las partes interesadas se analizan juntos y alimentan el alcance y la planificación del SGC."
+      }
+    ],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T18:14:53.356Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T14:20:51.439Z",
+        "reason": null
+      },
+      {
+        "event": "reopened",
+        "by": null,
+        "at": "2026-12-02T16:34:36.834Z",
+        "reason": "Contenido corregido por la orden de auditoría del contenido normativo (2026-12-02); la aprobación anterior queda sin efecto y requiere nueva revisión humana."
+      },
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T18:14:53.356Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-9001-2015-4-2-partes-interesadas",
+    "standard": "iso-9001",
+    "edition": 2015,
+    "clause": "4.2",
+    "title": "Necesidades y expectativas de las partes interesadas",
+    "controlObjective": "Comprobar que la organización determina las partes interesadas pertinentes para el SGC y sus requisitos pertinentes, y que hace seguimiento y revisión de esa información.",
+    "evidence": [
+      "Relación de partes interesadas pertinentes y de sus requisitos, en cualquier formato (una matriz es solo un ejemplo).",
+      "Evidencia del seguimiento de esos requisitos: reuniones, encuestas, contratos, comunicaciones o reclamaciones.",
+      "Con la Amd 1:2024: consideración de requisitos relacionados con el cambio climático cuando las partes interesadas pertinentes los tengan."
+    ],
+    "techniques": [
+      "inspeccion-documental",
+      "indagacion-entrevista"
+    ],
+    "auditProcedure": "Comprobar mediante entrevistas que la información sobre partes interesadas cubre los grupos pertinentes para el alcance. Seleccionar requisitos según su riesgo (p. ej., tres) y rastrear cómo se incorporan en procesos, objetivos o controles. Verificar cómo se revisa esa información; la norma no fija una frecuencia.",
+    "associatedRisk": "Si no se identifican los requisitos pertinentes de las partes interesadas, la organización puede incumplir obligaciones legales o contractuales y perder la confianza de clientes y entes de control.",
+    "keywords": [
+      "partes-interesadas"
+    ],
+    "sources": [
+      {
+        "url": "https://www.iso.org/obp/ui/#iso:std:iso:9001:ed-5:v1:es",
+        "locator": "Índice, numeral 4.2"
+      },
+      {
+        "url": "https://www.iso.org/standard/88431.html",
+        "locator": "ISO 9001:2015/Amd 1:2024, nota añadida en 4.2"
+      },
+      {
+        "url": "https://iaf.nu/en/news/iaf-and-iso-publish-joint-communique/",
+        "locator": "Comunicado IAF-ISO: alcance de la adición en 4.1 y 4.2"
+      }
+    ],
+    "relations": [],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T18:14:53.356Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T14:20:51.439Z",
+        "reason": null
+      },
+      {
+        "event": "reopened",
+        "by": null,
+        "at": "2026-12-02T16:34:36.834Z",
+        "reason": "Contenido corregido por la orden de auditoría del contenido normativo (2026-12-02); la aprobación anterior queda sin efecto y requiere nueva revisión humana."
+      },
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T18:14:53.356Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-9001-2015-4-3-alcance-del-sgc",
+    "standard": "iso-9001",
+    "edition": 2015,
+    "clause": "4.3",
+    "title": "Determinación del alcance del SGC",
+    "controlObjective": "Verificar que el alcance del SGC está disponible como información documentada, indica los productos y servicios cubiertos y justifica todo requisito que se declare no aplicable.",
+    "evidence": [
+      "Alcance disponible como información documentada, con productos, servicios y límites del sistema.",
+      "Justificación de cada requisito determinado como no aplicable y de por qué no afecta la conformidad ni la satisfacción del cliente.",
+      "Coherencia entre el alcance declarado, el certificado (si existe) y los procesos que se operan."
+    ],
+    "techniques": [
+      "inspeccion-documental",
+      "recorrido"
+    ],
+    "auditProcedure": "Comparar el alcance documentado con los productos y servicios reales. Verificar que los requisitos no aplicables no afectan la conformidad ni la satisfacción del cliente. Recorrer sedes o procesos seleccionados según su riesgo (p. ej., una sede).",
+    "associatedRisk": "Un alcance ambiguo o con requisitos declarados no aplicables sin justificación puede dejar procesos sin control y afectar la conformidad del servicio.",
+    "keywords": [
+      "alcance-del-sgc"
+    ],
+    "sources": [
+      {
+        "url": "https://www.iso.org/obp/ui/#iso:std:iso:9001:ed-5:v1:es",
+        "locator": "Índice, numeral 4.3"
+      }
+    ],
+    "relations": [
+      {
+        "target": "iso-9001-2015-4-1-contexto-de-la-organizacion",
+        "type": "prerequisite",
+        "justification": "El alcance se determina considerando las cuestiones del contexto y los requisitos de las partes interesadas."
+      }
+    ],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T18:14:53.356Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T14:20:51.439Z",
+        "reason": null
+      },
+      {
+        "event": "reopened",
+        "by": null,
+        "at": "2026-12-02T17:29:53.791Z",
+        "reason": "Contenido modificado por la segunda auditoría del contenido normativo (2026-12-02); la aprobación anterior queda sin efecto y requiere nueva revisión humana."
+      },
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T18:14:53.356Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-9001-2015-4-4-sgc-y-sus-procesos",
+    "standard": "iso-9001",
+    "edition": 2015,
+    "clause": "4.4",
+    "title": "Sistema de gestión de la calidad y sus procesos",
+    "controlObjective": "Comprobar que la organización determina los procesos del SGC y su interacción, con entradas, salidas, criterios, recursos, responsables, riesgos y evaluación, y que los mantiene y mejora.",
+    "evidence": [
+      "Descripción de los procesos y de su secuencia e interacción por cualquier medio (un mapa de procesos o caracterizaciones son ejemplos, no obligaciones).",
+      "Información documentada necesaria para apoyar la operación de los procesos, en la extensión que la organización determine.",
+      "Resultados del seguimiento o la medición de los procesos y acciones derivadas."
+    ],
+    "techniques": [
+      "inspeccion-documental",
+      "recorrido",
+      "revision-analitica"
+    ],
+    "auditProcedure": "Seleccionar procesos según su criticidad para el cliente (p. ej., dos) y recorrerlos de punta a punta para contrastar entradas, salidas, responsables y criterios con la práctica. Revisar el seguimiento del periodo y las acciones ante resultados fuera de criterio. La falta de un mapa de procesos no es por sí sola una no conformidad.",
+    "associatedRisk": "Sin procesos definidos ni interacciones claras surgen vacíos de responsabilidad, reprocesos y resultados inconsistentes que la dirección no puede medir ni corregir a tiempo.",
+    "keywords": [
+      "enfoque-por-procesos"
+    ],
+    "sources": [
+      {
+        "url": "https://www.iso.org/obp/ui/#iso:std:iso:9001:ed-5:v1:es",
+        "locator": "Índice, numeral 4.4"
+      }
+    ],
+    "relations": [
+      {
+        "target": "iso-9001-2015-6-1-riesgos-y-oportunidades",
+        "type": "related",
+        "justification": "Al definir cada proceso se consideran los riesgos y oportunidades que lo afectan."
+      }
+    ],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T18:14:53.356Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T14:20:51.439Z",
+        "reason": null
+      },
+      {
+        "event": "reopened",
+        "by": null,
+        "at": "2026-12-02T16:34:36.834Z",
+        "reason": "Contenido corregido por la orden de auditoría del contenido normativo (2026-12-02); la aprobación anterior queda sin efecto y requiere nueva revisión humana."
+      },
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T18:14:53.356Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-9001-2015-5-1-liderazgo-y-compromiso",
+    "standard": "iso-9001",
+    "edition": 2015,
+    "clause": "5.1",
+    "title": "Liderazgo y compromiso de la alta dirección",
+    "controlObjective": "Verificar que la alta dirección demuestra liderazgo y compromiso con el SGC y con el enfoque al cliente mediante decisiones, recursos y rendición de cuentas comprobables.",
+    "evidence": [
+      "Actas de revisión por la dirección con decisiones, responsables y recursos asignados.",
+      "Comunicaciones de la dirección sobre la importancia del SGC y del cumplimiento de los requisitos del cliente.",
+      "Presupuesto o asignaciones aprobadas para iniciativas de calidad y mejora.",
+      "Seguimiento de los indicadores de satisfacción del cliente revisado por la dirección."
+    ],
+    "techniques": [
+      "indagacion-entrevista",
+      "inspeccion-documental"
+    ],
+    "auditProcedure": "Entrevistar a la alta dirección sobre cómo integra el SGC en la estrategia y cómo rinde cuentas de su eficacia. Contrastar las respuestas con actas, presupuestos y comunicaciones del último año. Verificar que las decisiones registradas tienen seguimiento y que se tratan los riesgos que afectan la satisfacción del cliente.",
+    "associatedRisk": "Sin compromiso visible de la dirección el SGC se vuelve un ejercicio documental: faltan recursos, las decisiones no se ejecutan y los requisitos del cliente pierden prioridad.",
+    "keywords": [
+      "liderazgo"
+    ],
+    "sources": [
+      {
+        "url": "https://www.iso.org/obp/ui/#iso:std:iso:9001:ed-5:v1:es",
+        "locator": "Índice, numeral 5.1"
+      }
+    ],
+    "relations": [
+      {
+        "target": "iso-9001-2015-5-3-roles-responsabilidades-y-autoridades",
+        "type": "related",
+        "justification": "La dirección ejerce su liderazgo al asignar y comunicar responsabilidades y autoridades del SGC."
+      }
+    ],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T14:20:51.439Z"
+  },
+  {
+    "slug": "iso-9001-2015-5-2-politica-de-la-calidad",
+    "standard": "iso-9001",
+    "edition": 2015,
+    "clause": "5.2",
+    "title": "Política de la calidad: establecimiento y comunicación",
+    "controlObjective": "Comprobar que la alta dirección establece una política de la calidad apropiada al propósito y al contexto, que sirve de marco para los objetivos, incluye los compromisos exigidos y se comunica y entiende.",
+    "evidence": [
+      "Política de la calidad disponible como información documentada y aprobada por la alta dirección.",
+      "Evidencia de comunicación interna y, cuando corresponda, de disponibilidad para las partes interesadas pertinentes.",
+      "Resultados de entrevistas que muestren que el personal entiende cómo su trabajo se relaciona con la política."
+    ],
+    "techniques": [
+      "inspeccion-documental",
+      "indagacion-entrevista",
+      "muestreo"
+    ],
+    "auditProcedure": "Comprobar que la política incluye los compromisos de cumplir los requisitos aplicables y de mejora continua, y que es coherente con los objetivos. Entrevistar a personal de distintos procesos, en número proporcional a las áreas y los riesgos (p. ej., cinco personas), para confirmar que entienden la política aplicada a su trabajo.",
+    "associatedRisk": "Una política genérica o desconocida por el personal no orienta las decisiones, desconecta los objetivos de la estrategia y debilita la cultura de calidad.",
+    "keywords": [
+      "politica-de-calidad"
+    ],
+    "sources": [
+      {
+        "url": "https://www.iso.org/obp/ui/#iso:std:iso:9001:ed-5:v1:es",
+        "locator": "Índice, numeral 5.2"
+      }
+    ],
+    "relations": [
+      {
+        "target": "iso-9001-2015-6-2-objetivos-de-la-calidad",
+        "type": "complements",
+        "justification": "Los objetivos de la calidad se establecen en coherencia con la política."
+      }
+    ],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T18:14:53.356Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T14:20:51.439Z",
+        "reason": null
+      },
+      {
+        "event": "reopened",
+        "by": null,
+        "at": "2026-12-02T16:34:36.834Z",
+        "reason": "Contenido corregido por la orden de auditoría del contenido normativo (2026-12-02); la aprobación anterior queda sin efecto y requiere nueva revisión humana."
+      },
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T18:14:53.356Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-9001-2015-5-3-roles-responsabilidades-y-autoridades",
+    "standard": "iso-9001",
+    "edition": 2015,
+    "clause": "5.3",
+    "title": "Roles, responsabilidades y autoridades",
+    "controlObjective": "Comprobar que la alta dirección asigna, comunica y hace entender las responsabilidades y autoridades de los roles pertinentes del SGC, incluida la de informarle sobre su desempeño.",
+    "evidence": [
+      "Asignación de responsabilidades y autoridades por cualquier medio (p. ej., organigrama, descripciones de cargo o designaciones).",
+      "Evidencia de que esas responsabilidades se comunicaron y se entienden.",
+      "Informes o reuniones en que se informa a la alta dirección sobre el desempeño del SGC y las oportunidades de mejora."
+    ],
+    "techniques": [
+      "inspeccion-documental",
+      "indagacion-entrevista"
+    ],
+    "auditProcedure": "Seleccionar roles pertinentes según su criticidad (p. ej., tres responsables de proceso) y entrevistarlos sobre su autoridad y cómo informan el desempeño; contrastarlo con la asignación disponible. La norma no exige manual de funciones ni representante de la dirección: verificar quién cumple esas responsabilidades.",
+    "associatedRisk": "Responsabilidades difusas hacen que nadie responda por los procesos, que los problemas se escalen tarde y que las acciones correctivas queden sin dueño.",
+    "keywords": [
+      "roles-y-responsabilidades"
+    ],
+    "sources": [
+      {
+        "url": "https://www.iso.org/obp/ui/#iso:std:iso:9001:ed-5:v1:es",
+        "locator": "Índice, numeral 5.3"
+      }
+    ],
+    "relations": [],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T18:14:53.356Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T14:20:51.439Z",
+        "reason": null
+      },
+      {
+        "event": "reopened",
+        "by": null,
+        "at": "2026-12-02T16:34:36.834Z",
+        "reason": "Contenido corregido por la orden de auditoría del contenido normativo (2026-12-02); la aprobación anterior queda sin efecto y requiere nueva revisión humana."
+      },
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T18:14:53.356Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-9001-2015-6-1-riesgos-y-oportunidades",
+    "standard": "iso-9001",
+    "edition": 2015,
+    "clause": "6.1",
+    "title": "Acciones para abordar riesgos y oportunidades",
+    "controlObjective": "Comprobar que, al planificar el SGC, la organización determina riesgos y oportunidades derivados de su contexto y partes interesadas, planifica acciones proporcionales y evalúa su eficacia.",
+    "evidence": [
+      "Evidencia de los riesgos y oportunidades determinados, por cualquier método (una matriz de riesgos es un ejemplo, no un requisito).",
+      "Acciones planificadas e integradas en los procesos del SGC.",
+      "Evaluación de la eficacia de las acciones tomadas."
+    ],
+    "techniques": [
+      "inspeccion-documental",
+      "indagacion-entrevista",
+      "muestreo"
+    ],
+    "auditProcedure": "Entrevistar a la dirección y a responsables de proceso sobre cómo determinan riesgos y oportunidades y su vínculo con 4.1 y 4.2. Seleccionar riesgos u oportunidades según su importancia (p. ej., cinco) y verificar acciones, ejecución y evaluación de eficacia. No se exige una metodología formal ni una matriz.",
+    "associatedRisk": "Sin gestión de riesgos la organización reacciona a los problemas en lugar de prevenirlos, desaprovecha oportunidades y pone en riesgo la conformidad de productos y servicios.",
+    "keywords": [
+      "riesgos-y-oportunidades"
+    ],
+    "sources": [
+      {
+        "url": "https://www.iso.org/obp/ui/#iso:std:iso:9001:ed-5:v1:es",
+        "locator": "Índice, numeral 6.1"
+      }
+    ],
+    "relations": [
+      {
+        "target": "iso-9001-2015-4-1-contexto-de-la-organizacion",
+        "type": "prerequisite",
+        "justification": "Los riesgos y oportunidades se determinan a partir de las cuestiones del contexto y de las partes interesadas."
+      }
+    ],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T18:14:53.356Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T14:20:51.439Z",
+        "reason": null
+      },
+      {
+        "event": "reopened",
+        "by": null,
+        "at": "2026-12-02T16:34:36.834Z",
+        "reason": "Contenido corregido por la orden de auditoría del contenido normativo (2026-12-02); la aprobación anterior queda sin efecto y requiere nueva revisión humana."
+      },
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T18:14:53.356Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-9001-2015-6-2-objetivos-de-la-calidad",
+    "standard": "iso-9001",
+    "edition": 2015,
+    "clause": "6.2",
+    "title": "Objetivos de la calidad y planificación para lograrlos",
+    "controlObjective": "Verificar que los objetivos de la calidad son medibles y coherentes con la política, y que cada uno tiene un plan con acciones, recursos, responsable, plazo y forma de evaluación.",
+    "evidence": [
+      "Objetivos con meta, forma de medición, responsable y plazo (un tablero o ficha es un ejemplo).",
+      "Planificación para lograrlos: qué se hará, recursos, responsable, plazo y cómo se evaluarán los resultados.",
+      "Mediciones de los últimos periodos y análisis de cumplimiento."
+    ],
+    "techniques": [
+      "inspeccion-documental",
+      "recalculo",
+      "revision-analitica"
+    ],
+    "auditProcedure": "Revisar los objetivos y su coherencia con la política. Seleccionar objetivos según su criticidad y el número existente (p. ej., tres) y recalcular su último resultado con datos fuente obtenidos con autorización. Verificar que los incumplimientos tienen análisis y acciones y que los planes muestran avance real.",
+    "associatedRisk": "Objetivos sin medición confiable o sin plan impiden saber si el SGC mejora, ocultan desviaciones y llevan a decidir con cifras erróneas.",
+    "keywords": [
+      "objetivos-de-calidad"
+    ],
+    "sources": [
+      {
+        "url": "https://www.iso.org/obp/ui/#iso:std:iso:9001:ed-5:v1:es",
+        "locator": "Índice, numeral 6.2"
+      }
+    ],
+    "relations": [],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T18:14:53.356Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T14:20:51.439Z",
+        "reason": null
+      },
+      {
+        "event": "reopened",
+        "by": null,
+        "at": "2026-12-02T17:29:53.791Z",
+        "reason": "Contenido modificado por la segunda auditoría del contenido normativo (2026-12-02); la aprobación anterior queda sin efecto y requiere nueva revisión humana."
+      },
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T18:14:53.356Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-9001-2015-6-3-planificacion-de-los-cambios",
+    "standard": "iso-9001",
+    "edition": 2015,
+    "clause": "6.3",
+    "title": "Planificación de los cambios en el SGC",
+    "controlObjective": "Comprobar que, cuando se necesitan cambios en el SGC, se llevan a cabo de forma planificada, considerando su propósito y consecuencias, la integridad del SGC, los recursos y las responsabilidades.",
+    "evidence": [
+      "Registros o comunicaciones que muestren la planificación de cambios del SGC (un procedimiento o formato específico no es obligatorio).",
+      "Consideración del propósito y de las consecuencias potenciales de los cambios relevantes.",
+      "Actualización de procesos, documentos, recursos o responsabilidades después del cambio."
+    ],
+    "techniques": [
+      "inspeccion-documental",
+      "muestreo"
+    ],
+    "auditProcedure": "Identificar los cambios relevantes del SGC en el periodo y seleccionar una muestra según su impacto. Verificar que se consideraron propósito, consecuencias, integridad del sistema, recursos y responsabilidades, y que se actualizaron los procesos y documentos afectados.",
+    "associatedRisk": "Los cambios no planificados rompen la integridad del SGC: quedan procesos sin responsable, documentos obsoletos y se pierde el control sobre la conformidad del servicio.",
+    "keywords": [
+      "control-de-cambios"
+    ],
+    "sources": [
+      {
+        "url": "https://www.iso.org/obp/ui/#iso:std:iso:9001:ed-5:v1:es",
+        "locator": "Índice, numeral 6.3"
+      }
+    ],
+    "relations": [
+      {
+        "target": "iso-9001-2015-4-4-sgc-y-sus-procesos",
+        "type": "related",
+        "justification": "Un cambio planificado debe mantener la integridad de los procesos del SGC y sus interacciones."
+      }
+    ],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T18:14:53.356Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T14:20:51.439Z",
+        "reason": null
+      },
+      {
+        "event": "reopened",
+        "by": null,
+        "at": "2026-12-02T16:34:36.834Z",
+        "reason": "Contenido corregido por la orden de auditoría del contenido normativo (2026-12-02); la aprobación anterior queda sin efecto y requiere nueva revisión humana."
+      },
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T18:14:53.356Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-9001-2015-7-1-recursos",
+    "standard": "iso-9001",
+    "edition": 2015,
+    "clause": "7.1",
+    "title": "Recursos del SGC",
+    "controlObjective": "Comprobar que la organización determina y proporciona los recursos necesarios para el SGC, considerando las capacidades y limitaciones de los recursos internos y lo que debe obtener de proveedores externos.",
+    "evidence": [
+      "Evidencia de la determinación de recursos (p. ej., planes, presupuestos o decisiones de la dirección).",
+      "Evidencia de que los recursos asignados son adecuados para los procesos auditados.",
+      "Consideración de los recursos que se obtienen de proveedores externos."
+    ],
+    "techniques": [
+      "inspeccion-documental",
+      "indagacion-entrevista"
+    ],
+    "auditProcedure": "Comparar los recursos determinados con los disponibles en los procesos auditados y entrevistar a sus responsables sobre limitaciones y recursos obtenidos de proveedores externos. Profundizar con las fichas 7.1.3, 7.1.5 y 7.1.6 según la criticidad de cada recurso para la conformidad.",
+    "associatedRisk": "Recursos insuficientes o mal asignados producen resultados no conformes, retrasos y dependencia de soluciones improvisadas que la dirección no ve a tiempo.",
+    "keywords": [
+      "enfoque-por-procesos"
+    ],
+    "sources": [
+      {
+        "url": "https://www.iso.org/obp/ui/#iso:std:iso:9001:ed-5:v1:es",
+        "locator": "Índice, numeral 7.1"
+      }
+    ],
+    "relations": [
+      {
+        "target": "iso-9001-2015-7-1-3-infraestructura",
+        "type": "complements",
+        "justification": "La infraestructura, incluidas las TI, es uno de los recursos que 7.1 obliga a determinar y proporcionar."
+      }
+    ],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T18:14:53.356Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T18:14:53.356Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-9001-2015-7-2-competencia",
+    "standard": "iso-9001",
+    "edition": 2015,
+    "clause": "7.2",
+    "title": "Competencia del personal",
+    "controlObjective": "Asegurar que la organización define la competencia necesaria para cada rol que afecta la calidad, verifica que el personal la tiene y evalúa la eficacia de las acciones para adquirirla.",
+    "evidence": [
+      "Competencia necesaria definida por rol (p. ej., perfiles de cargo con educación, formación y experiencia).",
+      "Evidencia de la competencia del personal muestreado (diplomas, certificados, registros de experiencia o evaluaciones).",
+      "Acciones para adquirir la competencia (formación, acompañamiento o reasignación) y evaluación de su eficacia."
+    ],
+    "techniques": [
+      "muestreo",
+      "inspeccion-documental"
+    ],
+    "auditProcedure": "Seleccionar personal de procesos críticos, en número proporcional al universo y al riesgo (p. ej., ocho personas), y comparar su educación, formación y experiencia con la competencia definida. Verificar que las brechas tienen acciones y que se evaluó su eficacia.",
+    "associatedRisk": "Personal sin la competencia requerida comete errores en procesos críticos, genera productos no conformes y expone a la organización a reclamaciones y sanciones.",
+    "keywords": [
+      "competencia"
+    ],
+    "sources": [
+      {
+        "url": "https://www.iso.org/obp/ui/#iso:std:iso:9001:ed-5:v1:es",
+        "locator": "Índice, numeral 7.2"
+      }
+    ],
+    "relations": [
+      {
+        "target": "iso-9001-2015-7-3-toma-de-conciencia",
+        "type": "complements",
+        "justification": "La competencia se refiere a lo que la persona sabe hacer; la toma de conciencia, a que entienda por qué su trabajo importa para el SGC."
+      }
+    ],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T18:14:53.356Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T18:14:53.356Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-9001-2015-7-3-toma-de-conciencia",
+    "standard": "iso-9001",
+    "edition": 2015,
+    "clause": "7.3",
+    "title": "Toma de conciencia",
+    "controlObjective": "Verificar que quienes trabajan bajo el control de la organización conocen la política, los objetivos pertinentes, su aporte al SGC y las consecuencias de no cumplir sus requisitos.",
+    "evidence": [
+      "Actividades de toma de conciencia (p. ej., inducción, reinducción o campañas), en el formato que la organización elija.",
+      "Comunicación de la política y de los objetivos de la calidad pertinentes.",
+      "Resultados de entrevistas al personal sobre su papel en el SGC."
+    ],
+    "techniques": [
+      "indagacion-entrevista",
+      "observacion",
+      "muestreo"
+    ],
+    "auditProcedure": "Entrevistar en su puesto a personas elegidas según su proceso y su riesgo, incluidas las que trabajan bajo control de la organización (p. ej., contratistas), sobre la política, los objetivos que les aplican, su contribución y las consecuencias de incumplir. Contrastar con la información de inducción.",
+    "associatedRisk": "Si el personal no entiende cómo su trabajo afecta la calidad, los controles se omiten, los errores se repiten y la política queda solo en el papel.",
+    "keywords": [
+      "competencia"
+    ],
+    "sources": [
+      {
+        "url": "https://www.iso.org/obp/ui/#iso:std:iso:9001:ed-5:v1:es",
+        "locator": "Índice, numeral 7.3"
+      }
+    ],
+    "relations": [],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T18:14:53.356Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T18:14:53.356Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-9001-2015-7-4-comunicacion",
+    "standard": "iso-9001",
+    "edition": 2015,
+    "clause": "7.4",
+    "title": "Comunicación interna y externa",
+    "controlObjective": "Comprobar que la organización determina las comunicaciones internas y externas pertinentes al SGC: qué, cuándo, a quién, cómo y quién comunica, y que se realizan.",
+    "evidence": [
+      "Definición de las comunicaciones pertinentes por cualquier medio (una matriz de comunicaciones es solo un ejemplo).",
+      "Evidencia de comunicaciones realizadas (actas, correos, boletines, publicaciones o equivalentes).",
+      "Comunicaciones con clientes y proveedores sobre requisitos y cambios, cuando aplique."
+    ],
+    "techniques": [
+      "inspeccion-documental",
+      "muestreo",
+      "indagacion-entrevista"
+    ],
+    "auditProcedure": "Identificar cómo se definieron las comunicaciones pertinentes y seleccionar una muestra según su importancia (p. ej., cinco del periodo). Verificar con los receptores que se hicieron como se definió y que llegaron a quien debía actuar. No exigir un formato si la comunicación es eficaz.",
+    "associatedRisk": "Una comunicación deficiente hace que cambios, requisitos y resultados no lleguen a quien debe actuar, lo que genera errores, reprocesos y conflictos con las partes interesadas.",
+    "keywords": [
+      "partes-interesadas"
+    ],
+    "sources": [
+      {
+        "url": "https://www.iso.org/obp/ui/#iso:std:iso:9001:ed-5:v1:es",
+        "locator": "Índice, numeral 7.4"
+      }
+    ],
+    "relations": [],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T18:14:53.356Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T18:14:53.356Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-9001-2015-7-5-informacion-documentada",
+    "standard": "iso-9001",
+    "edition": 2015,
+    "clause": "7.5",
+    "title": "Información documentada",
+    "controlObjective": "Comprobar que la organización mantiene y conserva la información documentada exigida y la que considera necesaria, y la controla para que esté disponible, sea idónea y esté protegida.",
+    "evidence": [
+      "Medio que permita identificar la información documentada vigente (un listado maestro es un ejemplo, no un requisito).",
+      "Evidencia de revisión y aprobación de los documentos antes de su uso.",
+      "Documentos en el punto de uso coincidentes con la versión vigente.",
+      "Controles de retención, protección y respaldo de la información conservada, incluida la de origen externo."
+    ],
+    "techniques": [
+      "inspeccion-documental",
+      "muestreo"
+    ],
+    "auditProcedure": "Seleccionar documentos y registros según universo y riesgo (p. ej., diez). Verificar identificación, aprobación, versión y disponibilidad. Revisar retención, protección y mecanismos de recuperación. Si se accede a sistemas, hacerlo con autorización y en modo de solo lectura.",
+    "associatedRisk": "Usar documentos obsoletos o perder registros impide demostrar la conformidad, provoca errores operativos y deja a la organización sin evidencia ante clientes, auditores y autoridades.",
+    "keywords": [
+      "informacion-documentada",
+      "control-de-versiones"
+    ],
+    "sources": [
+      {
+        "url": "https://www.iso.org/obp/ui/#iso:std:iso:9001:ed-5:v1:es",
+        "locator": "Índice, numeral 7.5"
+      }
+    ],
+    "relations": [],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T18:14:53.356Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T18:14:53.356Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-9001-2015-8-1-planificacion-y-control-operacional",
+    "standard": "iso-9001",
+    "edition": 2015,
+    "clause": "8.1",
+    "title": "Planificación y control operacional",
+    "controlObjective": "Asegurar que la organización planifica, implementa y controla sus procesos operativos para cumplir los requisitos, con criterios de aceptación y control de los procesos contratados externamente.",
+    "evidence": [
+      "Planificación de la operación con criterios de proceso y de aceptación (un plan de calidad es un ejemplo).",
+      "Registros de control de la operación que demuestren el cumplimiento de los criterios.",
+      "Evidencia del control de los cambios planificados y de las consecuencias de los cambios no previstos."
+    ],
+    "techniques": [
+      "inspeccion-documental",
+      "recorrido",
+      "observacion"
+    ],
+    "auditProcedure": "Seleccionar productos o servicios representativos según volumen y riesgo (p. ej., uno). Revisar su planificación y recorrer la operación para comprobar que se aplican los criterios definidos y que los registros lo demuestran. Evaluar el tratamiento de cambios no previstos.",
+    "associatedRisk": "Sin planificación operacional los procesos dependen de la improvisación: varían los resultados, se incumplen requisitos y los cambios imprevistos generan productos no conformes.",
+    "keywords": [
+      "enfoque-por-procesos"
+    ],
+    "sources": [
+      {
+        "url": "https://www.iso.org/obp/ui/#iso:std:iso:9001:ed-5:v1:es",
+        "locator": "Índice, numeral 8.1"
+      }
+    ],
+    "relations": [
+      {
+        "target": "iso-9001-2015-8-4-control-de-proveedores-externos",
+        "type": "related",
+        "justification": "La planificación operacional incluye asegurar el control de los procesos que se contratan externamente."
+      }
+    ],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T18:14:53.356Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T18:14:53.356Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-9001-2015-8-2-requisitos-de-productos-y-servicios",
+    "standard": "iso-9001",
+    "edition": 2015,
+    "clause": "8.2",
+    "title": "Requisitos para los productos y servicios",
+    "controlObjective": "Verificar que la organización se comunica con el cliente, determina los requisitos de productos y servicios y los revisa antes de comprometerse a suministrarlos, incluidos los cambios.",
+    "evidence": [
+      "Ofertas, contratos u órdenes con evidencia de revisión antes de su aceptación.",
+      "Registros de comunicación con el cliente: consultas, quejas y retroalimentación.",
+      "Control de cambios en pedidos o contratos y comunicación a las áreas afectadas."
+    ],
+    "techniques": [
+      "muestreo",
+      "inspeccion-documental"
+    ],
+    "auditProcedure": "Seleccionar contratos u órdenes según volumen y riesgo (p. ej., diez del periodo). Verificar que antes de aceptarlos se revisó la capacidad de cumplir los requisitos, incluidos los legales y los no declarados pero necesarios para el uso, y que los cambios se documentaron y comunicaron.",
+    "associatedRisk": "Aceptar pedidos sin revisar los requisitos lleva a compromisos imposibles de cumplir, entregas tardías, reclamaciones del cliente y pérdidas económicas.",
+    "keywords": [
+      "satisfaccion-del-cliente"
+    ],
+    "sources": [
+      {
+        "url": "https://www.iso.org/obp/ui/#iso:std:iso:9001:ed-5:v1:es",
+        "locator": "Índice, numeral 8.2"
+      }
+    ],
+    "relations": [],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T18:14:53.356Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T18:14:53.356Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-9001-2015-8-3-diseno-y-desarrollo",
+    "standard": "iso-9001",
+    "edition": 2015,
+    "clause": "8.3",
+    "title": "Diseño y desarrollo de productos y servicios",
+    "controlObjective": "Asegurar que el diseño y desarrollo se planifica y controla por etapas, con entradas definidas, revisiones, verificación y validación, salidas documentadas y control de cambios.",
+    "evidence": [
+      "Plan de diseño con etapas, responsables y puntos de revisión, verificación y validación.",
+      "Registros de las entradas del diseño (requisitos funcionales, legales y de desempeño).",
+      "Actas de revisión y resultados de verificación y validación con las acciones derivadas.",
+      "Registro de cambios del diseño con su revisión, autorización y análisis de impacto."
+    ],
+    "techniques": [
+      "inspeccion-documental",
+      "recorrido",
+      "indagacion-entrevista"
+    ],
+    "auditProcedure": "Seleccionar proyectos de diseño según su complejidad (p. ej., uno terminado y uno en curso). Seguir su trazabilidad de entradas a salidas y verificar revisión, verificación y validación en las etapas planificadas. Revisar cambios del diseño y comprobar su evaluación y aprobación previa.",
+    "associatedRisk": "Un diseño sin controles por etapas produce productos que no cumplen los requisitos de uso, defectos detectados tarde y costos altos de corrección o retiro del mercado.",
+    "keywords": [
+      "verificacion",
+      "validacion",
+      "control-de-cambios"
+    ],
+    "sources": [
+      {
+        "url": "https://www.iso.org/obp/ui/#iso:std:iso:9001:ed-5:v1:es",
+        "locator": "Índice, numeral 8.3"
+      }
+    ],
+    "relations": [
+      {
+        "target": "iso-9001-2015-8-2-requisitos-de-productos-y-servicios",
+        "type": "prerequisite",
+        "justification": "Los requisitos determinados para el producto o servicio son entradas del diseño y desarrollo."
+      }
+    ],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T18:14:53.356Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T18:14:53.356Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-9001-2015-8-4-control-de-proveedores-externos",
+    "standard": "iso-9001",
+    "edition": 2015,
+    "clause": "8.4",
+    "title": "Control de procesos, productos y servicios suministrados externamente",
+    "controlObjective": "Verificar que la organización define y aplica criterios para evaluar, seleccionar, hacer seguimiento y reevaluar a sus proveedores externos según su efecto en la conformidad.",
+    "evidence": [
+      "Criterios de evaluación, selección, seguimiento del desempeño y reevaluación de proveedores (un procedimiento escrito es un ejemplo).",
+      "Registros de evaluación de los proveedores críticos y acciones derivadas.",
+      "Información comunicada al proveedor con requisitos claros (p. ej., órdenes de compra).",
+      "Registros de inspección o verificación de lo comprado."
+    ],
+    "techniques": [
+      "muestreo",
+      "inspeccion-documental"
+    ],
+    "auditProcedure": "Seleccionar proveedores externos según su impacto en la conformidad (p. ej., cinco críticos). Verificar su evaluación y reevaluación, que se comunicaron los requisitos y que se verificó lo recibido. Para un proveedor con bajo desempeño, comprobar las acciones tomadas.",
+    "associatedRisk": "Proveedores sin control entregan insumos o servicios no conformes que llegan al cliente final y afectan la calidad, los plazos y la reputación de la organización.",
+    "keywords": [
+      "proveedores-externos"
+    ],
+    "sources": [
+      {
+        "url": "https://www.iso.org/obp/ui/#iso:std:iso:9001:ed-5:v1:es",
+        "locator": "Índice, numeral 8.4"
+      }
+    ],
+    "relations": [],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T18:14:53.356Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T18:14:53.356Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-9001-2015-8-5-produccion-y-provision-del-servicio",
+    "standard": "iso-9001",
+    "edition": 2015,
+    "clause": "8.5",
+    "title": "Producción y provisión del servicio",
+    "controlObjective": "Comprobar que la producción y la provisión del servicio se realizan bajo condiciones controladas, integrando en un recorrido sobre una salida real lo que exigen los subnumerales 8.5.1 a 8.5.6.",
+    "evidence": [
+      "Historia reconstruible de una salida real: entradas, personal, equipos, controles y fecha.",
+      "Evidencia de condiciones controladas en la operación observada (ver 8.5.1).",
+      "Registros de identificación, trazabilidad, preservación y cambios, según apliquen (ver 8.5.2 a 8.5.6)."
+    ],
+    "techniques": [
+      "recorrido",
+      "observacion",
+      "muestreo"
+    ],
+    "auditProcedure": "Seleccionar salidas según su volumen y riesgo (p. ej., una o dos) y reconstruir su historia: entradas, personal, equipos, controles y fecha. Observar la operación en curso. Profundizar con las fichas 8.5.1 a 8.5.6 cuando el riesgo lo justifique.",
+    "associatedRisk": "Sin condiciones controladas ni trazabilidad no es posible aislar un lote defectuoso, atender un reclamo con evidencia ni evitar que un cambio no autorizado afecte al cliente.",
+    "keywords": [
+      "trazabilidad",
+      "control-de-cambios"
+    ],
+    "sources": [
+      {
+        "url": "https://www.iso.org/obp/ui/#iso:std:iso:9001:ed-5:v1:es",
+        "locator": "Índice, numeral 8.5"
+      }
+    ],
+    "relations": [
+      {
+        "target": "iso-9001-2015-8-6-liberacion",
+        "type": "related",
+        "justification": "Lo producido bajo condiciones controladas solo se entrega tras la liberación."
+      },
+      {
+        "target": "iso-9001-2015-8-5-1-control-de-la-produccion",
+        "type": "complements",
+        "justification": "8.5.1 detalla las condiciones controladas que esta ficha recorre de forma integral."
+      }
+    ],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T18:14:53.356Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T18:14:53.356Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-9001-2015-8-6-liberacion",
+    "standard": "iso-9001",
+    "edition": 2015,
+    "clause": "8.6",
+    "title": "Liberación de los productos y servicios",
+    "controlObjective": "Comprobar que la organización aplica disposiciones planificadas para verificar que se cumplen los requisitos antes de liberar al cliente, y conserva evidencia de conformidad y de quién autorizó.",
+    "evidence": [
+      "Criterios de aceptación definidos por producto o servicio.",
+      "Evidencia de conformidad con los criterios (inspección, prueba o equivalente).",
+      "Trazabilidad a la persona o personas que autorizan la liberación.",
+      "Aprobación de una autoridad pertinente y, cuando aplique, del cliente si se libera antes de completar las disposiciones."
+    ],
+    "techniques": [
+      "muestreo",
+      "inspeccion-documental",
+      "re-ejecucion"
+    ],
+    "auditProcedure": "Seleccionar entregas según volumen y criticidad (p. ej., diez). Verificar criterios de aceptación, evidencia de conformidad y autorización. Revisar las excepciones autorizadas por la autoridad pertinente y por el cliente cuando corresponda. Repetir pruebas únicamente con autorización.",
+    "associatedRisk": "Liberar sin verificar entrega al cliente productos o servicios defectuosos, con reclamaciones, devoluciones y responsabilidad legal para la organización.",
+    "keywords": [
+      "liberacion-de-software"
+    ],
+    "sources": [
+      {
+        "url": "https://www.iso.org/obp/ui/#iso:std:iso:9001:ed-5:v1:es",
+        "locator": "Índice, numeral 8.6"
+      }
+    ],
+    "relations": [],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T18:14:53.356Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T18:14:53.356Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-9001-2015-8-7-salidas-no-conformes",
+    "standard": "iso-9001",
+    "edition": 2015,
+    "clause": "8.7",
+    "title": "Control de las salidas no conformes",
+    "controlObjective": "Comprobar que las salidas no conformes se identifican y controlan para prevenir su uso o entrega no intencionada, que se actúa según su naturaleza y que se conserva información sobre ellas.",
+    "evidence": [
+      "Información documentada que describa la no conformidad, las acciones tomadas, las concesiones y la autoridad que decidió.",
+      "Identificación del producto no conforme (rótulo, bloqueo en el sistema, segregación o equivalente).",
+      "Concesiones autorizadas, cuando apliquen.",
+      "Verificación de la conformidad después de corregir la salida."
+    ],
+    "techniques": [
+      "muestreo",
+      "observacion",
+      "inspeccion-documental"
+    ],
+    "auditProcedure": "Seleccionar salidas no conformes del periodo según volumen y gravedad (p. ej., cinco). Verificar identificación, control, acción tomada (corrección, separación, devolución, información al cliente o concesión), autoridad que decidió y verificación posterior. Observar dónde se mantiene lo no conforme.",
+    "associatedRisk": "Una salida no conforme sin control puede llegar al cliente, causar reclamaciones o daños y repetir el problema si no se registra para analizarla.",
+    "keywords": [
+      "no-conformidades"
+    ],
+    "sources": [
+      {
+        "url": "https://www.iso.org/obp/ui/#iso:std:iso:9001:ed-5:v1:en",
+        "locator": "Índice, numeral 8.7"
+      },
+      {
+        "url": "https://www.iso.org/obp/ui/#iso:std:iso:ts:9002:ed-1:v1:es",
+        "locator": "ISO/TS 9002:2016, índice, numeral 8.7 (título en español)"
+      }
+    ],
+    "relations": [
+      {
+        "target": "iso-9001-2015-8-6-liberacion",
+        "type": "related",
+        "justification": "Lo que no supera los controles de liberación se trata como salida no conforme."
+      }
+    ],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T18:14:53.356Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T18:14:53.356Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-9001-2015-9-1-seguimiento-medicion-analisis-y-evaluacion",
+    "standard": "iso-9001",
+    "edition": 2015,
+    "clause": "9.1",
+    "title": "Seguimiento, medición, análisis y evaluación",
+    "controlObjective": "Comprobar que la organización determina qué seguir y medir, los métodos, cuándo hacerlo y cuándo analizar y evaluar los resultados, y que evalúa el desempeño y la eficacia del SGC.",
+    "evidence": [
+      "Definición de qué se sigue y mide, con método y momento (un tablero de indicadores es un ejemplo).",
+      "Información documentada como evidencia de los resultados.",
+      "Evaluación del desempeño y la eficacia del SGC a partir de los resultados."
+    ],
+    "techniques": [
+      "revision-analitica",
+      "recalculo",
+      "inspeccion-documental"
+    ],
+    "auditProcedure": "Revisar qué se mide en los procesos auditados y seleccionar indicadores según su relevancia (p. ej., dos) para recalcularlos con datos fuente obtenidos con autorización y solo lectura. Verificar si los resultados fuera de criterio generaron decisiones. Profundizar con las fichas 9.1.2 y 9.1.3.",
+    "associatedRisk": "Medir sin analizar, o con datos poco confiables, oculta la insatisfacción del cliente y el bajo desempeño, y lleva a la dirección a decidir con información equivocada.",
+    "keywords": [
+      "objetivos-de-calidad"
+    ],
+    "sources": [
+      {
+        "url": "https://www.iso.org/obp/ui/#iso:std:iso:ts:9002:ed-1:v1:es",
+        "locator": "ISO/TS 9002:2016, índice, numeral 9.1 (correlación cláusula por cláusula con ISO 9001:2015)"
+      },
+      {
+        "url": "https://icontec.isolutions.iso.org",
+        "locator": "NTC-ISO 9001:2015, numeral 9.1"
+      }
+    ],
+    "relations": [
+      {
+        "target": "iso-9001-2015-6-2-objetivos-de-la-calidad",
+        "type": "related",
+        "justification": "El seguimiento y la medición permiten evaluar si se cumplen los objetivos de la calidad."
+      }
+    ],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T18:14:53.356Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T18:14:53.356Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-9001-2015-7-1-5-recursos-de-seguimiento-y-medicion",
+    "standard": "iso-9001",
+    "edition": 2015,
+    "clause": "7.1.5",
+    "title": "Recursos de seguimiento y medición (calibración)",
+    "controlObjective": "Comprobar que los recursos de seguimiento y medición son adecuados y se mantienen y, cuando se requiere trazabilidad de las mediciones, que los equipos se calibran o verifican y se protegen.",
+    "evidence": [
+      "Relación de los equipos de medición que afectan la conformidad, con su estado (inventario u otro medio).",
+      "Certificados o registros de calibración o verificación contra patrones trazables o, si no existen, la base utilizada.",
+      "Identificación del estado de calibración de cada equipo (etiqueta, sistema u otro medio).",
+      "Evaluación de la validez de resultados previos cuando un equipo resultó no apto, y acciones tomadas."
+    ],
+    "techniques": [
+      "muestreo",
+      "inspeccion-documental"
+    ],
+    "auditProcedure": "Seleccionar recursos de medición según criticidad (p. ej., cinco). Comprobar su idoneidad y mantenimiento. Cuando se requiera trazabilidad metrológica, verificar su calibración o verificación. Si un equipo resulta no apto, evaluar la validez de las mediciones previas.",
+    "associatedRisk": "Medir con equipos no calibrados lleva a aceptar productos no conformes o rechazar los buenos, y pone en duda todas las decisiones basadas en esas mediciones.",
+    "keywords": [
+      "trazabilidad"
+    ],
+    "sources": [
+      {
+        "url": "https://icontec.isolutions.iso.org",
+        "locator": "NTC-ISO 9001:2015, numeral 7.1.5, p. 8"
+      }
+    ],
+    "relations": [
+      {
+        "target": "iso-9001-2015-7-1-recursos",
+        "type": "complements",
+        "justification": "Desarrolla en detalle uno de los recursos del numeral 7.1: los equipos de seguimiento y medición."
+      }
+    ],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T18:14:53.356Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T18:14:53.356Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-9001-2015-7-5-3-control-de-la-informacion-documentada",
+    "standard": "iso-9001",
+    "edition": 2015,
+    "clause": "7.5.3",
+    "title": "Control de la información documentada (acceso, versiones y respaldo)",
+    "controlObjective": "Verificar que la información documentada está disponible donde se necesita, protegida contra pérdida o uso indebido y controlada en distribución, versiones, conservación y disposición.",
+    "evidence": [
+      "Controles de distribución, acceso, versiones, conservación y disposición (un procedimiento escrito es un ejemplo).",
+      "Registros de permisos de acceso y copias de respaldo de la información documentada.",
+      "Identificación y control de la información documentada de origen externo.",
+      "Registros de disposición de los documentos obsoletos."
+    ],
+    "techniques": [
+      "inspeccion-documental",
+      "caat",
+      "re-ejecucion"
+    ],
+    "auditProcedure": "Revisar, con autorización y acceso de solo lectura, los permisos del repositorio y el historial de documentos seleccionados por criticidad (p. ej., cinco). Evaluar los mecanismos de respaldo. Si se prueba una restauración, hacerlo con autorización y en un entorno controlado, nunca sobre producción.",
+    "associatedRisk": "Sin control de acceso, versiones y respaldos la información puede alterarse, perderse o usarse desactualizada, y la organización queda sin evidencia confiable de su desempeño.",
+    "keywords": [
+      "informacion-documentada",
+      "control-de-versiones"
+    ],
+    "sources": [
+      {
+        "url": "https://icontec.isolutions.iso.org",
+        "locator": "NTC-ISO 9001:2015, numeral 7.5.3, p. 10"
+      }
+    ],
+    "relations": [
+      {
+        "target": "iso-9001-2015-7-5-informacion-documentada",
+        "type": "complements",
+        "justification": "Profundiza en el control de la información documentada que el numeral 7.5 exige al SGC."
+      }
+    ],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T18:14:53.356Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T18:14:53.356Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-9001-2015-8-5-2-identificacion-y-trazabilidad",
+    "standard": "iso-9001",
+    "edition": 2015,
+    "clause": "8.5.2",
+    "title": "Identificación y trazabilidad",
+    "controlObjective": "Comprobar que las salidas se identifican con medios adecuados, que se identifica su estado frente a los requisitos de seguimiento y medición y que se controla su trazabilidad cuando es un requisito.",
+    "evidence": [
+      "Medios de identificación de las salidas (lote, serie, orden de servicio o equivalente).",
+      "Identificación del estado de seguimiento y medición durante el proceso.",
+      "Información documentada que permita la trazabilidad, cuando esta es un requisito."
+    ],
+    "techniques": [
+      "recorrido",
+      "muestreo",
+      "caat"
+    ],
+    "auditProcedure": "Seleccionar salidas según volumen y riesgo (p. ej., dos). Verificar su identificación y estado, y reconstruir su trazabilidad cuando sea requerida. Si existen datos en sistemas, analizar con autorización extractos de solo lectura y evaluar inconsistencias según el modelo de datos.",
+    "associatedRisk": "Sin identificación y trazabilidad la organización no puede retirar a tiempo un lote defectuoso, delimitar el alcance de un reclamo ni demostrar el origen de un producto.",
+    "keywords": [
+      "trazabilidad"
+    ],
+    "sources": [
+      {
+        "url": "https://icontec.isolutions.iso.org",
+        "locator": "NTC-ISO 9001:2015, numeral 8.5.2, p. 17"
+      }
+    ],
+    "relations": [
+      {
+        "target": "iso-9001-2015-8-5-produccion-y-provision-del-servicio",
+        "type": "complements",
+        "justification": "La identificación y la trazabilidad son parte de las condiciones controladas de la producción y provisión del servicio."
+      }
+    ],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T18:14:53.356Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T18:14:53.356Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-9001-2015-8-5-6-control-de-los-cambios",
+    "standard": "iso-9001",
+    "edition": 2015,
+    "clause": "8.5.6",
+    "title": "Control de los cambios en la producción y el servicio",
+    "controlObjective": "Verificar que los cambios en la producción o en la prestación del servicio se revisan y controlan para mantener la conformidad, y que se registra quién los autorizó y su resultado.",
+    "evidence": [
+      "Registro de cambios en la producción o el servicio con la revisión de su efecto en la conformidad.",
+      "Identificación de la persona que autorizó cada cambio.",
+      "Acciones derivadas de la revisión del cambio y verificación posterior de la salida."
+    ],
+    "techniques": [
+      "muestreo",
+      "inspeccion-documental",
+      "recorrido"
+    ],
+    "auditProcedure": "Seleccionar cambios en la producción o el servicio del periodo según su impacto (p. ej., cinco). Verificar la revisión previa, quién autorizó y la comprobación posterior de la conformidad. Observar la operación para detectar cambios no registrados.",
+    "associatedRisk": "Un cambio sin revisión ni autorización en la operación puede introducir defectos sin que nadie lo note y afectar entregas al cliente antes de detectarse.",
+    "keywords": [
+      "control-de-cambios"
+    ],
+    "sources": [
+      {
+        "url": "https://icontec.isolutions.iso.org",
+        "locator": "NTC-ISO 9001:2015, numeral 8.5.6, p. 18"
+      }
+    ],
+    "relations": [
+      {
+        "target": "iso-9001-2015-6-3-planificacion-de-los-cambios",
+        "type": "related",
+        "justification": "El 6.3 planifica los cambios al SGC; el 8.5.6 controla los cambios en la operación diaria."
+      }
+    ],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T18:14:53.356Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T18:14:53.356Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-9001-2015-9-1-2-satisfaccion-del-cliente",
+    "standard": "iso-9001",
+    "edition": 2015,
+    "clause": "9.1.2",
+    "title": "Satisfacción del cliente",
+    "controlObjective": "Verificar que la organización hace seguimiento a la percepción de sus clientes sobre el cumplimiento de sus necesidades y expectativas, con métodos definidos y revisión de los resultados.",
+    "evidence": [
+      "Método definido para conocer la percepción del cliente (p. ej., encuestas, reuniones o análisis de quejas).",
+      "Resultados de la percepción del cliente con periodo y tendencia (y tamaño de muestra, si se usan encuestas).",
+      "Registro de quejas, PQRS y felicitaciones con su análisis.",
+      "Acciones tomadas a partir de los resultados."
+    ],
+    "techniques": [
+      "revision-analitica",
+      "muestreo",
+      "confirmacion-externa"
+    ],
+    "auditProcedure": "Revisar el método de seguimiento de la percepción del cliente y sus resultados del periodo. Comparar su tendencia con la de quejas y PQRS e indagar las diferencias. Contactar clientes para confirmar su percepción solo con autorización de la organización (p. ej., tres clientes).",
+    "associatedRisk": "Sin conocer la percepción real del cliente la organización no detecta la insatisfacción a tiempo y pierde clientes sin saber por qué.",
+    "keywords": [
+      "satisfaccion-del-cliente"
+    ],
+    "sources": [
+      {
+        "url": "https://icontec.isolutions.iso.org",
+        "locator": "NTC-ISO 9001:2015, numeral 9.1.2, p. 20"
+      }
+    ],
+    "relations": [
+      {
+        "target": "iso-9001-2015-9-1-seguimiento-medicion-analisis-y-evaluacion",
+        "type": "complements",
+        "justification": "La percepción del cliente es una de las mediciones que el 9.1 exige analizar y evaluar."
+      }
+    ],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T18:14:53.356Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T18:14:53.356Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-9001-2015-9-2-auditoria-interna",
+    "standard": "iso-9001",
+    "edition": 2015,
+    "clause": "9.2",
+    "title": "Auditoría interna",
+    "controlObjective": "Comprobar que se hacen auditorías internas a intervalos planificados para saber si el SGC es conforme y se implementa eficazmente, con programa, criterios, alcance, objetividad e imparcialidad.",
+    "evidence": [
+      "Programa de auditoría con frecuencia, métodos, responsabilidades y requisitos de planificación e informe.",
+      "Criterios y alcance de cada auditoría y resultados informados a la dirección pertinente.",
+      "Evidencia de la selección de auditores que asegure la objetividad y la imparcialidad del proceso.",
+      "Correcciones y acciones correctivas tomadas sin demora injustificada."
+    ],
+    "techniques": [
+      "inspeccion-documental",
+      "muestreo",
+      "indagacion-entrevista"
+    ],
+    "auditProcedure": "Verificar que el programa considera la importancia de los procesos, los cambios y los resultados previos. Seleccionar informes según el número de auditorías y su riesgo (p. ej., dos) y comprobar criterios, alcance, evidencia y hallazgos. Revisar cómo se aseguró la objetividad e imparcialidad.",
+    "associatedRisk": "Auditorías internas superficiales o sin independencia dan una falsa sensación de cumplimiento y dejan que los problemas lleguen a la auditoría externa o al cliente.",
+    "keywords": [
+      "programa-de-auditoria",
+      "hallazgos"
+    ],
+    "sources": [
+      {
+        "url": "https://icontec.isolutions.iso.org",
+        "locator": "NTC-ISO 9001:2015, numeral 9.2, p. 20"
+      }
+    ],
+    "relations": [
+      {
+        "target": "iso-9001-2015-10-2-no-conformidad-y-accion-correctiva",
+        "type": "related",
+        "justification": "Los hallazgos de la auditoría interna se tratan con correcciones y acciones correctivas."
+      }
+    ],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T18:14:53.356Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T18:14:53.356Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-9001-2015-9-3-revision-por-la-direccion",
+    "standard": "iso-9001",
+    "edition": 2015,
+    "clause": "9.3",
+    "title": "Revisión por la dirección",
+    "controlObjective": "Verificar que la alta dirección revisa el SGC a intervalos planificados con las entradas requeridas y que de la revisión salen decisiones sobre mejora, cambios y recursos.",
+    "evidence": [
+      "Información documentada de las revisiones por la dirección realizadas a los intervalos planificados.",
+      "Entradas tratadas: acciones previas, cambios del contexto, desempeño, satisfacción, auditorías, proveedores, recursos y riesgos.",
+      "Decisiones registradas sobre mejoras, cambios al SGC y recursos, con responsables y plazos.",
+      "Seguimiento de las acciones de la revisión anterior."
+    ],
+    "techniques": [
+      "inspeccion-documental",
+      "indagacion-entrevista"
+    ],
+    "auditProcedure": "Revisar las revisiones por la dirección del periodo (p. ej., las dos últimas). Verificar que se trataron las entradas requeridas con datos reales y que las salidas incluyen decisiones con responsable y plazo; rastrear algunas hasta su ejecución y entrevistar a un miembro de la dirección.",
+    "associatedRisk": "Una revisión por la dirección formal y sin decisiones deja el SGC sin rumbo: los problemas se reportan, pero nadie asigna recursos ni responsables para resolverlos.",
+    "keywords": [
+      "liderazgo",
+      "mejora-continua"
+    ],
+    "sources": [
+      {
+        "url": "https://icontec.isolutions.iso.org",
+        "locator": "NTC-ISO 9001:2015, numeral 9.3, p. 21"
+      }
+    ],
+    "relations": [
+      {
+        "target": "iso-9001-2015-5-1-liderazgo-y-compromiso",
+        "type": "related",
+        "justification": "La revisión por la dirección es una de las formas en que la alta dirección demuestra su liderazgo sobre el SGC."
+      }
+    ],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T18:14:53.356Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T18:14:53.356Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-9001-2015-10-1-mejora-generalidades",
+    "standard": "iso-9001",
+    "edition": 2015,
+    "clause": "10.1",
+    "title": "Mejora: oportunidades y acciones",
+    "controlObjective": "Asegurar que la organización determina y selecciona oportunidades de mejora e implementa acciones para cumplir los requisitos del cliente y aumentar su satisfacción.",
+    "evidence": [
+      "Oportunidades de mejora identificadas con su origen y prioridad (un registro o portafolio es un ejemplo).",
+      "Mejoras implementadas con su resultado valorado.",
+      "Evidencia de que las mejoras abarcan productos, servicios y el desempeño del SGC."
+    ],
+    "techniques": [
+      "inspeccion-documental",
+      "revision-analitica"
+    ],
+    "auditProcedure": "Revisar las oportunidades de mejora del periodo y su origen (auditorías, quejas, indicadores o revisión por la dirección). Seleccionar mejoras implementadas según su impacto (p. ej., tres) y verificar que se valoró su resultado frente a la situación previa.",
+    "associatedRisk": "Si la mejora depende solo de reaccionar a problemas, la organización se estanca frente a la competencia y no aumenta la satisfacción del cliente.",
+    "keywords": [
+      "mejora-continua"
+    ],
+    "sources": [
+      {
+        "url": "https://icontec.isolutions.iso.org",
+        "locator": "NTC-ISO 9001:2015, numeral 10.1, p. 22"
+      }
+    ],
+    "relations": [],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T18:14:53.356Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T18:14:53.356Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-9001-2015-10-2-no-conformidad-y-accion-correctiva",
+    "standard": "iso-9001",
+    "edition": 2015,
+    "clause": "10.2",
+    "title": "No conformidad y acción correctiva",
+    "controlObjective": "Comprobar que, ante una no conformidad, incluidas las originadas por quejas, la organización reacciona, evalúa la necesidad de eliminar sus causas, implementa acciones y revisa su eficacia.",
+    "evidence": [
+      "Información documentada de la naturaleza de las no conformidades y de las acciones tomadas.",
+      "Evidencia del análisis de causas, por el método que la organización elija (5 porqués o Ishikawa son ejemplos).",
+      "Revisión de la eficacia de las acciones correctivas una vez implementadas.",
+      "Actualización de riesgos u oportunidades o cambios al SGC, si fueron necesarios."
+    ],
+    "techniques": [
+      "muestreo",
+      "inspeccion-documental",
+      "revision-analitica"
+    ],
+    "auditProcedure": "Seleccionar no conformidades según gravedad y volumen (p. ej., diez). Verificar corrección, análisis de causas y evaluación de problemas similares existentes o potenciales. Comprobar la necesidad de acciones correctivas y revisar su eficacia cuando se hayan implementado.",
+    "associatedRisk": "Corregir sin eliminar la causa hace que las no conformidades se repitan, aumenten los costos de la no calidad y se pierda la confianza del cliente.",
+    "keywords": [
+      "no-conformidades"
+    ],
+    "sources": [
+      {
+        "url": "https://icontec.isolutions.iso.org",
+        "locator": "NTC-ISO 9001:2015, numeral 10.2, p. 22"
+      }
+    ],
+    "relations": [
+      {
+        "target": "iso-9001-2015-8-7-salidas-no-conformes",
+        "type": "related",
+        "justification": "El 8.7 controla la salida no conforme; el 10.2 elimina la causa para que no se repita."
+      }
+    ],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T18:14:53.356Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T18:14:53.356Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-9001-2015-10-3-mejora-continua",
+    "standard": "iso-9001",
+    "edition": 2015,
+    "clause": "10.3",
+    "title": "Mejora continua",
+    "controlObjective": "Comprobar que la organización mejora continuamente la conveniencia, adecuación y eficacia del SGC, considerando los resultados del análisis y de la revisión por la dirección.",
+    "evidence": [
+      "Resultados del análisis y de la revisión por la dirección usados para identificar necesidades u oportunidades de mejora.",
+      "Decisiones y acciones de mejora implementadas y su resultado.",
+      "Tendencias de desempeño que permitan valorar la mejora, sin exigir mejora en todos los indicadores."
+    ],
+    "techniques": [
+      "revision-analitica",
+      "inspeccion-documental"
+    ],
+    "auditProcedure": "Seleccionar indicadores o temas de mejora según su relevancia (p. ej., tres) y analizar su evolución en un periodo representativo. Rastrear qué decisiones de la revisión por la dirección y del análisis buscaban mejorarlos y si se implementaron. El PHVA es un marco, no un formato exigido.",
+    "associatedRisk": "Sin mejora continua el SGC se queda en mantener lo existente y pierde vigencia frente a nuevos riesgos, clientes y tecnologías.",
+    "keywords": [
+      "mejora-continua"
+    ],
+    "sources": [
+      {
+        "url": "https://icontec.isolutions.iso.org",
+        "locator": "NTC-ISO 9001:2015, numeral 10.3, p. 23"
+      }
+    ],
+    "relations": [
+      {
+        "target": "iso-9001-2015-9-3-revision-por-la-direccion",
+        "type": "prerequisite",
+        "justification": "Las salidas de la revisión por la dirección son una entrada para decidir la mejora continua."
+      }
+    ],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T18:14:53.356Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T18:14:53.356Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-19011-2018-4-principios-de-auditoria",
+    "standard": "iso-19011",
+    "edition": 2018,
+    "clause": "4",
+    "title": "Principios de auditoría (los siete principios)",
+    "controlObjective": "Según ISO 19011, comprobar que la auditoría aplica sus siete principios: integridad, presentación imparcial, debido cuidado profesional, confidencialidad, independencia y enfoques basados en evidencia y en riesgos.",
+    "evidence": [
+      "Declaraciones de ética, imparcialidad y confidencialidad de los auditores, o mecanismos equivalentes.",
+      "Asignaciones de auditoría que muestren independencia respecto de la actividad auditada, en la medida posible.",
+      "Informes que presenten con veracidad los hallazgos, incluidos obstáculos y opiniones divergentes no resueltas.",
+      "Hallazgos apoyados en evidencia verificable y planificación que considere riesgos y oportunidades."
+    ],
+    "techniques": [
+      "inspeccion-documental",
+      "muestreo"
+    ],
+    "auditProcedure": "Revisar compromisos éticos, asignaciones y posibles conflictos de interés. Seleccionar informes según el riesgo (p. ej., tres) y contrastar hallazgos con evidencias. Evaluar la diligencia profesional, la comunicación objetiva, la confidencialidad y la consideración de riesgos durante la auditoría.",
+    "associatedRisk": "Si no se aplican los principios, los resultados pierden credibilidad, los conflictos de interés ocultan problemas y la información sensible del auditado queda expuesta.",
+    "keywords": [
+      "principios-de-auditoria",
+      "integridad",
+      "independencia",
+      "confidencialidad"
+    ],
+    "sources": [
+      {
+        "url": "https://www.iso.org/obp/ui/#iso:std:iso:19011:ed-3:v1:es",
+        "locator": "Índice, numeral 4"
+      }
+    ],
+    "relations": [
+      {
+        "target": "iso-19011-2018-7-2-competencia-del-auditor",
+        "type": "complements",
+        "justification": "El comportamiento ético y la independencia hacen parte de lo que se espera de un auditor competente."
+      }
+    ],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T19:30:40.139Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T19:30:40.139Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-19011-2018-5-2-objetivos-del-programa",
+    "standard": "iso-19011",
+    "edition": 2018,
+    "clause": "5.2",
+    "title": "Objetivos del programa de auditoría",
+    "controlObjective": "Comprobar que el cliente de la auditoría se asegura de establecer objetivos del programa coherentes con la dirección estratégica, los riesgos y las necesidades pertinentes.",
+    "evidence": [
+      "Objetivos del programa establecidos bajo la responsabilidad del cliente de la auditoría, con evidencia de su participación y seguimiento.",
+      "Relación entre los objetivos del programa y los riesgos, prioridades y requisitos de la organización.",
+      "Evidencia de revisión de los objetivos cuando cambian las prioridades."
+    ],
+    "techniques": [
+      "inspeccion-documental",
+      "indagacion-entrevista"
+    ],
+    "auditProcedure": "Entrevistar al cliente de la auditoría y al gestor del programa sobre cómo se establecieron sus objetivos. Contrastar su coherencia con las prioridades, riesgos y necesidades pertinentes, y verificar si se revisaron ante cambios relevantes.",
+    "associatedRisk": "Un programa sin objetivos claros audita por costumbre: consume recursos en áreas de bajo riesgo y deja sin revisar los procesos donde están los problemas.",
+    "keywords": [
+      "programa-de-auditoria"
+    ],
+    "sources": [
+      {
+        "url": "https://www.iso.org/obp/ui/#iso:std:iso:19011:ed-3:v1:es",
+        "locator": "Índice, numeral 5.2"
+      }
+    ],
+    "relations": [],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T19:30:40.139Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T19:30:40.139Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-19011-2018-5-3-riesgos-y-oportunidades-del-programa",
+    "standard": "iso-19011",
+    "edition": 2018,
+    "clause": "5.3",
+    "title": "Riesgos y oportunidades del programa de auditoría",
+    "controlObjective": "Verificar que quien gestiona el programa identifica y evalúa los riesgos y oportunidades que pueden afectar el logro de sus objetivos y los considera al planificarlo.",
+    "evidence": [
+      "Identificación de los riesgos del programa (p. ej., recursos, competencia del equipo, disponibilidad de información o plazos).",
+      "Acciones definidas para tratar los riesgos identificados.",
+      "Evidencia de que se evaluaron oportunidades (p. ej., auditorías remotas o combinadas, o tecnología)."
+    ],
+    "techniques": [
+      "inspeccion-documental",
+      "indagacion-entrevista"
+    ],
+    "auditProcedure": "Revisar cómo se identificaron los riesgos y oportunidades del programa y verificar que consideran, entre otros, la disponibilidad de auditores competentes, el acceso a la información y los plazos. Comprobar con el responsable que las acciones se reflejan en el programa.",
+    "associatedRisk": "Si no se anticipan los riesgos del programa, las auditorías se cancelan, se hacen con equipos poco competentes o sin información, y sus conclusiones pierden valor.",
+    "keywords": [
+      "programa-de-auditoria",
+      "riesgos-y-oportunidades"
+    ],
+    "sources": [
+      {
+        "url": "https://www.iso.org/obp/ui/#iso:std:iso:19011:ed-3:v1:es",
+        "locator": "Índice, numeral 5.3"
+      }
+    ],
+    "relations": [
+      {
+        "target": "iso-19011-2018-5-4-establecimiento-del-programa",
+        "type": "prerequisite",
+        "justification": "Los riesgos y oportunidades evaluados son una entrada para establecer el programa."
+      }
+    ],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T19:30:40.139Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T19:30:40.139Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-19011-2018-5-4-establecimiento-del-programa",
+    "standard": "iso-19011",
+    "edition": 2018,
+    "clause": "5.4",
+    "title": "Establecimiento del programa de auditoría",
+    "controlObjective": "Según la orientación de ISO 19011, comprobar que el programa de auditoría define funciones y responsabilidades, la competencia de quien lo gestiona, su extensión, recursos y calendario.",
+    "evidence": [
+      "Asignación de la persona o personas que gestionan el programa y de sus responsabilidades.",
+      "Programa con extensión, tipo y número de auditorías, calendario y recursos, en el formato que la organización elija.",
+      "Evidencia de la competencia de quien gestiona el programa."
+    ],
+    "techniques": [
+      "inspeccion-documental"
+    ],
+    "auditProcedure": "Revisar el programa y las responsabilidades asignadas. Verificar que la cobertura y los recursos responden a los riesgos, la importancia de los procesos y los resultados previos. Contrastar la competencia del responsable con sus funciones y los criterios aplicables.",
+    "associatedRisk": "Un programa sin responsable, recursos ni calendario realista no se cumple: quedan procesos sin auditar y la dirección cree tener una cobertura que no existe.",
+    "keywords": [
+      "programa-de-auditoria"
+    ],
+    "sources": [
+      {
+        "url": "https://www.iso.org/obp/ui/#iso:std:iso:19011:ed-3:v1:es",
+        "locator": "Índice, numeral 5.4"
+      }
+    ],
+    "relations": [],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T19:30:40.139Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T19:30:40.139Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-19011-2018-5-5-implementacion-del-programa",
+    "standard": "iso-19011",
+    "edition": 2018,
+    "clause": "5.5",
+    "title": "Implementación del programa de auditoría",
+    "controlObjective": "Según la orientación de ISO 19011, comprobar que cada auditoría tiene objetivos, alcance, criterios y métodos, un equipo competente y un líder, y que se gestionan los resultados y los registros del programa.",
+    "evidence": [
+      "Objetivos, alcance, criterios y métodos de cada auditoría definidos antes de iniciarla.",
+      "Selección del equipo y asignación del líder según la competencia necesaria.",
+      "Gestión de los resultados de las auditorías (revisión de informes y seguimiento de acciones).",
+      "Registros del programa conservados y protegidos (programa, planes, informes y competencia de los auditores)."
+    ],
+    "techniques": [
+      "muestreo",
+      "inspeccion-documental"
+    ],
+    "auditProcedure": "Seleccionar auditorías ejecutadas según el tamaño del programa y su riesgo (p. ej., cuatro). Verificar objetivos, alcance, criterios y métodos previos, equipo competente y líder asignado. Revisar cómo se gestionaron sus resultados y si los registros del programa se conservan y protegen.",
+    "associatedRisk": "Auditorías sin alcance ni criterios claros generan conclusiones discutibles, conflictos con el auditado y resultados que no se pueden comparar entre periodos.",
+    "keywords": [
+      "criterios-de-auditoria",
+      "alcance-de-auditoria"
+    ],
+    "sources": [
+      {
+        "url": "https://www.iso.org/obp/ui/#iso:std:iso:19011:ed-3:v1:es",
+        "locator": "Índice, numeral 5.5"
+      }
+    ],
+    "relations": [
+      {
+        "target": "iso-19011-2018-6-3-preparacion-de-actividades",
+        "type": "related",
+        "justification": "Los objetivos, el alcance y los criterios definidos en el programa orientan la preparación de cada auditoría."
+      }
+    ],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T19:30:40.139Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T19:30:40.139Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-19011-2018-5-6-seguimiento-del-programa",
+    "standard": "iso-19011",
+    "edition": 2018,
+    "clause": "5.6",
+    "title": "Seguimiento del programa de auditoría",
+    "controlObjective": "Asegurar que quien gestiona el programa hace seguimiento a su cumplimiento, al desempeño de los equipos auditores y a la retroalimentación de auditados y partes interesadas.",
+    "evidence": [
+      "Medios de seguimiento del programa (p. ej., auditorías realizadas frente a planificadas, plazos y cierre de hallazgos).",
+      "Evaluaciones del desempeño de los equipos auditores.",
+      "Retroalimentación de auditados u otras partes, por el medio que se defina (p. ej., encuestas)."
+    ],
+    "techniques": [
+      "revision-analitica",
+      "recalculo",
+      "inspeccion-documental"
+    ],
+    "auditProcedure": "Revisar el cumplimiento del calendario y el logro de los objetivos del programa. Recalcular indicadores con datos obtenidos con autorización. Evaluar el desempeño del equipo, la suficiencia de los registros y la retroalimentación, verificando los ajustes cuando sean necesarios.",
+    "associatedRisk": "Sin seguimiento del programa los retrasos y las auditorías de baja calidad pasan inadvertidos hasta que el ciclo termina sin la cobertura prometida.",
+    "keywords": [
+      "programa-de-auditoria"
+    ],
+    "sources": [
+      {
+        "url": "https://www.iso.org/obp/ui/#iso:std:iso:19011:ed-3:v1:es",
+        "locator": "Índice, numeral 5.6"
+      }
+    ],
+    "relations": [
+      {
+        "target": "iso-19011-2018-5-7-revision-y-mejora-del-programa",
+        "type": "prerequisite",
+        "justification": "Los resultados del seguimiento son la base para revisar y mejorar el programa."
+      }
+    ],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T19:30:40.139Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T19:30:40.139Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-19011-2018-5-7-revision-y-mejora-del-programa",
+    "standard": "iso-19011",
+    "edition": 2018,
+    "clause": "5.7",
+    "title": "Revisión y mejora del programa de auditoría",
+    "controlObjective": "Comprobar que se revisan los resultados del programa, se identifican oportunidades de mejora y se comunican las conclusiones al cliente de la auditoría y otras partes pertinentes.",
+    "evidence": [
+      "Resultados de la revisión del programa frente a sus objetivos (en un informe u otro medio).",
+      "Lecciones aprendidas y acciones de mejora con responsable.",
+      "Comunicación de los resultados de la revisión al cliente de la auditoría y a otras partes interesadas pertinentes, cuando corresponda."
+    ],
+    "techniques": [
+      "inspeccion-documental",
+      "revision-analitica"
+    ],
+    "auditProcedure": "Revisar los resultados del programa frente a sus objetivos, las tendencias de hallazgos y el desempeño de los auditores. Verificar la comunicación al cliente de la auditoría y el tratamiento de las oportunidades de mejora identificadas, según corresponda.",
+    "associatedRisk": "Si el programa no se revisa, repite los mismos errores cada ciclo y pierde utilidad para la dirección como herramienta de control y mejora.",
+    "keywords": [
+      "programa-de-auditoria",
+      "mejora-continua"
+    ],
+    "sources": [
+      {
+        "url": "https://www.iso.org/obp/ui/#iso:std:iso:19011:ed-3:v1:es",
+        "locator": "Índice, numeral 5.7"
+      }
+    ],
+    "relations": [],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T19:30:40.139Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T19:30:40.139Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-19011-2018-6-2-inicio-de-la-auditoria",
+    "standard": "iso-19011",
+    "edition": 2018,
+    "clause": "6.2",
+    "title": "Inicio de la auditoría",
+    "controlObjective": "Asegurar que al iniciar cada auditoría el líder establece contacto con el auditado, confirma la autoridad para auditar y determina si la auditoría es viable con la información y recursos disponibles.",
+    "evidence": [
+      "Comunicación inicial con el auditado (objetivos, alcance, fechas y acceso a la información).",
+      "Evaluación de la viabilidad de la auditoría (información, recursos y cooperación).",
+      "Acuerdos sobre acceso, confidencialidad y logística."
+    ],
+    "techniques": [
+      "inspeccion-documental",
+      "muestreo"
+    ],
+    "auditProcedure": "Seleccionar auditorías recientes según el tamaño del programa (p. ej., tres) y revisar la comunicación inicial con el auditado. Verificar que se confirmaron objetivos, alcance y fechas, que se evaluó la viabilidad y que, si no era viable, se informó y se propusieron alternativas.",
+    "associatedRisk": "Iniciar una auditoría sin acuerdos ni evaluación de viabilidad provoca retrasos, falta de acceso a la información y conclusiones que el auditado no acepta.",
+    "keywords": [
+      "alcance-de-auditoria"
+    ],
+    "sources": [
+      {
+        "url": "https://www.iso.org/obp/ui/#iso:std:iso:19011:ed-3:v1:es",
+        "locator": "Índice, numeral 6.2"
+      }
+    ],
+    "relations": [],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T19:30:40.139Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T19:30:40.139Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-19011-2018-6-3-preparacion-de-actividades",
+    "standard": "iso-19011",
+    "edition": 2018,
+    "clause": "6.3",
+    "title": "Preparación de las actividades de auditoría",
+    "controlObjective": "Verificar que antes de auditar se revisa la información documentada del auditado, se elabora un plan de auditoría, se asigna el trabajo al equipo y se preparan los papeles de trabajo.",
+    "evidence": [
+      "Revisión de la información documentada del auditado antes de la auditoría.",
+      "Plan de auditoría con objetivos, alcance, criterios, agenda, responsables y métodos.",
+      "Documentos de trabajo preparados para el alcance (p. ej., listas de verificación).",
+      "Comunicación del plan al auditado."
+    ],
+    "techniques": [
+      "inspeccion-documental",
+      "muestreo"
+    ],
+    "auditProcedure": "Seleccionar auditorías según el tamaño del programa (p. ej., tres) y revisar su plan: objetivos, alcance, criterios, agenda y asignación del equipo. Verificar que se comunicó al auditado y que los documentos de trabajo cubren los criterios sin limitarse a copiar la norma.",
+    "associatedRisk": "Auditar sin plan ni preparación produce auditorías desordenadas, omisiones en el alcance y uso ineficiente del tiempo del auditado y del equipo.",
+    "keywords": [
+      "plan-de-auditoria"
+    ],
+    "sources": [
+      {
+        "url": "https://www.iso.org/obp/ui/#iso:std:iso:19011:ed-3:v1:es",
+        "locator": "Índice, numeral 6.3"
+      }
+    ],
+    "relations": [
+      {
+        "target": "iso-19011-2018-6-4-realizacion-de-actividades",
+        "type": "prerequisite",
+        "justification": "El plan y los papeles de trabajo preparados guían la realización de las actividades de auditoría."
+      }
+    ],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T19:30:40.139Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T19:30:40.139Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-19011-2018-6-4-realizacion-de-actividades",
+    "standard": "iso-19011",
+    "edition": 2018,
+    "clause": "6.4",
+    "title": "Realización de las actividades de auditoría: evidencia, muestreo y entrevistas",
+    "controlObjective": "Comprobar que la información recopilada es pertinente y verificable, que se evalúa frente a los criterios para generar hallazgos y que las conclusiones responden a los objetivos.",
+    "evidence": [
+      "Papeles de trabajo con la evidencia de auditoría: información verificable, su fuente y el método de muestreo.",
+      "Hallazgos derivados de evaluar la evidencia frente a los criterios, identificando conformidades, no conformidades y, cuando corresponda, oportunidades de mejora.",
+      "Conclusiones: resultado de la auditoría tras considerar los objetivos y todos los hallazgos.",
+      "Registros de las reuniones de apertura y de cierre."
+    ],
+    "techniques": [
+      "inspeccion-documental",
+      "muestreo"
+    ],
+    "auditProcedure": "Revisar papeles de trabajo seleccionados según alcance y riesgo. Verificar la fiabilidad de las evidencias, la justificación del muestreo y su relación con los criterios y hallazgos. Comprobar que las conclusiones responden a los objetivos. Consultar las fichas 6.4.7, 6.4.8 y 6.4.9.",
+    "associatedRisk": "Hallazgos sin evidencia, muestras sesgadas o entrevistas sin corroborar llevan a conclusiones erróneas que el auditado puede refutar y que no sirven para decidir.",
+    "keywords": [
+      "evidencia-de-auditoria",
+      "muestreo",
+      "entrevistas",
+      "hallazgos",
+      "conclusiones-de-auditoria"
+    ],
+    "sources": [
+      {
+        "url": "https://www.iso.org/obp/ui/#iso:std:iso:19011:ed-3:v1:es",
+        "locator": "Índice, numeral 6.4; términos 3.9 (evidencia), 3.10 (hallazgos) y 3.11 (conclusiones)"
+      }
+    ],
+    "relations": [
+      {
+        "target": "iso-19011-2018-6-5-informe-de-la-auditoria",
+        "type": "prerequisite",
+        "justification": "Los hallazgos y conclusiones obtenidos en la realización son la base del informe."
+      },
+      {
+        "target": "iso-19011-2018-6-4-7-recopilacion-y-verificacion-de-informacion",
+        "type": "complements",
+        "justification": "Detalla cómo se recopila y verifica la información que se convierte en evidencia."
+      },
+      {
+        "target": "iso-19011-2018-6-4-8-generacion-de-hallazgos",
+        "type": "complements",
+        "justification": "Detalla cómo la evidencia se evalúa frente a los criterios para generar hallazgos."
+      },
+      {
+        "target": "iso-19011-2018-6-4-9-determinacion-de-conclusiones",
+        "type": "complements",
+        "justification": "Detalla cómo se acuerdan las conclusiones a partir de los hallazgos."
+      }
+    ],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T19:30:40.139Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T19:30:40.139Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-19011-2018-6-5-informe-de-la-auditoria",
+    "standard": "iso-19011",
+    "edition": 2018,
+    "clause": "6.5",
+    "title": "Preparación y distribución del informe de la auditoría",
+    "controlObjective": "Verificar que el informe de auditoría presenta de forma completa, precisa y clara los objetivos, el alcance, los criterios, los hallazgos y las conclusiones, y que se distribuye a tiempo.",
+    "evidence": [
+      "Informes de auditoría con objetivos, alcance, criterios, hallazgos y conclusiones.",
+      "Evidencia de la fecha de entrega del informe frente al plazo acordado.",
+      "Distribución del informe a los destinatarios autorizados y control de su confidencialidad."
+    ],
+    "techniques": [
+      "inspeccion-documental",
+      "muestreo"
+    ],
+    "auditProcedure": "Seleccionar informes del último ciclo según su número y riesgo (p. ej., cuatro). Verificar que contienen los elementos acordados, que los hallazgos tienen criterio y evidencia, que las conclusiones atienden los objetivos y que se entregaron a tiempo solo a destinatarios autorizados.",
+    "associatedRisk": "Un informe impreciso o tardío impide que el auditado actúe a tiempo y debilita la credibilidad de la función de auditoría ante la dirección.",
+    "keywords": [
+      "conclusiones-de-auditoria",
+      "hallazgos"
+    ],
+    "sources": [
+      {
+        "url": "https://www.iso.org/obp/ui/#iso:std:iso:19011:ed-3:v1:es",
+        "locator": "Índice, numeral 6.5"
+      }
+    ],
+    "relations": [],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T19:30:40.139Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T19:30:40.139Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-19011-2018-6-6-finalizacion-de-la-auditoria",
+    "standard": "iso-19011",
+    "edition": 2018,
+    "clause": "6.6",
+    "title": "Finalización de la auditoría",
+    "controlObjective": "Comprobar que la auditoría finaliza al completar las actividades previstas o según lo acordado con su cliente, protegiendo la confidencialidad de la información.",
+    "evidence": [
+      "Evidencia de que las actividades planificadas se completaron o de que se acordó cómo tratar las pendientes.",
+      "Reglas acordadas de conservación o disposición de la información documentada de la auditoría.",
+      "Lecciones aprendidas incorporadas al programa, cuando se identifiquen."
+    ],
+    "techniques": [
+      "inspeccion-documental",
+      "indagacion-entrevista",
+      "muestreo"
+    ],
+    "auditProcedure": "Seleccionar auditorías cerradas según el tamaño del programa (p. ej., tres). Verificar que se completó lo planificado o lo acordado con el cliente, y que la información se conservó o eliminó según corresponda. Consultar al responsable sobre las lecciones aprendidas.",
+    "associatedRisk": "Una finalización inadecuada puede dejar actividades pendientes, exponer información confidencial y ocasionar pérdida de evidencias o lecciones aprendidas.",
+    "keywords": [
+      "confidencialidad"
+    ],
+    "sources": [
+      {
+        "url": "https://www.iso.org/obp/ui/#iso:std:iso:19011:ed-3:v1:es",
+        "locator": "Índice, numeral 6.6"
+      }
+    ],
+    "relations": [],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T19:30:40.139Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T19:30:40.139Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-19011-2018-6-7-seguimiento-de-la-auditoria",
+    "standard": "iso-19011",
+    "edition": 2018,
+    "clause": "6.7",
+    "title": "Actividades de seguimiento de una auditoría",
+    "controlObjective": "Según ISO 19011, comprobar que, cuando los hallazgos lo requieren, el auditado define correcciones o acciones y que su implementación y eficacia se verifican; no todo hallazgo exige una acción.",
+    "evidence": [
+      "Acciones del auditado con responsable y plazo para los hallazgos que las requieren (p. ej., no conformidades).",
+      "Tratamiento diferenciado de los hallazgos que no requieren acción (p. ej., conformidades o buenas prácticas).",
+      "Verificación de la implementación y la eficacia de las acciones, en la misma auditoría o en una posterior.",
+      "Estado de las acciones informado a quien gestiona el programa."
+    ],
+    "techniques": [
+      "muestreo",
+      "inspeccion-documental",
+      "re-ejecucion"
+    ],
+    "auditProcedure": "Seleccionar hallazgos según su gravedad (p. ej., seis) y distinguir los que requieren acciones. Verificar su implementación y eficacia, y la comunicación de resultados. Si se repiten pruebas, hacerlo con autorización, usando solo lectura o un entorno controlado, según corresponda.",
+    "associatedRisk": "Sin seguimiento los hallazgos se quedan en el informe: los problemas se repiten y la auditoría pierde su propósito de mejora.",
+    "keywords": [
+      "seguimiento-de-auditoria",
+      "hallazgos"
+    ],
+    "sources": [
+      {
+        "url": "https://www.iso.org/obp/ui/#iso:std:iso:19011:ed-3:v1:es",
+        "locator": "Índice, numeral 6.7"
+      }
+    ],
+    "relations": [],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T19:30:40.139Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T19:30:40.139Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-19011-2018-7-2-competencia-del-auditor",
+    "standard": "iso-19011",
+    "edition": 2018,
+    "clause": "7.2",
+    "title": "Determinación de la competencia del auditor",
+    "controlObjective": "Asegurar que la organización determina la competencia que necesitan sus auditores (comportamiento, conocimientos y habilidades) según los objetivos y el alcance del programa.",
+    "evidence": [
+      "Competencia definida para auditores y líderes del equipo (p. ej., perfiles).",
+      "Conocimientos requeridos por disciplina o sector auditado.",
+      "Comportamientos esperados del auditor (ético, imparcial, observador y perseverante, entre otros)."
+    ],
+    "techniques": [
+      "inspeccion-documental"
+    ],
+    "auditProcedure": "Revisar la competencia definida para auditores y líderes. Verificar que considera los conocimientos de la disciplina auditada, las habilidades de auditoría y el comportamiento profesional, y que se ajusta cuando el programa incluye nuevos sistemas de gestión o sectores.",
+    "associatedRisk": "Si no se define qué competencia necesita un auditor, se asignan personas sin el conocimiento técnico ni el criterio para detectar problemas reales.",
+    "keywords": [
+      "competencia-del-auditor"
+    ],
+    "sources": [
+      {
+        "url": "https://www.iso.org/obp/ui/#iso:std:iso:19011:ed-3:v1:es",
+        "locator": "Índice, numeral 7.2"
+      }
+    ],
+    "relations": [
+      {
+        "target": "iso-19011-2018-7-3-criterios-de-evaluacion-del-auditor",
+        "type": "prerequisite",
+        "justification": "Los criterios de evaluación se establecen a partir de la competencia definida."
+      }
+    ],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T19:30:40.139Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T19:30:40.139Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-19011-2018-7-3-criterios-de-evaluacion-del-auditor",
+    "standard": "iso-19011",
+    "edition": 2018,
+    "clause": "7.3",
+    "title": "Criterios de evaluación del auditor",
+    "controlObjective": "Según la orientación de ISO 19011, comprobar que la organización define criterios cualitativos y cuantitativos para evaluar la competencia de los auditores frente a las necesidades del programa.",
+    "evidence": [
+      "Criterios de evaluación de auditores definidos (comportamiento, conocimientos y habilidades).",
+      "Elementos cuantitativos que la organización haya elegido (p. ej., años de experiencia o auditorías realizadas), sin umbrales impuestos por la norma.",
+      "Criterios diferenciados por rol cuando el programa lo requiera (auditor, líder, experto técnico)."
+    ],
+    "techniques": [
+      "inspeccion-documental"
+    ],
+    "auditProcedure": "Revisar los criterios de evaluación y comprobar que combinan aspectos cualitativos y cuantitativos coherentes con los objetivos y riesgos del programa; los umbrales los fija la organización. Verificar que se aplicaron a los auditores incorporados en el periodo auditado.",
+    "associatedRisk": "Sin criterios claros la evaluación de auditores es subjetiva y permite que personas no calificadas lideren auditorías críticas.",
+    "keywords": [
+      "competencia-del-auditor"
+    ],
+    "sources": [
+      {
+        "url": "https://www.iso.org/obp/ui/#iso:std:iso:19011:ed-3:v1:es",
+        "locator": "Índice, numeral 7.3"
+      }
+    ],
+    "relations": [],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T19:30:40.139Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T19:30:40.139Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-19011-2018-7-4-metodo-de-evaluacion-del-auditor",
+    "standard": "iso-19011",
+    "edition": 2018,
+    "clause": "7.4",
+    "title": "Método de evaluación del auditor",
+    "controlObjective": "Según la orientación de ISO 19011, comprobar que los auditores se evalúan con métodos adecuados y que se considera la recomendación de combinar dos o más métodos, sin tratarla como requisito certificable.",
+    "evidence": [
+      "Métodos de evaluación definidos (p. ej., revisión de registros, retroalimentación, entrevista, observación o examen).",
+      "Combinación de dos o más métodos, cuando se use, con su justificación por rol.",
+      "Registros de la aplicación de los métodos."
+    ],
+    "techniques": [
+      "inspeccion-documental",
+      "muestreo"
+    ],
+    "auditProcedure": "Revisar los métodos definidos y si evalúan el desempeño en la práctica, no solo la hoja de vida. Seleccionar auditores evaluados (p. ej., dos) y comprobar qué métodos se aplicaron y si se combinaron dos o más, como recomienda la directriz; no hacerlo no es por sí solo una no conformidad.",
+    "associatedRisk": "Evaluar a los auditores solo por su hoja de vida no muestra cómo auditan en la práctica y deja pasar deficiencias de criterio o de comportamiento.",
+    "keywords": [
+      "competencia-del-auditor"
+    ],
+    "sources": [
+      {
+        "url": "https://www.iso.org/obp/ui/#iso:std:iso:19011:ed-3:v1:es",
+        "locator": "Índice, numeral 7.4"
+      }
+    ],
+    "relations": [],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T19:30:40.139Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T19:30:40.139Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-19011-2018-7-5-realizacion-de-la-evaluacion-del-auditor",
+    "standard": "iso-19011",
+    "edition": 2018,
+    "clause": "7.5",
+    "title": "Realización de la evaluación del auditor",
+    "controlObjective": "Comprobar que la competencia del auditor se evalúa frente a los criterios definidos y que las brechas se tratan mediante formación o experiencia adicional, seguida de una reevaluación.",
+    "evidence": [
+      "Evaluación individual de cada auditor frente a los criterios, en el formato que se defina.",
+      "Decisiones de calificación o no calificación con su justificación.",
+      "Formación o acompañamiento para quien no cumplió los criterios."
+    ],
+    "techniques": [
+      "muestreo",
+      "inspeccion-documental"
+    ],
+    "auditProcedure": "Seleccionar auditores según su número y las auditorías asignadas (p. ej., cinco) y revisar su última evaluación frente a los criterios vigentes. Verificar que la decisión está justificada y que, si no los cumplían, hubo acciones y reevaluación antes de asignarles auditorías.",
+    "associatedRisk": "Si la evaluación no se compara con criterios o no tiene consecuencias, auditores sin la competencia necesaria siguen auditando procesos críticos.",
+    "keywords": [
+      "competencia-del-auditor"
+    ],
+    "sources": [
+      {
+        "url": "https://www.iso.org/obp/ui/#iso:std:iso:19011:ed-3:v1:es",
+        "locator": "Índice, numeral 7.5"
+      }
+    ],
+    "relations": [],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T19:30:40.139Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T19:30:40.139Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-19011-2018-7-6-mantenimiento-de-la-competencia",
+    "standard": "iso-19011",
+    "edition": 2018,
+    "clause": "7.6",
+    "title": "Mantenimiento y mejora de la competencia del auditor",
+    "controlObjective": "Comprobar que los auditores mantienen su competencia mediante formación y participación regular, y que el gestor del programa establece mecanismos de evaluación continua.",
+    "evidence": [
+      "Registros de desarrollo profesional y actualización de los auditores.",
+      "Participación en auditorías durante el periodo evaluado.",
+      "Evaluaciones de desempeño de auditores y líderes.",
+      "Acciones frente a necesidades de actualización o brechas de competencia."
+    ],
+    "techniques": [
+      "muestreo",
+      "inspeccion-documental"
+    ],
+    "auditProcedure": "Seleccionar auditores según el tamaño del equipo (p. ej., cinco). Revisar su formación, participación y actualización profesional. Verificar los mecanismos utilizados por el gestor del programa para evaluar continuamente el desempeño y tratar las brechas identificadas.",
+    "associatedRisk": "Auditores que no se actualizan aplican criterios obsoletos, no detectan riesgos nuevos y emiten hallazgos contra requisitos que ya cambiaron.",
+    "keywords": [
+      "competencia-del-auditor"
+    ],
+    "sources": [
+      {
+        "url": "https://www.iso.org/obp/ui/#iso:std:iso:19011:ed-3:v1:es",
+        "locator": "Índice, numeral 7.6"
+      }
+    ],
+    "relations": [],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T19:30:40.139Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T19:30:40.139Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-iec-ieee-90003-2018-8-1-ciclo-de-vida-del-software",
+    "standard": "iso-iec-ieee-90003",
+    "edition": 2018,
+    "clause": "8.1",
+    "title": "Planificación del ciclo de vida del software",
+    "controlObjective": "Verificar que cada proyecto de software define su modelo de ciclo de vida (cascada, iterativo o ágil), con fases o iteraciones, entregables, criterios de aceptación y controles.",
+    "evidence": [
+      "Ciclo de vida definido para el proyecto (cascada, iterativo, ágil u otro), en el medio que la organización use.",
+      "Definición de fases o iteraciones con entregables y criterios de terminado.",
+      "Registros que muestren que el proyecto siguió el ciclo planificado (p. ej., cierres de fase o de iteración)."
+    ],
+    "techniques": [
+      "inspeccion-documental",
+      "recorrido",
+      "indagacion-entrevista",
+      "muestreo"
+    ],
+    "auditProcedure": "Seleccionar proyectos de software según su riesgo (p. ej., uno en curso y uno terminado). Recorrer sus fases o iteraciones verificando entregables y criterios de terminado. Entrevistar al líder técnico sobre cómo se adapta el ciclo cuando cambian las prioridades.",
+    "associatedRisk": "Sin un ciclo de vida definido el desarrollo se vuelve improvisado: se omiten fases de análisis o pruebas y los defectos se descubren en producción, donde corregirlos cuesta más.",
+    "keywords": [
+      "ciclo-de-vida-del-software"
+    ],
+    "sources": [
+      {
+        "url": "https://www.iso.org/obp/ui/#iso:std:iso-iec-ieee:90003:ed-1:v1:en",
+        "locator": "Table of contents, clause 8.1"
+      }
+    ],
+    "relations": [
+      {
+        "target": "iso-iec-ieee-90003-2018-8-2-requisitos-de-software",
+        "type": "related",
+        "justification": "El ciclo de vida planificado define cuándo y cómo se obtienen y revisan los requisitos del software."
+      }
+    ],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T22:49:55.582Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T22:49:55.582Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-iec-ieee-90003-2018-8-2-requisitos-de-software",
+    "standard": "iso-iec-ieee-90003",
+    "edition": 2018,
+    "clause": "8.2",
+    "title": "Requisitos del software y su trazabilidad",
+    "controlObjective": "Con la orientación de ISO/IEC/IEEE 90003, comprobar que se determinan los requisitos del software (explícitos, implícitos, técnicos, legales y los necesarios para el uso previsto), se revisan y se rastrean.",
+    "evidence": [
+      "Requisitos funcionales, no funcionales, técnicos y legales documentados en el medio que use el equipo, con criterios de aceptación.",
+      "Revisión con el cliente antes del compromiso, incluidos los requisitos no declarados pero necesarios para el uso previsto.",
+      "Trazabilidad entre requisitos, diseño y pruebas, por matriz, herramienta o enlaces equivalentes.",
+      "Cambios a los requisitos con su análisis de impacto."
+    ],
+    "techniques": [
+      "inspeccion-documental",
+      "muestreo",
+      "recorrido"
+    ],
+    "auditProcedure": "Seleccionar requisitos de un proyecto según su criticidad y el universo (p. ej., diez). Verificar criterios de aceptación, revisión con el cliente e identificación de requisitos implícitos y legales, y seguirlos hasta su diseño y sus pruebas. Revisar si los cambios tuvieron análisis de impacto.",
+    "associatedRisk": "Requisitos ambiguos o sin trazabilidad producen software que no hace lo que el cliente necesita, funcionalidades sin probar y discusiones contractuales al momento de la entrega.",
+    "keywords": [
+      "requisitos-de-software",
+      "trazabilidad"
+    ],
+    "sources": [
+      {
+        "url": "https://www.iso.org/obp/ui/#iso:std:iso-iec-ieee:90003:ed-1:v1:en",
+        "locator": "Table of contents, clause 8.2"
+      }
+    ],
+    "relations": [],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T22:49:55.582Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T22:49:55.582Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-iec-ieee-90003-2018-8-3-diseno-y-desarrollo-del-software",
+    "standard": "iso-iec-ieee-90003",
+    "edition": 2018,
+    "clause": "8.3",
+    "title": "Diseño y desarrollo del software",
+    "controlObjective": "Con la orientación de ISO/IEC/IEEE 90003, comprobar que el diseño del software (arquitectura, componentes, interfaces y datos) se planifica, se documenta y se revisa por etapas.",
+    "evidence": [
+      "Descripción de la arquitectura o del diseño con las decisiones técnicas registradas, al nivel de detalle que defina la organización.",
+      "Convenciones o estándares de codificación adoptados, si la organización los definió.",
+      "Registros de revisión del diseño y del código (p. ej., revisiones entre pares o pull requests)."
+    ],
+    "techniques": [
+      "inspeccion-documental",
+      "caat",
+      "muestreo"
+    ],
+    "auditProcedure": "Revisar la documentación y las decisiones de diseño. Seleccionar cambios según volumen y riesgo (p. ej., diez) y comprobar los controles de revisión definidos. Si se utilizan repositorios o herramientas, acceder con autorización y solo lectura. Consultar la ficha 8.3.4.",
+    "associatedRisk": "Un diseño sin revisión ni estándares genera código frágil y difícil de mantener, defectos de integración y dependencia de las personas que lo escribieron.",
+    "keywords": [
+      "diseno-de-software",
+      "desarrollo-de-software"
+    ],
+    "sources": [
+      {
+        "url": "https://www.iso.org/obp/ui/#iso:std:iso-iec-ieee:90003:ed-1:v1:en",
+        "locator": "Table of contents, clause 8.3"
+      }
+    ],
+    "relations": [
+      {
+        "target": "iso-iec-ieee-90003-2018-8-3-4-verificacion-y-validacion",
+        "type": "complements",
+        "justification": "El diseño se controla mediante revisiones, verificación y validación (8.3.4)."
+      }
+    ],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T22:49:55.582Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T22:49:55.582Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-iec-ieee-90003-2018-8-3-4-verificacion-y-validacion",
+    "standard": "iso-iec-ieee-90003",
+    "edition": 2018,
+    "clause": "8.3.4",
+    "title": "Verificación, validación y pruebas del software",
+    "controlObjective": "Con la orientación de ISO/IEC/IEEE 90003, comprobar que se aplican controles al diseño del software: revisiones, verificación frente a las entradas y validación para el uso previsto, con resultados conservados.",
+    "evidence": [
+      "Plan o estrategia de pruebas con los niveles y criterios de salida que la organización defina.",
+      "Casos de prueba trazados a requisitos y resultados de su ejecución.",
+      "Resultados de pruebas automatizadas o manuales, según la práctica del equipo.",
+      "Resultados de validación en condiciones representativas del uso previsto, mediante usuarios, representantes u otros métodos adecuados."
+    ],
+    "techniques": [
+      "inspeccion-documental",
+      "re-ejecucion",
+      "muestreo"
+    ],
+    "auditProcedure": "Seleccionar requisitos según criticidad (p. ej., cinco). Revisar las evidencias de revisión, verificación frente a requisitos y validación del uso previsto. Acceder a registros técnicos con autorización y solo lectura. Reejecutar pruebas únicamente con autorización en un ambiente controlado.",
+    "associatedRisk": "Sin verificación ni validación el software llega al usuario con defectos o sin resolver su necesidad real, lo que genera reprocesos, pérdida de confianza y posibles incidentes de seguridad.",
+    "keywords": [
+      "verificacion",
+      "validacion",
+      "pruebas-de-software"
+    ],
+    "sources": [
+      {
+        "url": "https://www.iso.org/obp/ui/#iso:std:iso-iec-ieee:90003:ed-1:v1:en",
+        "locator": "Table of contents, clause 8.3"
+      },
+      {
+        "url": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiecieee90003%7Bed1.0%7Den.pdf",
+        "locator": "IEC preview, table of contents, clause 8.3.4 Design and development controls"
+      }
+    ],
+    "relations": [
+      {
+        "target": "iso-iec-ieee-90003-2018-8-6-liberacion-del-software",
+        "type": "prerequisite",
+        "justification": "La verificación y validación aportan evidencia para la liberación del software, considerando las excepciones debidamente autorizadas."
+      }
+    ],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T22:49:55.582Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T22:49:55.582Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-iec-ieee-90003-2018-8-4-software-de-terceros",
+    "standard": "iso-iec-ieee-90003",
+    "edition": 2018,
+    "clause": "8.4",
+    "title": "Software y servicios de terceros",
+    "controlObjective": "Verificar que el software, los componentes y los servicios provistos por terceros (licencias, librerías de código abierto, nube, desarrollo contratado) se evalúan y controlan.",
+    "evidence": [
+      "Relación de componentes y librerías de terceros con versión y licencia (p. ej., un inventario o una lista de materiales del software).",
+      "Evaluación de proveedores de software, nube o desarrollo contratado.",
+      "Contratos o acuerdos de nivel de servicio con requisitos de calidad y seguridad.",
+      "Análisis de vulnerabilidades de las dependencias, cuando la organización lo realice."
+    ],
+    "techniques": [
+      "inspeccion-documental",
+      "caat",
+      "muestreo"
+    ],
+    "auditProcedure": "Comparar las dependencias declaradas con las utilizadas, mediante revisión documental o herramientas, con autorización y solo lectura. Verificar licencias y riesgos de seguridad. Seleccionar proveedores según criticidad (p. ej., uno) y revisar su evaluación y cumplimiento.",
+    "associatedRisk": "Componentes de terceros sin control introducen vulnerabilidades, incumplimientos de licencias y dependencia de proveedores que pueden interrumpir el servicio.",
+    "keywords": [
+      "proveedores-externos"
+    ],
+    "sources": [
+      {
+        "url": "https://www.iso.org/obp/ui/#iso:std:iso-iec-ieee:90003:ed-1:v1:en",
+        "locator": "Table of contents, clause 8.4"
+      }
+    ],
+    "relations": [],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T22:49:55.582Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T22:49:55.582Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-iec-ieee-90003-2018-8-5-construccion-y-gestion-de-configuracion",
+    "standard": "iso-iec-ieee-90003",
+    "edition": 2018,
+    "clause": "8.5",
+    "title": "Construcción controlada y gestión de configuración",
+    "controlObjective": "Evaluar que el software se construye bajo condiciones controladas y que sus versiones y elementos de configuración pueden identificarse y recuperarse según las necesidades aplicables.",
+    "evidence": [
+      "Identificación de los elementos de configuración y de sus líneas base, en el medio que use la organización.",
+      "Etiquetas o marcas de versión de lo entregado.",
+      "Proceso de construcción definido y repetible (automatizado o manual documentado)."
+    ],
+    "techniques": [
+      "caat",
+      "inspeccion-documental",
+      "re-ejecucion"
+    ],
+    "auditProcedure": "Verificar, con autorización y solo lectura, los mecanismos de identificación y recuperación de las versiones entregadas. Si se reconstruye una versión, hacerlo con autorización en un ambiente aislado y comparar los resultados con lo entregado. Consultar 8.5.6.",
+    "associatedRisk": "Sin gestión de configuración no se sabe qué versión está en producción, los cambios no autorizados pasan sin control y no es posible reconstruir una versión para corregir un defecto.",
+    "keywords": [
+      "gestion-de-configuracion",
+      "desarrollo-de-software"
+    ],
+    "sources": [
+      {
+        "url": "https://www.iso.org/obp/ui/#iso:std:iso-iec-ieee:90003:ed-1:v1:en",
+        "locator": "Table of contents, clause 8.5"
+      }
+    ],
+    "relations": [
+      {
+        "target": "iso-iec-ieee-90003-2018-7-5-3-control-de-versiones",
+        "type": "complements",
+        "justification": "Las líneas base se apoyan en el control de versiones de los artefactos."
+      },
+      {
+        "target": "iso-iec-ieee-90003-2018-8-5-6-control-de-cambios-del-software",
+        "type": "related",
+        "justification": "Los cambios sobre los elementos de configuración se controlan según 8.5.6."
+      }
+    ],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T22:49:55.582Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T22:49:55.582Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-iec-ieee-90003-2018-8-5-5-mantenimiento-y-soporte",
+    "standard": "iso-iec-ieee-90003",
+    "edition": 2018,
+    "clause": "8.5.5",
+    "title": "Mantenimiento y soporte del software",
+    "controlObjective": "Evaluar que el mantenimiento y soporte del software consideran los compromisos con el cliente, las obligaciones aplicables y los riesgos asociados a su utilización.",
+    "evidence": [
+      "Acuerdo de soporte o mantenimiento con alcance y tiempos de respuesta, cuando exista.",
+      "Registro de solicitudes de soporte con prioridad, fechas y solución.",
+      "Versiones de mantenimiento con sus notas de versión.",
+      "Indicadores de cumplimiento de lo acordado."
+    ],
+    "techniques": [
+      "muestreo",
+      "revision-analitica",
+      "inspeccion-documental"
+    ],
+    "auditProcedure": "Seleccionar solicitudes de soporte según volumen y prioridad (p. ej., diez). Verificar su tratamiento frente a compromisos y obligaciones aplicables. Analizar tendencias y comprobar los controles de cambios y pruebas pertinentes. Acceder a sistemas con autorización y solo lectura.",
+    "associatedRisk": "Un mantenimiento sin control incumple los acuerdos con el cliente y, si las correcciones se aplican sin pruebas, introduce nuevos defectos en producción.",
+    "keywords": [
+      "mantenimiento-de-software"
+    ],
+    "sources": [
+      {
+        "url": "https://www.iso.org/obp/ui/#iso:std:iso-iec-ieee:90003:ed-1:v1:en",
+        "locator": "Table of contents, clause 8.5"
+      },
+      {
+        "url": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiecieee90003%7Bed1.0%7Den.pdf",
+        "locator": "IEC preview, table of contents, clause 8.5.5 Post-delivery activities"
+      }
+    ],
+    "relations": [],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T22:49:55.582Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T22:49:55.582Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-iec-ieee-90003-2018-8-6-liberacion-del-software",
+    "standard": "iso-iec-ieee-90003",
+    "edition": 2018,
+    "clause": "8.6",
+    "title": "Liberación del software",
+    "controlObjective": "Comprobar que la liberación del software cuenta con evidencia de cumplimiento de los criterios de aceptación y autorización, incluidas las excepciones debidamente aprobadas.",
+    "evidence": [
+      "Criterios de liberación definidos (p. ej., pruebas aprobadas y defectos críticos resueltos o aceptados).",
+      "Autorizaciones de liberación y excepciones aprobadas por la autoridad pertinente y, cuando corresponda, por el cliente.",
+      "Notas de versión y, según el riesgo, un plan de reversión (rollback) u otra medida de contingencia.",
+      "Registros del despliegue y de su verificación posterior."
+    ],
+    "techniques": [
+      "muestreo",
+      "inspeccion-documental",
+      "caat"
+    ],
+    "auditProcedure": "Seleccionar liberaciones según frecuencia e impacto (p. ej., cinco). Verificar criterios, resultados y autorizaciones, incluidas las excepciones aplicables. Con autorización y acceso de solo lectura, contrastar los registros de despliegue con las aprobaciones.",
+    "associatedRisk": "Liberar sin criterios ni autorización lleva a producción versiones defectuosas, interrumpe el servicio y deja a la organización sin forma rápida de revertir el cambio.",
+    "keywords": [
+      "liberacion-de-software",
+      "pruebas-de-software"
+    ],
+    "sources": [
+      {
+        "url": "https://www.iso.org/obp/ui/#iso:std:iso-iec-ieee:90003:ed-1:v1:en",
+        "locator": "Table of contents, clause 8.6"
+      }
+    ],
+    "relations": [],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T22:49:55.582Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T22:49:55.582Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-iec-ieee-90003-2018-8-7-gestion-de-defectos",
+    "standard": "iso-iec-ieee-90003",
+    "edition": 2018,
+    "clause": "8.7",
+    "title": "Gestión de defectos del software",
+    "controlObjective": "Evaluar que los defectos del software se identifican, controlan y tratan según su impacto, evitando entregas no conformes sin una decisión debidamente autorizada.",
+    "evidence": [
+      "Registro de defectos con severidad, estado y responsable, en la herramienta o el medio que use el equipo.",
+      "Registros del tratamiento de los defectos y verificación de la conformidad cuando se hayan corregido.",
+      "Decisiones autorizadas para liberar con defectos conocidos, sin contravenir obligaciones legales, contractuales o de seguridad.",
+      "Indicadores de defectos por versión y de defectos detectados en producción."
+    ],
+    "techniques": [
+      "caat",
+      "muestreo",
+      "revision-analitica"
+    ],
+    "auditProcedure": "Analizar con autorización y solo lectura los registros de defectos. Seleccionar casos según severidad (p. ej., cinco) y verificar su tratamiento y las pruebas aplicables. Revisar concesiones autorizadas y comprobar que respetan las obligaciones legales y contractuales.",
+    "associatedRisk": "Si los defectos no se gestionan, se acumulan, se repiten en nuevas versiones y llegan al usuario, con fallas de servicio, pérdida de datos o incidentes de seguridad.",
+    "keywords": [
+      "gestion-de-defectos",
+      "no-conformidades"
+    ],
+    "sources": [
+      {
+        "url": "https://www.iso.org/obp/ui/#iso:std:iso-iec-ieee:90003:ed-1:v1:en",
+        "locator": "Table of contents, clause 8.7"
+      }
+    ],
+    "relations": [],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T22:49:55.582Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T22:49:55.582Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-iec-ieee-90003-2018-7-5-3-control-de-versiones",
+    "standard": "iso-iec-ieee-90003",
+    "edition": 2018,
+    "clause": "7.5.3",
+    "title": "Control de versiones de los artefactos del software",
+    "controlObjective": "Con la orientación de ISO/IEC/IEEE 90003, comprobar que el código, la documentación y la configuración del software se controlan como información documentada: versiones, acceso, historial y protección.",
+    "evidence": [
+      "Mecanismo de control de versiones (p. ej., un sistema como git; la herramienta concreta no es exigible).",
+      "Permisos de modificación limitados al personal autorizado.",
+      "Historial de cambios con autor, fecha y descripción.",
+      "Mecanismos de respaldo o recuperación y evidencia de su eficacia, según los riesgos de pérdida de información."
+    ],
+    "techniques": [
+      "caat",
+      "inspeccion-documental"
+    ],
+    "auditProcedure": "Revisar, con autorización y acceso de solo lectura, el mecanismo de versiones, permisos e historial de cambios. Verificar los controles de modificación definidos y los mecanismos de recuperación. Comprobar la evidencia de restauraciones cuando corresponda.",
+    "associatedRisk": "Sin control de versiones se pierde código, se sobrescriben cambios, no se puede saber quién modificó qué y una falla del servidor puede borrar el trabajo del equipo.",
+    "keywords": [
+      "control-de-versiones",
+      "informacion-documentada"
+    ],
+    "sources": [
+      {
+        "url": "https://www.iso.org/obp/ui/#iso:std:iso-iec-ieee:90003:ed-1:v1:en",
+        "locator": "Table of contents, clause 7.5"
+      },
+      {
+        "url": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiecieee90003%7Bed1.0%7Den.pdf",
+        "locator": "IEC preview, table of contents, clause 7.5.3 Control of documented information"
+      }
+    ],
+    "relations": [],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T22:49:55.582Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T22:49:55.582Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-iec-ieee-90003-2018-9-1-medicion-del-software",
+    "standard": "iso-iec-ieee-90003",
+    "edition": 2018,
+    "clause": "9.1",
+    "title": "Medición y evaluación del desempeño del software",
+    "controlObjective": "Con la orientación de ISO/IEC/IEEE 90003, comprobar que la organización determina qué medir del software y de sus procesos, con qué métodos y cuándo, y que analiza los resultados.",
+    "evidence": [
+      "Métricas definidas con fórmula, fuente de datos y frecuencia (un catálogo formal es opcional).",
+      "Resultados periódicos de las métricas.",
+      "Decisiones o acciones derivadas del análisis."
+    ],
+    "techniques": [
+      "revision-analitica",
+      "recalculo",
+      "caat"
+    ],
+    "auditProcedure": "Seleccionar métricas relacionadas con los objetivos (p. ej., densidad de defectos o disponibilidad). Recalcular sus resultados con datos obtenidos con autorización y solo lectura. Verificar su análisis y las decisiones o acciones adoptadas cuando corresponda.",
+    "associatedRisk": "Sin métricas confiables la organización no sabe si su software mejora o empeora, y decide sobre calidad y plazos a partir de percepciones.",
+    "keywords": [
+      "medicion-del-software"
+    ],
+    "sources": [
+      {
+        "url": "https://www.iso.org/obp/ui/#iso:std:iso-iec-ieee:90003:ed-1:v1:en",
+        "locator": "Table of contents, clause 9"
+      },
+      {
+        "url": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiecieee90003%7Bed1.0%7Den.pdf",
+        "locator": "IEC preview, table of contents, clause 9.1 Monitoring, measurement, analysis and evaluation"
+      }
+    ],
+    "relations": [],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T22:49:55.582Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T22:49:55.582Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-9001-2015-7-1-3-infraestructura",
+    "standard": "iso-9001",
+    "edition": 2015,
+    "clause": "7.1.3",
+    "title": "Infraestructura, incluidas las tecnologías de la información",
+    "controlObjective": "Verificar que la organización determina, proporciona y mantiene la infraestructura necesaria para sus procesos, incluidos equipos, hardware, software y tecnologías de la información.",
+    "evidence": [
+      "Relación de la infraestructura y los activos de TI que soportan los procesos, con responsable (un inventario es un ejemplo).",
+      "Evidencia del mantenimiento preventivo y correctivo, según lo que la organización determine.",
+      "Registros de disponibilidad o de fallas de los sistemas críticos y de su atención."
+    ],
+    "techniques": [
+      "inspeccion-documental",
+      "observacion",
+      "revision-analitica"
+    ],
+    "auditProcedure": "Identificar los activos de infraestructura y TI que soportan procesos críticos. Verificar su mantenimiento y los registros del periodo. Analizar las fallas de los sistemas críticos y comprobar que se atendieron y que se actuó para evitar su repetición.",
+    "associatedRisk": "Una infraestructura o una plataforma de TI sin mantenimiento provoca interrupciones de los procesos, pérdida de información y productos o servicios no conformes.",
+    "keywords": [
+      "enfoque-por-procesos"
+    ],
+    "sources": [
+      {
+        "url": "https://icontec.isolutions.iso.org",
+        "locator": "NTC-ISO 9001:2015, numeral 7.1.3, p. 7"
+      }
+    ],
+    "relations": [
+      {
+        "target": "iso-9001-2015-7-1-recursos",
+        "type": "complements",
+        "justification": "Detalla la infraestructura, uno de los recursos que exige el numeral 7.1."
+      }
+    ],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T18:14:53.356Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T18:14:53.356Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-9001-2015-7-1-6-conocimientos-de-la-organizacion",
+    "standard": "iso-9001",
+    "edition": 2015,
+    "clause": "7.1.6",
+    "title": "Conocimientos de la organización",
+    "controlObjective": "Asegurar que la organización determina los conocimientos necesarios para operar sus procesos, los mantiene disponibles y decide cómo adquirir los nuevos que requiera.",
+    "evidence": [
+      "Determinación de los conocimientos necesarios para los procesos, por el medio que la organización elija (un mapa formal es solo un ejemplo).",
+      "Mecanismos para mantener y poner a disposición el conocimiento (p. ej., manuales, lecciones aprendidas, bases de conocimiento o mentoría).",
+      "Acciones para adquirir o transferir conocimiento ante cambios, retiros o rotación de personal clave."
+    ],
+    "techniques": [
+      "inspeccion-documental",
+      "indagacion-entrevista"
+    ],
+    "auditProcedure": "Identificar procesos que dependen de pocas personas o de conocimiento crítico. Verificar cómo se mantiene y pone a disposición ese conocimiento con los mecanismos que la organización use, y entrevistar a un responsable sobre el efecto de la salida de personal clave.",
+    "associatedRisk": "Si el conocimiento crítico solo está en la cabeza de algunas personas, su salida detiene procesos, repite errores ya superados y retrasa la atención al cliente.",
+    "keywords": [
+      "competencia"
+    ],
+    "sources": [
+      {
+        "url": "https://icontec.isolutions.iso.org",
+        "locator": "NTC-ISO 9001:2015, numeral 7.1.6, p. 9"
+      }
+    ],
+    "relations": [
+      {
+        "target": "iso-9001-2015-7-2-competencia",
+        "type": "related",
+        "justification": "El conocimiento de la organización se complementa con la competencia individual de las personas."
+      }
+    ],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T18:14:53.356Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T18:14:53.356Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-9001-2015-8-2-1-comunicacion-con-el-cliente",
+    "standard": "iso-9001",
+    "edition": 2015,
+    "clause": "8.2.1",
+    "title": "Comunicación con el cliente",
+    "controlObjective": "Comprobar que la comunicación con los clientes cubre información de productos y servicios, consultas, contratos, pedidos y sus cambios, retroalimentación y quejas, su propiedad y las contingencias.",
+    "evidence": [
+      "Canales de comunicación con el cliente definidos y operativos (p. ej., teléfono, correo, portal o PQRS).",
+      "Registros de consultas, pedidos, cambios, quejas y retroalimentación con su respuesta.",
+      "Acuerdos sobre el manejo de la propiedad del cliente y requisitos para contingencias, cuando sean pertinentes.",
+      "Información disponible para el cliente sobre productos, servicios y condiciones."
+    ],
+    "techniques": [
+      "muestreo",
+      "inspeccion-documental",
+      "indagacion-entrevista"
+    ],
+    "auditProcedure": "Seleccionar solicitudes o quejas recientes según volumen y criticidad (p. ej., diez) y verificar la respuesta frente a lo comprometido. Si se prueba un canal de atención, hacerlo con autorización del auditado, con una consulta identificada como prueba y sin datos de clientes reales.",
+    "associatedRisk": "Una comunicación deficiente con el cliente deja quejas sin respuesta, pedidos mal entendidos y clientes que se van sin que la organización conozca el motivo.",
+    "keywords": [
+      "satisfaccion-del-cliente"
+    ],
+    "sources": [
+      {
+        "url": "https://icontec.isolutions.iso.org",
+        "locator": "NTC-ISO 9001:2015, numeral 8.2.1, p. 12"
+      }
+    ],
+    "relations": [
+      {
+        "target": "iso-9001-2015-8-2-requisitos-de-productos-y-servicios",
+        "type": "complements",
+        "justification": "La comunicación con el cliente es el primer paso para determinar y revisar sus requisitos."
+      }
+    ],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T18:14:53.356Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T18:14:53.356Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-9001-2015-8-3-4-controles-del-diseno",
+    "standard": "iso-9001",
+    "edition": 2015,
+    "clause": "8.3.4",
+    "title": "Controles del diseño y desarrollo: revisión, verificación y validación",
+    "controlObjective": "Asegurar que el diseño se controla con revisiones, verificación de que las salidas cumplen las entradas y validación de que el producto sirve para el uso previsto, con acciones registradas.",
+    "evidence": [
+      "Actas de revisión del diseño con participantes, problemas encontrados y acciones.",
+      "Registros de verificación que comparan las salidas con las entradas del diseño.",
+      "Registros de validación con usuarios o en condiciones reales de uso.",
+      "Seguimiento de las acciones derivadas de esos controles."
+    ],
+    "techniques": [
+      "inspeccion-documental",
+      "muestreo",
+      "re-ejecucion"
+    ],
+    "auditProcedure": "Seleccionar proyectos según su riesgo (p. ej., uno). Comprobar revisiones, verificación frente a requisitos y validación en condiciones reales o representativas del uso previsto. Si se repite una prueba, hacerlo con autorización y sin alterar las salidas aprobadas.",
+    "associatedRisk": "Si el diseño no se verifica ni se valida, el producto puede cumplir el papel pero fallar en el uso real, con reclamaciones, retiros y costos de rediseño.",
+    "keywords": [
+      "verificacion",
+      "validacion"
+    ],
+    "sources": [
+      {
+        "url": "https://icontec.isolutions.iso.org",
+        "locator": "NTC-ISO 9001:2015, numeral 8.3.4, p. 14"
+      }
+    ],
+    "relations": [
+      {
+        "target": "iso-9001-2015-8-3-diseno-y-desarrollo",
+        "type": "complements",
+        "justification": "Profundiza en los controles del proceso de diseño y desarrollo del numeral 8.3."
+      }
+    ],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T18:14:53.356Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T18:14:53.356Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-9001-2015-8-3-6-cambios-del-diseno",
+    "standard": "iso-9001",
+    "edition": 2015,
+    "clause": "8.3.6",
+    "title": "Cambios del diseño y desarrollo",
+    "controlObjective": "Verificar que los cambios hechos durante o después del diseño se identifican, revisan y controlan para evitar impactos adversos, con registro de su revisión, autorización y acciones.",
+    "evidence": [
+      "Registro de cambios del diseño con descripción y motivo.",
+      "Resultados de la revisión del impacto de cada cambio.",
+      "Autorización del cambio antes de implementarse.",
+      "Acciones tomadas para prevenir impactos adversos."
+    ],
+    "techniques": [
+      "muestreo",
+      "inspeccion-documental"
+    ],
+    "auditProcedure": "Seleccionar cambios del diseño del periodo según su impacto (p. ej., cinco). Verificar análisis de impacto, autorización previa y evidencia de que se actualizaron las salidas del diseño y se informó a las áreas afectadas.",
+    "associatedRisk": "Los cambios de diseño sin control generan versiones inconsistentes del producto, documentación desactualizada y fallas que aparecen después de la entrega.",
+    "keywords": [
+      "control-de-cambios"
+    ],
+    "sources": [
+      {
+        "url": "https://icontec.isolutions.iso.org",
+        "locator": "NTC-ISO 9001:2015, numeral 8.3.6, p. 15"
+      }
+    ],
+    "relations": [
+      {
+        "target": "iso-9001-2015-8-3-diseno-y-desarrollo",
+        "type": "complements",
+        "justification": "Detalla el control de los cambios dentro del proceso de diseño y desarrollo."
+      }
+    ],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T18:14:53.356Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T18:14:53.356Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-9001-2015-8-4-2-tipo-y-alcance-del-control",
+    "standard": "iso-9001",
+    "edition": 2015,
+    "clause": "8.4.2",
+    "title": "Tipo y alcance del control sobre proveedores externos",
+    "controlObjective": "Asegurar que el control sobre lo que suministran los proveedores es proporcional a su impacto en la conformidad, con controles definidos sobre el proveedor y sobre lo que entrega.",
+    "evidence": [
+      "Criterios para determinar el tipo y alcance del control según el impacto en la conformidad (una clasificación por criticidad es un ejemplo).",
+      "Controles definidos por tipo de proveedor (inspección, auditoría, certificados o indicadores).",
+      "Registros de verificación de lo suministrado por proveedores críticos."
+    ],
+    "techniques": [
+      "inspeccion-documental",
+      "muestreo",
+      "confirmacion-externa"
+    ],
+    "auditProcedure": "Revisar cómo se determina el control según el impacto de cada proveedor. Seleccionar proveedores de distinto nivel (p. ej., dos críticos y uno de bajo impacto) y comprobar que los controles corresponden a su nivel. Confirmar un dato directamente con un proveedor solo con autorización del auditado.",
+    "associatedRisk": "Aplicar el mismo control a todos los proveedores desperdicia recursos en los de bajo impacto y deja sin control suficiente a los que afectan directamente al cliente.",
+    "keywords": [
+      "proveedores-externos"
+    ],
+    "sources": [
+      {
+        "url": "https://icontec.isolutions.iso.org",
+        "locator": "NTC-ISO 9001:2015, numeral 8.4.2, p. 16"
+      }
+    ],
+    "relations": [
+      {
+        "target": "iso-9001-2015-8-4-control-de-proveedores-externos",
+        "type": "complements",
+        "justification": "Detalla cómo se determina el tipo y la extensión del control del numeral 8.4."
+      }
+    ],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T18:14:53.356Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T18:14:53.356Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-9001-2015-8-5-3-propiedad-del-cliente",
+    "standard": "iso-9001",
+    "edition": 2015,
+    "clause": "8.5.3",
+    "title": "Propiedad de clientes y proveedores externos (incluidos sus datos)",
+    "controlObjective": "Comprobar que la organización identifica, verifica, protege y salvaguarda la propiedad de clientes o proveedores externos bajo su control, e informa si se pierde, deteriora o resulta inadecuada para su uso.",
+    "evidence": [
+      "Relación de la propiedad de terceros bajo custodia (bienes, componentes, propiedad intelectual o datos personales).",
+      "Controles de protección física y de acceso a la información de terceros.",
+      "Registros de propiedad perdida, deteriorada o que resultó inadecuada para su uso, y de la comunicación al propietario."
+    ],
+    "techniques": [
+      "inspeccion-documental",
+      "observacion",
+      "indagacion-entrevista"
+    ],
+    "auditProcedure": "Identificar la propiedad de terceros bajo custodia. Evaluar su protección física y digital, accediendo a sistemas con autorización y solo lectura. Revisar incidentes y comunicaciones al propietario. Cuando aplique en Colombia, considerar la Ley 1581 de 2012 como criterio legal adicional.",
+    "associatedRisk": "No proteger la propiedad o los datos de terceros puede causar pérdidas económicas, reclamaciones y daño reputacional; si hay datos personales, también incumplimientos legales.",
+    "keywords": [
+      "partes-interesadas"
+    ],
+    "sources": [
+      {
+        "url": "https://icontec.isolutions.iso.org",
+        "locator": "NTC-ISO 9001:2015, numeral 8.5.3, p. 17"
+      }
+    ],
+    "relations": [],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T18:14:53.356Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T18:14:53.356Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-9001-2015-8-5-5-actividades-posteriores-a-la-entrega",
+    "standard": "iso-9001",
+    "edition": 2015,
+    "clause": "8.5.5",
+    "title": "Actividades posteriores a la entrega",
+    "controlObjective": "Asegurar que la organización cumple los compromisos posteriores a la entrega (garantía, mantenimiento, soporte) considerando requisitos legales, riesgos, vida útil y retroalimentación del cliente.",
+    "evidence": [
+      "Condiciones de garantía, mantenimiento o soporte comunicadas al cliente.",
+      "Registro de solicitudes posventa con su atención y cierre.",
+      "Análisis de la retroalimentación posventa usado para mejorar productos o servicios."
+    ],
+    "techniques": [
+      "muestreo",
+      "inspeccion-documental",
+      "revision-analitica"
+    ],
+    "auditProcedure": "Revisar los compromisos posventa y seleccionar solicitudes de garantía o soporte según volumen y prioridad (p. ej., diez). Verificar la atención en los tiempos ofrecidos y si las causas frecuentes se usaron para mejorar el producto o el servicio.",
+    "associatedRisk": "Incumplir lo ofrecido después de la entrega genera reclamaciones legales, pérdida de clientes y defectos recurrentes que nadie analiza.",
+    "keywords": [
+      "satisfaccion-del-cliente",
+      "mantenimiento-de-software"
+    ],
+    "sources": [
+      {
+        "url": "https://icontec.isolutions.iso.org",
+        "locator": "NTC-ISO 9001:2015, numeral 8.5.5, p. 18"
+      }
+    ],
+    "relations": [],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T18:14:53.356Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T18:14:53.356Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-9001-2015-9-1-3-analisis-y-evaluacion",
+    "standard": "iso-9001",
+    "edition": 2015,
+    "clause": "9.1.3",
+    "title": "Análisis y evaluación de datos",
+    "controlObjective": "Comprobar que la organización analiza y evalúa los datos del seguimiento y la medición para valorar conformidad, satisfacción, desempeño del SGC, planificación, riesgos, proveedores y mejoras.",
+    "evidence": [
+      "Resultados del análisis y la evaluación de datos, en cualquier formato (informes, tableros o actas).",
+      "Uso de métodos de análisis adecuados, que pueden incluir técnicas estadísticas.",
+      "Uso de los resultados del análisis como entrada de la revisión por la dirección."
+    ],
+    "techniques": [
+      "revision-analitica",
+      "recalculo"
+    ],
+    "auditProcedure": "Revisar los resultados del análisis frente a los temas pertinentes del SGC. Seleccionar tendencias según su relevancia (p. ej., una) y recalcularlas con datos obtenidos con autorización y solo lectura. Verificar su utilización en la revisión por la dirección.",
+    "associatedRisk": "Recolectar datos sin analizarlos oculta tendencias negativas y lleva a decisiones basadas en intuición en lugar de evidencia.",
+    "keywords": [
+      "objetivos-de-calidad",
+      "mejora-continua"
+    ],
+    "sources": [
+      {
+        "url": "https://icontec.isolutions.iso.org",
+        "locator": "NTC-ISO 9001:2015, numeral 9.1.3, p. 20"
+      }
+    ],
+    "relations": [
+      {
+        "target": "iso-9001-2015-9-3-revision-por-la-direccion",
+        "type": "related",
+        "justification": "Los resultados del análisis y la evaluación son entradas de la revisión por la dirección."
+      }
+    ],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T18:14:53.356Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T18:14:53.356Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-iec-ieee-90003-2018-4-4-procesos-del-ciclo-de-vida",
+    "standard": "iso-iec-ieee-90003",
+    "edition": 2018,
+    "clause": "4.4",
+    "title": "Procesos del SGC en una organización de software",
+    "controlObjective": "Asegurar que una organización de software define sus procesos (desarrollo, pruebas, despliegue, soporte) y sus interacciones dentro del SGC, con responsables, controles e indicadores.",
+    "evidence": [
+      "Descripción de los procesos de software y de sus interacciones por el medio que use la organización (un mapa de procesos es un ejemplo).",
+      "Descripción de cada proceso con entradas, salidas, roles y herramientas.",
+      "Seguimiento de los procesos (p. ej., indicadores) y acciones derivadas."
+    ],
+    "techniques": [
+      "inspeccion-documental",
+      "recorrido"
+    ],
+    "auditProcedure": "Seguir un requisito desde que entra hasta que se despliega, verificando que cada proceso recorrido tiene responsable, controles y registros y que las entregas entre equipos están definidas. La falta de un mapa de procesos no es por sí sola una no conformidad.",
+    "associatedRisk": "Procesos de software mal definidos generan entregas incompletas entre equipos, defectos por falta de controles y dependencia de prácticas individuales.",
+    "keywords": [
+      "ciclo-de-vida-del-software",
+      "enfoque-por-procesos"
+    ],
+    "sources": [
+      {
+        "url": "https://www.iso.org/obp/ui/#iso:std:iso-iec-ieee:90003:ed-1:v1:en",
+        "locator": "Table of contents, clause 4.4"
+      }
+    ],
+    "relations": [
+      {
+        "target": "iso-iec-ieee-90003-2018-8-1-ciclo-de-vida-del-software",
+        "type": "related",
+        "justification": "Los procesos definidos en el SGC se aplican en cada proyecto según el ciclo de vida planificado."
+      }
+    ],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T22:49:55.582Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T22:49:55.582Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-iec-ieee-90003-2018-6-1-riesgos-de-proyectos-de-software",
+    "standard": "iso-iec-ieee-90003",
+    "edition": 2018,
+    "clause": "6.1",
+    "title": "Riesgos y oportunidades en proyectos de software",
+    "controlObjective": "Con la orientación de ISO/IEC/IEEE 90003, comprobar que los riesgos y oportunidades de los proyectos de software se identifican y tratan en el ciclo de vida, y que se evalúa la eficacia de las acciones.",
+    "evidence": [
+      "Identificación de riesgos y oportunidades del proyecto con su valoración y tratamiento, en el medio que use el equipo.",
+      "Evidencia de revisión de riesgos y oportunidades durante el seguimiento del proyecto.",
+      "Evaluación de la eficacia de las acciones (p. ej., riesgos materializados y respuesta aplicada)."
+    ],
+    "techniques": [
+      "inspeccion-documental",
+      "indagacion-entrevista",
+      "revision-analitica",
+      "muestreo"
+    ],
+    "auditProcedure": "Revisar cómo se identifican y actualizan los riesgos y oportunidades del proyecto. Seleccionar casos según su importancia (p. ej., tres) y verificar las acciones y su eficacia. Entrevistar al líder sobre los resultados del tratamiento aplicado.",
+    "associatedRisk": "Ignorar los riesgos técnicos y de seguridad en proyectos de software lleva a retrasos, sobrecostos y vulnerabilidades que se descubren cuando el sistema ya está en producción.",
+    "keywords": [
+      "riesgos-y-oportunidades"
+    ],
+    "sources": [
+      {
+        "url": "https://www.iso.org/obp/ui/#iso:std:iso-iec-ieee:90003:ed-1:v1:en",
+        "locator": "Table of contents, clause 6.1"
+      },
+      {
+        "url": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiecieee90003%7Bed1.0%7Den.pdf",
+        "locator": "IEC preview, table of contents, clause 6.1.1 Risk identification and 6.1.2 Risk treatment"
+      }
+    ],
+    "relations": [],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T22:49:55.582Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T22:49:55.582Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-iec-ieee-90003-2018-7-1-3-entorno-y-herramientas",
+    "standard": "iso-iec-ieee-90003",
+    "edition": 2018,
+    "clause": "7.1.3",
+    "title": "Infraestructura del software: entornos y herramientas",
+    "controlObjective": "Con la orientación de ISO/IEC/IEEE 90003, comprobar que la infraestructura del software (entornos de desarrollo, prueba y operación, y herramientas) está determinada, se mantiene y se controla.",
+    "evidence": [
+      "Relación de entornos y herramientas usados en el ciclo de vida, con su versión o estado de soporte.",
+      "Controles de separación y de acceso entre entornos, cuando el riesgo lo requiera.",
+      "Registros de mantenimiento, actualización o soporte de las herramientas críticas."
+    ],
+    "techniques": [
+      "inspeccion-documental",
+      "caat"
+    ],
+    "auditProcedure": "Revisar los entornos y herramientas utilizados. Con autorización y acceso de solo lectura, contrastar los permisos configurados con los usuarios autorizados. Verificar que las herramientas críticas se mantienen adecuadamente y que los riesgos de su utilización se gestionan.",
+    "associatedRisk": "Entornos mezclados o herramientas sin soporte permiten cambios directos en producción, pérdida de datos y resultados de pruebas que no representan la realidad.",
+    "keywords": [
+      "desarrollo-de-software"
+    ],
+    "sources": [
+      {
+        "url": "https://www.iso.org/obp/ui/#iso:std:iso-iec-ieee:90003:ed-1:v1:en",
+        "locator": "Table of contents, clause 7.1"
+      },
+      {
+        "url": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiecieee90003%7Bed1.0%7Den.pdf",
+        "locator": "IEC preview, table of contents, clause 7.1.3 Infrastructure"
+      }
+    ],
+    "relations": [],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T22:49:55.582Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T22:49:55.582Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-iec-ieee-90003-2018-7-2-competencia-del-equipo-de-software",
+    "standard": "iso-iec-ieee-90003",
+    "edition": 2018,
+    "clause": "7.2",
+    "title": "Competencia del equipo de software",
+    "controlObjective": "Verificar que la organización define la competencia técnica de cada rol de software (desarrollo, pruebas, arquitectura, operación) y que el personal la tiene o la adquiere.",
+    "evidence": [
+      "Competencia definida por rol de software (tecnologías y prácticas); las certificaciones son un ejemplo de evidencia, no un requisito.",
+      "Evidencia de las habilidades del equipo frente a las tecnologías del proyecto (una matriz de habilidades es un ejemplo).",
+      "Planes de formación técnica y evidencia de su eficacia."
+    ],
+    "techniques": [
+      "muestreo",
+      "inspeccion-documental"
+    ],
+    "auditProcedure": "Comparar las tecnologías del proyecto con las habilidades del equipo. Seleccionar integrantes según el tamaño del equipo y la criticidad de su rol (p. ej., cinco) y verificar su competencia frente al rol. Para las brechas, comprobar las acciones de formación o acompañamiento y su resultado.",
+    "associatedRisk": "Un equipo sin la competencia técnica necesaria introduce defectos, malas prácticas de seguridad y deuda técnica que encarece el mantenimiento.",
+    "keywords": [
+      "competencia"
+    ],
+    "sources": [
+      {
+        "url": "https://www.iso.org/obp/ui/#iso:std:iso-iec-ieee:90003:ed-1:v1:en",
+        "locator": "Table of contents, clause 7.2"
+      }
+    ],
+    "relations": [],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T22:49:55.582Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T22:49:55.582Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-9001-2015-8-3-2-planificacion-del-diseno",
+    "standard": "iso-9001",
+    "edition": 2015,
+    "clause": "8.3.2",
+    "title": "Planificación del diseño y desarrollo",
+    "controlObjective": "Comprobar que, al planificar el diseño y desarrollo, la organización considera naturaleza, duración y complejidad, etapas, revisiones, verificación, validación, responsabilidades, recursos e interfaces.",
+    "evidence": [
+      "Planificación del diseño (plan, cronograma u otro medio) con etapas, revisiones, responsables y recursos.",
+      "Definición de la participación de clientes o usuarios, cuando se haya previsto.",
+      "Información documentada necesaria para demostrar que se cumplieron los requisitos del diseño."
+    ],
+    "techniques": [
+      "inspeccion-documental",
+      "indagacion-entrevista"
+    ],
+    "auditProcedure": "Seleccionar proyectos de diseño según su complejidad y riesgo (p. ej., uno o dos). Verificar que la planificación consideró etapas, revisiones, verificación, validación, responsabilidades, recursos, interfaces y participación del cliente, y contrastarla con lo ejecutado mediante entrevistas.",
+    "associatedRisk": "Un diseño sin planificación pierde el control sobre plazos, recursos e interfaces y llega a la validación con requisitos sin cubrir.",
+    "keywords": [
+      "verificacion",
+      "validacion"
+    ],
+    "sources": [
+      {
+        "url": "https://icontec.isolutions.iso.org",
+        "locator": "NTC-ISO 9001:2015, numeral 8.3.2"
+      }
+    ],
+    "relations": [
+      {
+        "target": "iso-9001-2015-8-3-diseno-y-desarrollo",
+        "type": "complements",
+        "justification": "Detalla la planificación dentro del proceso de diseño y desarrollo (8.3)."
+      }
+    ],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T18:14:53.356Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T18:14:53.356Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-9001-2015-8-3-3-entradas-del-diseno",
+    "standard": "iso-9001",
+    "edition": 2015,
+    "clause": "8.3.3",
+    "title": "Entradas para el diseño y desarrollo",
+    "controlObjective": "Comprobar que la organización determina las entradas esenciales del diseño: requisitos funcionales y de desempeño, información previa, requisitos legales, normas o códigos y consecuencias de fallar.",
+    "evidence": [
+      "Relación de entradas del diseño (requisitos funcionales, de desempeño, legales y reglamentarios).",
+      "Evidencia de que las entradas son adecuadas, completas y sin ambigüedad, y de cómo se resolvieron los conflictos.",
+      "Información de diseños previos similares o de normas o códigos que la organización se comprometió a aplicar."
+    ],
+    "techniques": [
+      "inspeccion-documental",
+      "muestreo"
+    ],
+    "auditProcedure": "Revisar las entradas del diseño de los proyectos seleccionados y comprobar que incluyen los requisitos legales aplicables y las consecuencias de posibles fallas. Seleccionar entradas según su criticidad y rastrear su reflejo en las salidas. Verificar cómo se resolvieron entradas contradictorias.",
+    "associatedRisk": "Entradas incompletas o ambiguas producen diseños que incumplen requisitos legales o del cliente y fallas que se descubren cuando corregirlas cuesta más.",
+    "keywords": [
+      "informacion-documentada",
+      "riesgos-y-oportunidades"
+    ],
+    "sources": [
+      {
+        "url": "https://icontec.isolutions.iso.org",
+        "locator": "NTC-ISO 9001:2015, numeral 8.3.3"
+      }
+    ],
+    "relations": [
+      {
+        "target": "iso-9001-2015-8-3-2-planificacion-del-diseno",
+        "type": "related",
+        "justification": "Las entradas se determinan dentro del diseño planificado."
+      }
+    ],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T18:14:53.356Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T18:14:53.356Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-9001-2015-8-3-5-salidas-del-diseno",
+    "standard": "iso-9001",
+    "edition": 2015,
+    "clause": "8.3.5",
+    "title": "Salidas del diseño y desarrollo",
+    "controlObjective": "Comprobar que las salidas del diseño cumplen los requisitos de entrada, sirven a los procesos posteriores, incluyen o referencian criterios de aceptación y especifican las características esenciales.",
+    "evidence": [
+      "Salidas del diseño aprobadas (planos, especificaciones, código, procedimientos u otras).",
+      "Criterios de seguimiento, medición y aceptación incluidos o referenciados.",
+      "Especificación de las características esenciales para el uso previsto, seguro y correcto."
+    ],
+    "techniques": [
+      "inspeccion-documental",
+      "muestreo"
+    ],
+    "auditProcedure": "Cotejar salidas del diseño, elegidas según su criticidad, con las entradas para comprobar que las cubren. Verificar que incluyen o referencian criterios de aceptación, que los procesos posteriores pueden usarlas y que se identificaron las características esenciales para el uso previsto.",
+    "associatedRisk": "Salidas incompletas trasladan errores a la producción y dejan al usuario sin la información necesaria para un uso seguro del producto o servicio.",
+    "keywords": [
+      "verificacion",
+      "informacion-documentada"
+    ],
+    "sources": [
+      {
+        "url": "https://icontec.isolutions.iso.org",
+        "locator": "NTC-ISO 9001:2015, numeral 8.3.5"
+      }
+    ],
+    "relations": [
+      {
+        "target": "iso-9001-2015-8-3-3-entradas-del-diseno",
+        "type": "related",
+        "justification": "Las salidas se verifican frente a las entradas del diseño."
+      }
+    ],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T18:14:53.356Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T18:14:53.356Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-9001-2015-8-5-1-control-de-la-produccion",
+    "standard": "iso-9001",
+    "edition": 2015,
+    "clause": "8.5.1",
+    "title": "Control de la producción y de la provisión del servicio",
+    "controlObjective": "Comprobar que la producción y el servicio se realizan bajo condiciones controladas: información disponible, seguimiento y medición, infraestructura, personal competente y validación de procesos cuando aplique.",
+    "evidence": [
+      "Información que define las características de las salidas y los resultados a alcanzar.",
+      "Registros de seguimiento y medición en las etapas apropiadas.",
+      "Validación y revalidación de los procesos cuyas salidas no pueden verificarse después, cuando existan.",
+      "Acciones para prevenir el error humano y para la liberación, la entrega y la posentrega."
+    ],
+    "techniques": [
+      "observacion",
+      "inspeccion-documental",
+      "indagacion-entrevista"
+    ],
+    "auditProcedure": "Observar procesos elegidos según su riesgo y verificar criterios, recursos de medición, infraestructura y personal competente. Identificar procesos cuyas salidas no pueden verificarse después y revisar su validación. La prevención del error humano admite distintos medios.",
+    "associatedRisk": "Operar sin condiciones controladas produce salidas variables, defectos que solo detecta el cliente y procesos cuyos resultados nadie validó.",
+    "keywords": [
+      "enfoque-por-procesos"
+    ],
+    "sources": [
+      {
+        "url": "https://icontec.isolutions.iso.org",
+        "locator": "NTC-ISO 9001:2015, numeral 8.5.1"
+      }
+    ],
+    "relations": [],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T18:14:53.356Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T18:14:53.356Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-9001-2015-8-5-4-preservacion",
+    "standard": "iso-9001",
+    "edition": 2015,
+    "clause": "8.5.4",
+    "title": "Preservación de las salidas",
+    "controlObjective": "Comprobar que la organización preserva las salidas durante la producción y la prestación del servicio, en la medida necesaria para asegurar la conformidad con los requisitos.",
+    "evidence": [
+      "Controles de identificación, manipulación, embalaje, almacenamiento, transmisión o transporte y protección, según apliquen.",
+      "Condiciones de almacenamiento verificadas (p. ej., temperatura, humedad o control de acceso).",
+      "Para salidas digitales, controles de integridad y respaldo de la información entregable."
+    ],
+    "techniques": [
+      "observacion",
+      "recorrido",
+      "muestreo"
+    ],
+    "auditProcedure": "Seleccionar salidas según su sensibilidad al deterioro o pérdida y verificar las condiciones de preservación. Para salidas digitales, revisar los controles de integridad y recuperación con autorización y acceso de solo lectura, evitando modificaciones sobre producción.",
+    "associatedRisk": "Una preservación deficiente deteriora o contamina las salidas, o corrompe la información entregable, y el cliente recibe algo que ya no cumple.",
+    "keywords": [
+      "trazabilidad"
+    ],
+    "sources": [
+      {
+        "url": "https://icontec.isolutions.iso.org",
+        "locator": "NTC-ISO 9001:2015, numeral 8.5.4"
+      }
+    ],
+    "relations": [
+      {
+        "target": "iso-9001-2015-8-5-2-identificacion-y-trazabilidad",
+        "type": "related",
+        "justification": "La preservación incluye mantener la identificación de las salidas."
+      }
+    ],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T18:14:53.356Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T18:14:53.356Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-iec-ieee-90003-2018-8-3-6-cambios-del-diseno-del-software",
+    "standard": "iso-iec-ieee-90003",
+    "edition": 2018,
+    "clause": "8.3.6",
+    "title": "Cambios del diseño del software",
+    "controlObjective": "Con la orientación de ISO/IEC/IEEE 90003, comprobar que los cambios al diseño del software se identifican, revisan y controlan para que no afecten negativamente la conformidad.",
+    "evidence": [
+      "Registro de cambios de diseño con su descripción y justificación.",
+      "Resultado de la revisión del impacto del cambio sobre requisitos, arquitectura e interfaces.",
+      "Autorización del cambio y acciones para prevenir impactos adversos."
+    ],
+    "techniques": [
+      "inspeccion-documental",
+      "muestreo"
+    ],
+    "auditProcedure": "Seleccionar cambios de diseño del periodo según su alcance (p. ej., tres) y verificar que se registraron, que se revisó su impacto y que fueron autorizados. Comprobar que se actualizaron la documentación de diseño y las pruebas afectadas.",
+    "associatedRisk": "Cambiar el diseño sin control introduce incompatibilidades, incumple requisitos ya validados y deja documentación que no refleja el sistema real.",
+    "keywords": [
+      "diseno-de-software",
+      "control-de-cambios"
+    ],
+    "sources": [
+      {
+        "url": "https://www.iso.org/obp/ui/#iso:std:iso-iec-ieee:90003:ed-1:v1:en",
+        "locator": "Table of contents, clause 8.3"
+      },
+      {
+        "url": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiecieee90003%7Bed1.0%7Den.pdf",
+        "locator": "IEC preview, table of contents, clause 8.3.6 Design and development changes"
+      }
+    ],
+    "relations": [
+      {
+        "target": "iso-iec-ieee-90003-2018-8-3-diseno-y-desarrollo-del-software",
+        "type": "related",
+        "justification": "Controla los cambios sobre el diseño descrito en la ficha 8.3."
+      }
+    ],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T22:49:55.582Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T22:49:55.582Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-iec-ieee-90003-2018-8-5-6-control-de-cambios-del-software",
+    "standard": "iso-iec-ieee-90003",
+    "edition": 2018,
+    "clause": "8.5.6",
+    "title": "Control de cambios del software en operación",
+    "controlObjective": "Con la orientación de ISO/IEC/IEEE 90003, comprobar que los cambios al software en operación se revisan y controlan, y que se conserva quién los autorizó, el resultado de su revisión y las acciones.",
+    "evidence": [
+      "Solicitudes de cambio con evaluación de impacto y aprobación antes de implementarse.",
+      "Evidencia de pruebas proporcionales al riesgo del cambio.",
+      "Información de la persona que autorizó cada cambio y del resultado de su revisión."
+    ],
+    "techniques": [
+      "muestreo",
+      "inspeccion-documental",
+      "caat"
+    ],
+    "auditProcedure": "Con autorización y acceso de solo lectura, obtener los cambios desplegados y seleccionar una muestra según volumen y criticidad (p. ej., cinco). Verificar su evaluación, aprobación y pruebas pertinentes. Revisar los cambios no autorizados y el tratamiento de emergencias.",
+    "associatedRisk": "Cambios no autorizados o sin pruebas en el software en operación provocan fallas de servicio, pérdida de datos y versiones imposibles de rastrear.",
+    "keywords": [
+      "control-de-cambios",
+      "gestion-de-configuracion"
+    ],
+    "sources": [
+      {
+        "url": "https://www.iso.org/obp/ui/#iso:std:iso-iec-ieee:90003:ed-1:v1:en",
+        "locator": "Table of contents, clause 8.5"
+      },
+      {
+        "url": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiecieee90003%7Bed1.0%7Den.pdf",
+        "locator": "IEC preview, table of contents, clause 8.5.6 Control of changes"
+      }
+    ],
+    "relations": [
+      {
+        "target": "iso-iec-ieee-90003-2018-8-5-construccion-y-gestion-de-configuracion",
+        "type": "complements",
+        "justification": "Los cambios afectan a los elementos de configuración y a sus líneas base."
+      }
+    ],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T22:49:55.582Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T22:49:55.582Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-iec-ieee-90003-2018-9-2-auditoria-interna-de-procesos-de-software",
+    "standard": "iso-iec-ieee-90003",
+    "edition": 2018,
+    "clause": "9.2",
+    "title": "Auditoría interna de los procesos de software",
+    "controlObjective": "Con la orientación de ISO/IEC/IEEE 90003, comprobar que las auditorías internas cubren los procesos del ciclo de vida del software con auditores técnicamente competentes, objetivos e imparciales.",
+    "evidence": [
+      "Programa de auditoría que incluye procesos del ciclo de vida del software (requisitos, desarrollo, pruebas, liberación y soporte).",
+      "Competencia técnica en software del equipo auditor o de un experto técnico.",
+      "Selección de auditores que asegure la objetividad y la imparcialidad del proceso.",
+      "Hallazgos sobre los procesos de software y su seguimiento."
+    ],
+    "techniques": [
+      "inspeccion-documental",
+      "muestreo"
+    ],
+    "auditProcedure": "Revisar el programa y seleccionar informes según riesgo (p. ej., dos). Comprobar cobertura, competencia del equipo, objetividad e imparcialidad, así como el seguimiento de hallazgos. Si se requiere acceder a sistemas o evidencias técnicas, hacerlo con autorización y solo lectura.",
+    "associatedRisk": "Auditar una organización de software sin conocimiento técnico deja sin examinar los procesos donde se originan los defectos y produce hallazgos superficiales.",
+    "keywords": [
+      "programa-de-auditoria",
+      "ciclo-de-vida-del-software"
+    ],
+    "sources": [
+      {
+        "url": "https://www.iso.org/obp/ui/#iso:std:iso-iec-ieee:90003:ed-1:v1:en",
+        "locator": "Table of contents, clause 9"
+      },
+      {
+        "url": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiecieee90003%7Bed1.0%7Den.pdf",
+        "locator": "IEC preview, table of contents, clause 9.2 Internal audit"
+      }
+    ],
+    "relations": [],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T22:49:55.582Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T22:49:55.582Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-iec-ieee-90003-2018-10-2-accion-correctiva-en-software",
+    "standard": "iso-iec-ieee-90003",
+    "edition": 2018,
+    "clause": "10.2",
+    "title": "No conformidad y acción correctiva en el software",
+    "controlObjective": "Evaluar el tratamiento de las no conformidades del software, la necesidad de eliminar sus causas y la eficacia de las acciones correctivas cuando se hayan implementado.",
+    "evidence": [
+      "Registro de no conformidades del software o de sus procesos (p. ej., incidentes en producción o defectos escapados).",
+      "Corrección del defecto (p. ej., un parche) registrada por separado de la acción correctiva sobre la causa en el proceso.",
+      "Evaluación de causas, posibles no conformidades similares y resultados de las acciones correctivas implementadas."
+    ],
+    "techniques": [
+      "muestreo",
+      "inspeccion-documental"
+    ],
+    "auditProcedure": "Seleccionar no conformidades según su impacto (p. ej., cinco). Verificar su corrección, evaluación de causas y problemas similares. Comprobar la necesidad de acciones correctivas y su eficacia cuando se implementen. Acceder a registros de sistemas con autorización y solo lectura.",
+    "associatedRisk": "Corregir defectos uno a uno sin atacar su causa en el proceso hace que fallas similares reaparezcan en cada versión.",
+    "keywords": [
+      "no-conformidades",
+      "gestion-de-defectos"
+    ],
+    "sources": [
+      {
+        "url": "https://www.iso.org/obp/ui/#iso:std:iso-iec-ieee:90003:ed-1:v1:en",
+        "locator": "Table of contents (chapter 10 not visible in the preview)"
+      },
+      {
+        "url": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiecieee90003%7Bed1.0%7Den.pdf",
+        "locator": "IEC preview, table of contents, clause 10.2 Nonconformity and corrective action"
+      }
+    ],
+    "relations": [
+      {
+        "target": "iso-iec-ieee-90003-2018-8-7-gestion-de-defectos",
+        "type": "related",
+        "justification": "Los defectos gestionados en 8.7 alimentan el análisis de causas."
+      }
+    ],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T22:49:55.582Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T22:49:55.582Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-19011-2018-6-4-7-recopilacion-y-verificacion-de-informacion",
+    "standard": "iso-19011",
+    "edition": 2018,
+    "clause": "6.4.7",
+    "title": "Recopilación y verificación de la información",
+    "controlObjective": "Evaluar que la información recopilada sea pertinente y susceptible de verificación, considerando el grado de confianza que el auditor puede atribuirle como evidencia.",
+    "evidence": [
+      "Papeles de trabajo con la información recopilada, su fuente y el método usado (entrevista, observación o revisión documental).",
+      "Criterio y tamaño de muestra justificados según el universo, el riesgo y los objetivos.",
+      "Registros que permitan valorar la fiabilidad de la información y el juicio profesional aplicado cuando su grado de verificación sea limitado."
+    ],
+    "techniques": [
+      "inspeccion-documental",
+      "muestreo"
+    ],
+    "auditProcedure": "Revisar papeles de trabajo seleccionados según alcance y riesgo. Comprobar pertinencia, fuentes, métodos y justificación del muestreo. Evaluar cómo se verificó la información y qué juicio profesional sustentó la confianza atribuida a evidencias con verificación limitada.",
+    "associatedRisk": "Aceptar información cuya fiabilidad no ha sido evaluada puede generar hallazgos cuestionables y conclusiones insuficientemente sustentadas.",
+    "keywords": [
+      "evidencia-de-auditoria",
+      "muestreo",
+      "entrevistas"
+    ],
+    "sources": [
+      {
+        "url": "https://tienda.aenor.com/p/norma-une-en-iso-19011-2018-n0060855",
+        "locator": "Extracto oficial UNE-EN ISO 19011:2018, índice, 6.4.7"
+      },
+      {
+        "url": "https://www.iso.org/obp/ui/#iso:std:iso:19011:ed-3:v1:es",
+        "locator": "Índice, numeral 6.4; término 3.9 (evidencia de la auditoría)"
+      }
+    ],
+    "relations": [
+      {
+        "target": "iso-19011-2018-6-4-8-generacion-de-hallazgos",
+        "type": "prerequisite",
+        "justification": "La evidencia verificada es la base para generar hallazgos."
+      }
+    ],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T19:30:40.139Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T19:30:40.139Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-19011-2018-6-4-8-generacion-de-hallazgos",
+    "standard": "iso-19011",
+    "edition": 2018,
+    "clause": "6.4.8",
+    "title": "Generación de hallazgos de la auditoría",
+    "controlObjective": "Comprobar que los hallazgos resultan de evaluar la evidencia frente a los criterios e indican conformidad o no conformidad, y que se registran las oportunidades de mejora que se deriven de ellos.",
+    "evidence": [
+      "Hallazgos vinculados con criterios y evidencias verificables.",
+      "Oportunidades de mejora, riesgos o buenas prácticas identificados a partir de los hallazgos, según el alcance y la planificación.",
+      "Registros de revisión de no conformidades con el auditado.",
+      "Desacuerdos no resueltos debidamente registrados."
+    ],
+    "techniques": [
+      "inspeccion-documental",
+      "muestreo"
+    ],
+    "auditProcedure": "Seleccionar hallazgos según su gravedad (p. ej., cinco). Verificar el criterio aplicable, la evidencia y el resultado de su evaluación. Comprobar que las no conformidades se revisaron con el auditado y que los desacuerdos no resueltos quedaron registrados.",
+    "associatedRisk": "Hallazgos sin criterio ni evidencia generan discusiones con el auditado, acciones innecesarias y pérdida de credibilidad de la auditoría.",
+    "keywords": [
+      "hallazgos",
+      "criterios-de-auditoria"
+    ],
+    "sources": [
+      {
+        "url": "https://tienda.aenor.com/p/norma-une-en-iso-19011-2018-n0060855",
+        "locator": "Extracto oficial UNE-EN ISO 19011:2018, índice, 6.4.8"
+      },
+      {
+        "url": "https://www.iso.org/obp/ui/#iso:std:iso:19011:ed-3:v1:es",
+        "locator": "Índice, numeral 6.4; término 3.10 (hallazgos de la auditoría)"
+      }
+    ],
+    "relations": [
+      {
+        "target": "iso-19011-2018-6-4-9-determinacion-de-conclusiones",
+        "type": "prerequisite",
+        "justification": "Las conclusiones se determinan a partir de todos los hallazgos."
+      }
+    ],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T19:30:40.139Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T19:30:40.139Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-19011-2018-6-4-9-determinacion-de-conclusiones",
+    "standard": "iso-19011",
+    "edition": 2018,
+    "clause": "6.4.9",
+    "title": "Determinación de las conclusiones de la auditoría",
+    "controlObjective": "Comprobar que el equipo auditor acuerda conclusiones coherentes con los objetivos y hallazgos, considerando las limitaciones e incertidumbre del proceso.",
+    "evidence": [
+      "Registro de la reunión del equipo auditor para revisar los hallazgos y acordar las conclusiones.",
+      "Conclusiones que responden a cada objetivo (p. ej., grado de conformidad con los criterios).",
+      "Recomendaciones cuando estén previstas en el plan y actividades de seguimiento cuando sean pertinentes."
+    ],
+    "techniques": [
+      "inspeccion-documental",
+      "indagacion-entrevista"
+    ],
+    "auditProcedure": "Contrastar las conclusiones con los objetivos y hallazgos. Verificar que el equipo las acordó considerando la incertidumbre de la auditoría. Entrevistar al líder sobre las limitaciones, los desacuerdos y las recomendaciones o actividades de seguimiento cuando correspondan.",
+    "associatedRisk": "Conclusiones que no atienden los objetivos o que contradicen los hallazgos dejan a la dirección sin una base fiable para decidir.",
+    "keywords": [
+      "conclusiones-de-auditoria"
+    ],
+    "sources": [
+      {
+        "url": "https://tienda.aenor.com/p/norma-une-en-iso-19011-2018-n0060855",
+        "locator": "Extracto oficial UNE-EN ISO 19011:2018, índice, 6.4.9"
+      },
+      {
+        "url": "https://www.iso.org/obp/ui/#iso:std:iso:19011:ed-3:v1:es",
+        "locator": "Índice, numeral 6.4; término 3.11 (conclusiones de la auditoría)"
+      }
+    ],
+    "relations": [
+      {
+        "target": "iso-19011-2018-6-5-informe-de-la-auditoria",
+        "type": "prerequisite",
+        "justification": "Las conclusiones acordadas se presentan en el informe."
+      }
+    ],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T19:30:40.139Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T19:30:40.139Z",
+        "reason": null
+      }
+    ]
+  },
+  {
+    "slug": "iso-iec-ieee-90003-2018-10-3-mejora-continua-del-software",
+    "standard": "iso-iec-ieee-90003",
+    "edition": 2018,
+    "clause": "10.3",
+    "title": "Mejora continua de los procesos de software",
+    "controlObjective": "Evaluar cómo la organización mejora continuamente la adecuación y eficacia de sus procesos de software, aprovechando resultados, experiencias y oportunidades identificadas.",
+    "evidence": [
+      "Mejoras de los procesos de software identificadas con su origen (p. ej., métricas, auditorías, retrospectivas o incidentes).",
+      "Mejoras implementadas y evidencia cuantitativa o cualitativa de sus resultados.",
+      "Lecciones aprendidas de los proyectos incorporadas a los procesos de la organización."
+    ],
+    "techniques": [
+      "inspeccion-documental",
+      "indagacion-entrevista",
+      "muestreo"
+    ],
+    "auditProcedure": "Seleccionar mejoras según su impacto (p. ej., tres). Rastrear su origen, implementación y resultados mediante evidencia objetiva. Entrevistar a responsables sobre la incorporación de lecciones aprendidas. Acceder a herramientas de seguimiento con autorización y solo lectura.",
+    "associatedRisk": "Sin mejora de los procesos, los equipos repiten los mismos errores en cada proyecto y las lecciones aprendidas se pierden al cambiar de proyecto o de personal.",
+    "keywords": [
+      "mejora-continua",
+      "ciclo-de-vida-del-software"
+    ],
+    "sources": [
+      {
+        "url": "https://www.iso.org/obp/ui/#iso:std:iso-iec-ieee:90003:ed-1:v1:en",
+        "locator": "Table of contents (chapter 10 not visible in the preview)"
+      },
+      {
+        "url": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiecieee90003%7Bed1.0%7Den.pdf",
+        "locator": "IEC preview, table of contents, clause 10.3 Continual improvement"
+      }
+    ],
+    "relations": [
+      {
+        "target": "iso-iec-ieee-90003-2018-9-1-medicion-del-software",
+        "type": "prerequisite",
+        "justification": "Las métricas del software muestran qué procesos mejorar y si la mejora funcionó."
+      },
+      {
+        "target": "iso-iec-ieee-90003-2018-10-2-accion-correctiva-en-software",
+        "type": "related",
+        "justification": "Las acciones correctivas atacan causas puntuales; la mejora continua cambia los procesos de forma general."
+      }
+    ],
+    "validationStatus": "verified",
+    "reviewedBy": "Henry Estrada",
+    "reviewedAt": "2026-12-02T22:49:55.582Z",
+    "reviewHistory": [
+      {
+        "event": "approved",
+        "by": "Henry Estrada",
+        "at": "2026-12-02T22:49:55.582Z",
+        "reason": null
+      }
+    ]
+  }
+]
