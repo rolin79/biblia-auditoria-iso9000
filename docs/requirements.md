@@ -98,7 +98,7 @@ Autenticación o registro, transacciones, simuladores, informes complejos, carga
 | Integrantes | Henry Alexander Estrada Velandia; Duván Aponte Ramirez; Javier Danilo Tovar Bernal; Jhon Alexis Ferla Perez; Rafael Ricardo Zuñiga Mora |
 | Examen y sustentación | 4 de diciembre de 2026 |
 | Titular declarado del código propio | Henry Alexander Estrada Velandia, en la medida en que los derechos le correspondan (D-12) |
-| Cuenta de GitHub | Cuenta personal del propietario (D-06). Repositorio previsto: `biblia-auditoria-iso9000`, **no creado** |
+| Cuenta de GitHub | Cuenta personal del propietario (D-06). Repositorio público: https://github.com/rolin79/biblia-auditoria-iso9000 (publicado y verificado el 2026-12-02) |
 
 ### Decisiones del bloque 2 (2026-12-02)
 | ID | Decisión |
@@ -107,6 +107,5 @@ Autenticación o registro, transacciones, simuladores, informes complejos, carga
 | D-13 | **Servidor de despliegue:** el VPS ya está aprovisionado. Sus datos operativos (dirección, acceso y claves) constan solo en documentación privada; en los documentos públicos el servidor se describe de forma genérica. Disponer del servidor **no autoriza** acceder a él, configurarlo ni desplegar. Será un servidor compartido por varios proyectos, así que antes de intervenirlo habrá que presentar un inventario y un plan de aislamiento |
 
 **Pendientes (no inventar):**
-- URL pública definitiva del repositorio (se verifica cuando se cree, con autorización).
-- URL de despliegue (subdominio previsto; no existe hasta desplegar).
+- URL de despliegue: no aplica mientras no haya un despliegue verificado (la guía la pide solo «si aplica»).
 - Características de CPU, RAM, almacenamiento y plan contratado del servidor.
